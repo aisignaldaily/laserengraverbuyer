@@ -1,0 +1,66 @@
+---
+title: Which Laser Engraver Should I Buy? Laser Engraver Finder | Laser Engraver Buyer
+description: Answer five questions (materials, budget, space, hobby or business) and get the laser type that fits (diode, CO2, fiber or UV) plus matching models with prices checked on the date shown.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Laser engraver finder</p>
+<h1>Which laser engraver should I buy?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick what you want to make, your budget and your space. The finder tells you which laser type fits (diode, CO2, fiber or UV) and lists matching models from our database, with prices checked on each maker's store on the date shown.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label>What do you want to engrave or cut? (pick all)</label>
+<div id="lf-mat" style="display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;font-size:15px">
+<label style="font-weight:400"><input type="checkbox" value="wood" checked style="width:auto"> Wood and plywood</label>
+<label style="font-weight:400"><input type="checkbox" value="leather" style="width:auto"> Leather and fabric</label>
+<label style="font-weight:400"><input type="checkbox" value="paper" style="width:auto"> Paper and card</label>
+<label style="font-weight:400"><input type="checkbox" value="acrylic" style="width:auto"> Colored acrylic</label>
+<label style="font-weight:400"><input type="checkbox" value="clear" style="width:auto"> Clear acrylic</label>
+<label style="font-weight:400"><input type="checkbox" value="glass" style="width:auto"> Glass and stone</label>
+<label style="font-weight:400"><input type="checkbox" value="coated" style="width:auto"> Coated/powder-coated metal</label>
+<label style="font-weight:400"><input type="checkbox" value="metal" style="width:auto"> Bare metal (steel, brass, silver)</label>
+<label style="font-weight:400"><input type="checkbox" value="thick" style="width:auto"> Cutting thick sheets (6 mm+)</label>
+</div></div>
+<div><label for="lf-budget">Budget for the machine ($)</label><input id="lf-budget" type="number" min="0" step="50" value="1500">
+<label for="lf-space" style="margin-top:12px">Where will it run?</label><select id="lf-space"><option value="any">Garage or workshop, open frame is fine</option><option value="enclosed">Inside the home, I want an enclosed machine</option></select>
+<label for="lf-use" style="margin-top:12px">Hobby or business?</label><select id="lf-use"><option value="hobby">Hobby and gifts</option><option value="business">Selling what I make</option></select></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="lf-type">–</b><span>laser type that fits</span></div>
+<div><b id="lf-count">–</b><span>models in our database that match</span></div>
+</div>
+<p class="calc-note" id="lf-why"></p>
+</div>
+<h2>Matching models</h2>
+<div class="table-wrap"><table id="lf-table"><thead><tr><th>Model</th><th>Laser</th><th>Work area</th><th>Enclosed</th><th>Price checked</th></tr></thead><tbody></tbody></table></div>
+<h2>How the finder decides</h2>
+<ul>
+<li><strong>Bare metal</strong> (stainless tumblers, brass, silver jewelry) needs a fiber or MOPA laser, or a diode machine with an infrared (IR) module. Plain blue diode lasers mostly mark coated or painted metal.</li>
+<li><strong>Clear acrylic and glass</strong>: blue diode light passes through clear acrylic, so makers such as Creality say their diode machines cannot cut it. CO2 lasers handle clear acrylic and engrave glass well.</li>
+<li><strong>Thick cutting and speed</strong>: CO2 tubes cut thicker wood and acrylic faster, which matters once you sell in volume. High-power diodes now cut thick wood too, but more slowly.</li>
+<li><strong>Enclosed</strong> machines keep the beam and most smoke inside a lid, which suits homes and families. They still need venting outdoors or a rated fume filter.</li>
+<li>Power figures are as each maker states them, and cutting depths are the maker's claims. Prices are from each maker's own store on the date shown and change often.</li>
+</ul>
+<p><strong>Safety:</strong> laser smoke is harmful, so vent it outdoors or use a rated extractor. Wear eye protection rated for your laser's wavelength when the machine is open-frame. Never leave a running laser unattended, and never laser PVC, vinyl or other chlorine-containing plastics, which release corrosive, toxic gas.</p>
+<p>Sources: each model's maker store page (linked in the table); <a href="https://www.crealityfalcon.com/collections/laser-engravers">Creality Falcon's material and work-area FAQ</a>; <a href="https://glowforge.com/b/tech-specs">Glowforge tech specs</a>.</p>
+<h2>Related tools</h2>
+<ul><li><a href="/engraving-business-profit-calculator/">Engraving side-business profit calculator</a></li></ul>
+</div>
+<script>
+(function(){var DB={{products_json}};var $=function(i){return document.getElementById(i)};
+function calc(){var m=[].map.call(document.querySelectorAll('#lf-mat input:checked'),function(i){return i.value});
+var budget=parseFloat($("lf-budget").value)||0,enc=$("lf-space").value==="enclosed",biz=$("lf-use").value==="business";
+var need={metal:m.indexOf("metal")>=0,clear:m.indexOf("clear")>=0||m.indexOf("glass")>=0,thick:m.indexOf("thick")>=0};
+var cats,type,why=[];
+if(need.metal&&!need.clear&&!need.thick&&m.length<=2){cats=["fiber","uv","diode"];type="Fiber (or diode + IR)";why.push("Bare metal needs a fiber/MOPA laser or a diode machine with an IR module.")}
+else if(need.clear||(need.thick&&biz)){cats=["co2"];type="CO2";why.push(need.clear?"Clear acrylic and glass point to a CO2 laser.":"Thick cutting for a business points to a CO2 laser.")}
+else{cats=["diode","co2"];type=budget<1800?"Diode":"Diode or CO2";why.push("Wood, leather, paper and colored acrylic are a good match for a diode laser; a CO2 laser is faster if your budget allows.")}
+if(need.metal&&type!=="Fiber (or diode + IR)")why.push("You also picked bare metal: look for a model with an IR module, or add a fiber laser later.");
+var fit=DB.products.filter(function(p){if(p.price==null||p.price>budget)return false;if(cats.indexOf(p.category)<0)return false;if(enc&&p.enclosed!==true)return false;if(need.metal&&type.indexOf("Fiber")===0&&!p.bare_metal)return false;return true}).sort(function(a,b){return a.price-b.price});
+$("lf-type").textContent=type;$("lf-count").textContent=fit.length;$("lf-why").textContent=why.join(" ")+(enc?" Only enclosed models are shown.":"");
+var tb=$("lf-table").querySelector("tbody");tb.innerHTML="";
+if(!fit.length){tb.innerHTML='<tr><td colspan="5">No model in our database fits these choices. Try a higher budget or allow an open-frame machine.</td></tr>';return}
+fit.forEach(function(p){var tr=document.createElement("tr");tr.innerHTML='<td><a href="'+p.url+'" rel="nofollow">'+p.brand+' '+p.model+'</a></td><td>'+p.laser_type+(p.power_note?' ('+p.power_note+')':'')+'</td><td>'+(p.work_area||'see maker page')+'</td><td>'+(p.enclosed===true?'Yes':p.enclosed===false?'No':'see maker page')+'</td><td>$'+p.price.toLocaleString()+(p.price_note?' ('+p.price_note+')':'')+', '+p.checked+'</td>';tb.appendChild(tr)})}
+document.querySelectorAll('.calc input,.calc select').forEach(function(i){i.addEventListener('input',calc);i.addEventListener('change',calc)});calc();})();
+</script>

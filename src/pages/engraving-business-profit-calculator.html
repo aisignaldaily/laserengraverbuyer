@@ -1,0 +1,51 @@
+---
+title: Laser Engraving Business Profit Calculator (Break-Even) | Laser Engraver Buyer
+description: Is a laser engraving side business worth it? Enter your machine cost, price per item, material cost and time per item to see profit per item, profit per hour and how many sales to break even.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Engraving business profit</p>
+<h1>Is a laser engraving side business worth it?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Enter your own numbers to see profit per item, profit per hour of your time, and how many sales it takes to pay back the machine. The defaults are an example only, not a promise of income.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="pc-machine">Machine and setup cost ($)</label><input id="pc-machine" type="number" min="0" value="1500"><div class="hint">Laser, air assist, exhaust or filter, rotary, software.</div></div>
+<div><label for="pc-price">Your selling price per item ($)</label><input id="pc-price" type="number" min="0" step="0.5" value="25"></div>
+<div><label for="pc-mat">Material and packaging per item ($)</label><input id="pc-mat" type="number" min="0" step="0.25" value="7"></div>
+<div><label for="pc-fee">Marketplace and payment fees (%)</label><input id="pc-fee" type="number" min="0" max="50" step="0.5" value="10"><div class="hint">Use your platform's current fee schedule.</div></div>
+<div><label for="pc-ship">Shipping you pay per item ($)</label><input id="pc-ship" type="number" min="0" step="0.5" value="0"></div>
+<div><label for="pc-min">Your time per item (minutes)</label><input id="pc-min" type="number" min="1" value="15"><div class="hint">Design, setup, run time you watch, cleanup, packing.</div></div>
+<div><label for="pc-per">Items sold per month</label><input id="pc-per" type="number" min="0" value="20"></div>
+<div><label for="pc-power">Electricity and wear per item ($)</label><input id="pc-power" type="number" min="0" step="0.1" value="0.5"></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="pc-o-item">–</b><span>profit per item</span></div>
+<div><b id="pc-o-hour">–</b><span>profit per hour of your time</span></div>
+<div><b id="pc-o-break">–</b><span>sales to pay back the machine</span></div>
+<div><b id="pc-o-month">–</b><span>months to pay back</span></div>
+</div>
+<p class="calc-note" id="pc-note"></p>
+</div>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>Profit per item</strong> = price − fees (price × fee %) − material − shipping − electricity and wear.</li>
+<li><strong>Profit per hour</strong> = profit per item × (60 ÷ minutes per item).</li>
+<li><strong>Break-even</strong> = machine cost ÷ profit per item; months = break-even items ÷ items sold per month.</li>
+<li>It leaves out taxes, your design software subscription, photos and advertising. Sales vary a lot, so treat the result as an example to test, not a forecast.</li>
+</ul>
+<p><strong>Safety:</strong> selling means long run times. Vent fumes outdoors or use a rated extractor, never leave the laser running unattended, and never laser PVC or vinyl.</p>
+<h2>Related tools</h2>
+<ul><li><a href="/laser-engraver-finder/">Which laser engraver should I buy?</a></li></ul>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};function v(i){return parseFloat($(i).value)||0}
+function m(x){return (x<0?"−$":"$")+Math.abs(x).toFixed(2)}
+function calc(){var pi=v("pc-price")*(1-v("pc-fee")/100)-v("pc-mat")-v("pc-ship")-v("pc-power");
+$("pc-o-item").textContent=m(pi);$("pc-o-hour").textContent=m(pi*60/Math.max(1,v("pc-min")));
+if(pi<=0){$("pc-o-break").textContent="Never";$("pc-o-month").textContent="–";$("pc-note").textContent="At these numbers each sale loses money; raise the price or cut costs.";return}
+var be=Math.ceil(v("pc-machine")/pi);$("pc-o-break").textContent=be.toLocaleString();
+$("pc-o-month").textContent=v("pc-per")>0?(be/v("pc-per")).toFixed(1):"–";
+$("pc-note").textContent="Example only. Your results depend on what you make, where you sell and your prices.";}
+document.querySelectorAll('.calc input').forEach(function(i){i.addEventListener('input',calc)});calc();})();
+</script>
