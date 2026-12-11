@@ -1,0 +1,104 @@
+---
+title: What Can a Laser Engrave or Cut? Material Chooser by Laser Type | Laser Engraver Buyer
+description: Pick a material (wood, acrylic, glass, stainless steel, tumblers, leather and more) and see whether a diode, IR, CO2, fiber or UV laser can cut or engrave it, based on the makers' own material lists. Includes materials you should never laser.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / What can a laser engrave?</p>
+<h1>What can a laser engrave or cut?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a material. You'll see whether each laser type can cut it, engrave it, or shouldn't touch it. The answers come from the makers' own material lists (xTool, Glowforge, Snapmaker), linked below, and matching models come from our product database.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="wm-mat">Material</label><select id="wm-mat"></select></div>
+<div><label for="wm-budget">Budget for the machine ($, optional)</label><input id="wm-budget" type="number" min="0" step="50" placeholder="any"></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="wm-best">–</b><span>laser types that can do it</span></div>
+<div><b id="wm-count">–</b><span>matching models in our database</span></div>
+</div>
+<p class="calc-note" id="wm-note"></p>
+</div>
+<h2>Each laser type and this material</h2>
+<div class="table-wrap"><table id="wm-types"><thead><tr><th>Laser type</th><th>Verdict</th><th>Notes from the makers' lists</th></tr></thead><tbody></tbody></table></div>
+<h2>Matching models</h2>
+<div class="table-wrap"><table id="wm-models"><thead><tr><th>Model</th><th>Laser</th><th>Enclosed</th><th>Price checked</th></tr></thead><tbody></tbody></table></div>
+<h2>Never laser these materials</h2>
+<p>Every maker list we checked warns against these. Some release toxic or corrosive gas, others melt and catch fire.</p>
+<ul>
+<li><strong>PVC, vinyl, faux leather (pleather) and anything containing chlorine:</strong> releases chlorine gas that is harmful to breathe and corrodes the machine (<a href="https://support.xtool.com/article/354">xTool safety guide</a>, <a href="https://support.glowforge.com/hc/en-us/articles/4605593296027-Non-Proofgrade-Materials-FAQ">Glowforge</a>).</li>
+<li><strong>ABS:</strong> xTool says it releases cyanide gas and melts rather than vaporizing.</li>
+<li><strong>Polycarbonate (Lexan), HDPE, polystyrene and polypropylene foam:</strong> melt and catch fire easily (xTool, <a href="https://blog.snapmaker.com/blog/materials-cannot-be-laser-cut/">Snapmaker</a>).</li>
+<li><strong>Coated carbon fiber and fiberglass:</strong> toxic fumes from the resin (xTool, Snapmaker).</li>
+<li><strong>Chrome-tanned leather:</strong> can release chromium in the smoke; vegetable-tanned leather is the usual alternative (Glowforge, Snapmaker).</li>
+<li><strong>Galvanized metal, mirrors and other reflective metals on diode or CO2 machines:</strong> hazardous gas or reflected beams that can damage the machine (Glowforge, xTool).</li>
+<li><strong>Anything you can't identify:</strong> check the material's safety data sheet (SDS) first, as Glowforge advises.</li>
+</ul>
+<h2>How to read the verdicts</h2>
+<ul>
+<li><strong>Cut and engrave</strong> means the maker lists both. Cut depth depends on power; depth figures on product pages are the maker's claims.</li>
+<li><strong>Engrave / mark only</strong> means the laser changes the surface but won't cut through.</li>
+<li><strong>Limited</strong> means the maker says it works with a coating, marking spray or extra passes, or with weak results.</li>
+<li><strong>Not listed</strong> means none of the maker lists we cite covers it. Test on scrap or ask the maker before buying for that job.</li>
+<li>"Diode + IR" means a blue diode machine with an infrared module (xTool F2, Creality Falcon A1 Pro). The IR module is there for metal and some plastics, not wood cutting.</li>
+<li>Always start from your machine's own material settings library, and treat any settings as a starting point.</li>
+</ul>
+<p><strong>Safety:</strong> laser smoke is harmful, so vent outdoors or use a rated fume extractor, even with an enclosed machine. Wear eye protection rated for your laser's wavelength (diode about 450 nm, fiber and IR about 1064 nm, CO2 10,600 nm, UV 355 nm) with open-frame machines. Never leave a running laser unattended, and keep a fire extinguisher nearby.</p>
+<p>Sources (checked 2026-12-11): <a href="https://www.xtool.com/blogs/xtool-academy/types-of-laser-engravers-explained">xTool: types of laser engravers explained</a> (materials per laser type); <a href="https://support.xtool.com/article/3538">xTool M2 material cheat sheet</a> (diode cut/engrave details); <a href="https://support.xtool.com/article/354">xTool D1 safety guide</a> (materials not to process); <a href="https://support.glowforge.com/hc/en-us/articles/4605593296027-Non-Proofgrade-Materials-FAQ">Glowforge non-Proofgrade materials FAQ</a>; <a href="https://blog.snapmaker.com/blog/materials-cannot-be-laser-cut/">Snapmaker: materials that cannot be laser cut</a>; <a href="https://www.crealityfalcon.com/collections/laser-engravers">Creality Falcon FAQ</a> (IR module for precious metals). Model prices from each maker's store on the date shown.</p>
+<h2>Related tools and guides</h2>
+<ul>
+<li><a href="/laser-engraver-finder/">Which laser engraver should I buy? (finder)</a></li>
+<li><a href="/engraving-business-profit-calculator/">Engraving side-business profit calculator</a></li>
+<li><a href="/guides/best-laser-engraver-for-beginners/">Best laser engraver for beginners</a></li>
+</ul>
+</div>
+<script>
+(function(){var DB={{products_json}};var $=function(i){return document.getElementById(i)};
+var T=[["diode","Blue diode (about 450 nm)"],["ir","Diode + IR module"],["co2","CO2 (10,600 nm)"],["fiber","Fiber / MOPA (1064 nm)"],["uv","UV (355 nm)"]];
+/* verdict codes: c = cut and engrave, e = engrave/mark only, l = limited, n = no, x = never, u = not listed */
+var M=[
+{id:"wood",name:"Wood, plywood, MDF, bamboo",v:{diode:"c",ir:"n",co2:"c",fiber:"n",uv:"e"},note:{diode:"Cuts thin sheets; thicker cuts need more power or passes.",ir:"xTool lists IR as unable to cut wood.",co2:"Cuts and engraves; fastest for thick sheets.",fiber:"xTool lists wood as unsuitable for fiber.",uv:"Surface engraving only."},tip:"Avoid oily or resinous woods (pine, cedar, teak), which can flare up (Snapmaker). Some plywood glues aren't laser-safe; check with the supplier (Glowforge)."},
+{id:"leather",name:"Genuine leather (vegetable-tanned)",v:{diode:"c",ir:"n",co2:"c",fiber:"n",uv:"e"},note:{diode:"Cuts and engraves thin leather.",ir:"Not its job.",co2:"Cuts and engraves.",fiber:"xTool lists leather as unsuitable.",uv:"Engrave only."},tip:"Use vegetable-tanned leather. Never chrome-tanned leather or faux leather (PU/PVC)."},
+{id:"paper",name:"Paper, cardstock, cardboard",v:{diode:"c",ir:"n",co2:"c",fiber:"n",uv:"e"},note:{diode:"Cuts and engraves; cut from the back to limit scorching (xTool M2).",ir:"Not its job.",co2:"Cuts and engraves.",fiber:"Unsuitable.",uv:"Engrave only."},tip:"Thin, light material catches fire easily: watch it the whole time."},
+{id:"fabric",name:"Fabric and felt (natural fibers)",v:{diode:"c",ir:"n",co2:"c",fiber:"n",uv:"u"},note:{diode:"Cuts thin fabric and felt.",ir:"Not its job.",co2:"Cuts.",fiber:"Unsuitable.",uv:"Not listed by xTool."},tip:"Synthetic fabrics can melt; check the fiber content."},
+{id:"cork",name:"Cork",v:{diode:"c",ir:"n",co2:"c",fiber:"n",uv:"u"},note:{diode:"Cuts (avoid thick cork, per xTool).",ir:"Not its job.",co2:"Cuts.",fiber:"Unsuitable.",uv:"Not listed."},tip:""},
+{id:"rubber",name:"Rubber stamps (laser-safe rubber)",v:{diode:"l",ir:"n",co2:"c",fiber:"n",uv:"u"},note:{diode:"Limited: xTool says stamp engraving is limited on diode.",ir:"Not its job.",co2:"Cuts and engraves stamp rubber.",fiber:"Not listed.",uv:"Not listed."},tip:"Use rubber sold as laser-safe; Glowforge says natural rubber only."},
+{id:"acrylic",name:"Colored or opaque acrylic",v:{diode:"c",ir:"l",co2:"c",fiber:"n",uv:"e"},note:{diode:"Cuts dark or opaque acrylic.",ir:"Some dark opaque acrylic only (xTool).",co2:"Cuts and engraves cleanly.",fiber:"Unsuitable.",uv:"Engraves."},tip:"Acrylic smoke still needs venting. Use cast or extruded acrylic, not polycarbonate that looks similar."},
+{id:"clear",name:"Clear acrylic",v:{diode:"l",ir:"n",co2:"c",fiber:"n",uv:"e"},note:{diode:"Blue light passes through clear acrylic: no cutting; engraving only with a marking spray or colored backing (xTool M2).",ir:"Not listed for clear acrylic.",co2:"Cuts with polished edges.",fiber:"Unsuitable.",uv:"Engraves clear acrylic."},tip:""},
+{id:"glass",name:"Glass and crystal",v:{diode:"l",ir:"n",co2:"e",fiber:"n",uv:"e"},note:{diode:"Needs a spray, sticker or marking agent (xTool M2).",ir:"Not listed.",co2:"Frosted engraving only.",fiber:"Unsuitable.",uv:"Engraves glass and crystal finely."},tip:"No consumer laser here cuts glass."},
+{id:"ceramic",name:"Ceramic tile",v:{diode:"l",ir:"u",co2:"e",fiber:"l",uv:"e"},note:{diode:"Surface marking, often with a marking agent (xTool M2).",ir:"Not listed.",co2:"Engraves.",fiber:"Limited (xTool).",uv:"Engraves."},tip:""},
+{id:"stone",name:"Slate, stone, marble, granite",v:{diode:"e",ir:"u",co2:"e",fiber:"l",uv:"e"},note:{diode:"Surface engraving.",ir:"Not listed.",co2:"Engraves.",fiber:"Limited (xTool).",uv:"Engraves."},tip:""},
+{id:"coated",name:"Powder-coated tumblers, painted or coated metal",v:{diode:"e",ir:"e",co2:"u",fiber:"e",uv:"u"},note:{diode:"Engraves by removing the coating (xTool D1 and M2 lists); results depend on the coating.",ir:"Engraves coated metal.",co2:"Not covered in the xTool or Glowforge lists we cite; check your maker.",fiber:"Marks coated metal.",uv:"Not listed by xTool for coated metal."},tip:"For round tumblers you also need a rotary attachment."},
+{id:"anodized",name:"Anodized aluminum",v:{diode:"e",ir:"e",co2:"e",fiber:"e",uv:"e"},note:{diode:"Marks it (xTool).",ir:"Marks it (xTool M2: IR suits metal marking).",co2:"Glowforge lists anodized aluminum as a usable material.",fiber:"Marks it; MOPA gives cleaner black marks (xTool).",uv:"Marks it."},tip:""},
+{id:"stainless",name:"Bare stainless steel",v:{diode:"l",ir:"e",co2:"l",fiber:"e",uv:"e"},note:{diode:"Limited results; xTool says the IR module is preferred.",ir:"Engraves stainless steel.",co2:"Only with a metal-marking spray (xTool); bare metal reflects the beam.",fiber:"Marks and engraves; MOPA adds color marking.",uv:"Marks only."},tip:"Fiber or MOPA lasers are the usual choice for bare stainless tumblers, knives and tags."},
+{id:"precious",name:"Brass, copper, silver, gold",v:{diode:"n",ir:"l",co2:"x",fiber:"e",uv:"l"},note:{diode:"Blue diodes mostly mark coated metal only (Creality).",ir:"Creality says precious metals need its IR module; results vary.",co2:"Reflective metals reflect CO2 light: Glowforge says not laser-compatible.",fiber:"Marks and engraves; reflective metals mark more slowly (xTool).",uv:"xTool lists copper as mark only."},tip:"Reflected beams can damage CO2 and diode machines."},
+{id:"aluminum",name:"Bare aluminum",v:{diode:"n",ir:"u",co2:"n",fiber:"e",uv:"e"},note:{diode:"Not listed for bare aluminum.",ir:"Not listed.",co2:"Bare metal reflects the beam.",fiber:"Marks and engraves.",uv:"Marks only."},tip:""},
+{id:"titanium",name:"Titanium",v:{diode:"n",ir:"u",co2:"n",fiber:"e",uv:"e"},note:{diode:"Not listed.",ir:"Not listed.",co2:"Bare metal reflects the beam.",fiber:"Marks; MOPA can color-mark titanium.",uv:"Marks only."},tip:""},
+{id:"sheet",name:"Cutting through thin metal sheet",v:{diode:"n",ir:"n",co2:"n",fiber:"l",uv:"n"},note:{diode:"No.",ir:"No.",co2:"No (consumer CO2).",fiber:"Thin metal only, by removing layers, not thick stock (xTool).",uv:"No."},tip:"Cutting real sheet metal needs an industrial fiber cutter, not a hobby engraver."},
+{id:"pvc",name:"PVC, vinyl or faux leather (pleather)",never:"Never laser it: it releases chlorine gas that harms you and corrodes the machine (xTool, Glowforge)."},
+{id:"abs",name:"ABS plastic",never:"Avoid: xTool's safety guide says ABS releases cyanide gas and melts instead of vaporizing."},
+{id:"pc",name:"Polycarbonate (Lexan)",never:"Avoid: xTool and Snapmaker say it discolors and catches fire, and some grades release toxic fumes."},
+{id:"foam",name:"Polystyrene, polypropylene or HDPE",never:"Avoid: these melt and catch fire easily (xTool, Snapmaker)."},
+{id:"carbon",name:"Coated carbon fiber or fiberglass",never:"Avoid: the resin gives off toxic fumes (xTool, Snapmaker)."},
+{id:"chrome",name:"Chrome-tanned leather",never:"Avoid: chromium can be released in the smoke (Glowforge, Snapmaker). Use vegetable-tanned leather."},
+{id:"galv",name:"Galvanized metal",never:"Glowforge says galvanized metal is not laser-compatible: it releases hazardous gas. xTool lists it as markable only by fiber lasers; vent well and check your maker first."}
+];
+var L={c:["Cut and engrave","#1f7a3f"],e:["Engrave / mark only","#2563a8"],l:["Limited","#a8660b"],n:["No","#777"],x:["Never","#b3261e"],u:["Not listed","#777"]};
+var sel=$("wm-mat");M.forEach(function(m){var o=document.createElement("option");o.value=m.id;o.textContent=m.name+(m.never?" (warning)":"");sel.appendChild(o)});
+function catsFor(t){return DB.products.filter(function(p){if(t==="ir")return p.category==="diode"&&p.bare_metal===true;if(t==="diode")return p.category==="diode";return p.category===t})}
+function calc(){var m=M.filter(function(x){return x.id===sel.value})[0];var budget=parseFloat($("wm-budget").value);
+var tb=$("wm-types").querySelector("tbody"),mb=$("wm-models").querySelector("tbody");tb.innerHTML="";mb.innerHTML="";
+if(m.never){$("wm-best").textContent="None";$("wm-count").textContent="0";$("wm-note").textContent=m.never;
+T.forEach(function(t){var tr=document.createElement("tr");tr.innerHTML='<td>'+t[1]+'</td><td><strong style="color:#b3261e">Never</strong></td><td>'+m.never+'</td>';tb.appendChild(tr)});
+mb.innerHTML='<tr><td colspan="4">No laser should process this material.</td></tr>';return}
+var ok=[];T.forEach(function(t){var v=m.v[t[0]];if(v==="c"||v==="e")ok.push(t[0]);var tr=document.createElement("tr");
+tr.innerHTML='<td>'+t[1]+'</td><td><strong style="color:'+L[v][1]+'">'+L[v][0]+'</strong></td><td>'+(m.note[t[0]]||"")+'</td>';tb.appendChild(tr)});
+var names={diode:"Diode",ir:"Diode + IR",co2:"CO2",fiber:"Fiber",uv:"UV"};
+$("wm-best").textContent=ok.length?ok.map(function(k){return names[k]}).join(", "):"None (limited only)";
+$("wm-note").textContent=m.tip||"";
+var seen={},list=[];ok.forEach(function(k){catsFor(k).forEach(function(p){if(!seen[p.id]&&p.price!=null&&(isNaN(budget)||p.price<=budget)){seen[p.id]=1;list.push(p)}})});
+list.sort(function(a,b){return a.price-b.price});$("wm-count").textContent=list.length;
+if(!list.length){mb.innerHTML='<tr><td colspan="4">No model in our database matches'+(isNaN(budget)?'':' at this budget')+'.</td></tr>';return}
+list.forEach(function(p){var tr=document.createElement("tr");tr.innerHTML='<td><a href="'+p.url+'" rel="nofollow">'+p.brand+' '+p.model+'</a></td><td>'+p.laser_type+(p.power_note?' ('+p.power_note+')':'')+'</td><td>'+(p.enclosed===true?'Yes':p.enclosed===false?'No':'see maker page')+'</td><td>$'+p.price.toLocaleString()+(p.price_note?' ('+p.price_note+')':'')+', '+p.checked+'</td>';mb.appendChild(tr)})}
+sel.addEventListener("change",calc);$("wm-budget").addEventListener("input",calc);calc();})();
+</script>

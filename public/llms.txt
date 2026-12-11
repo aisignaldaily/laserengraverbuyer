@@ -4,6 +4,9 @@
 
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
+## Diode lasers
+- [Best Laser Engraver for Beginners (2026): 11 Machines Compared by Price, Enclosure and Software](https://laserengraverbuyer.com/guides/best-laser-engraver-for-beginners/): The best laser engraver for most beginners is an enclosed 10W-20W diode machine under $900, such as the Creality Falcon A1 or xTool M2. We compare 11 models on price, power as stated, enclosure, software and warranty, with first-year cost math and safety basics.
+
 ## Tools and site pages
 - [About us | Laser Engraver Buyer](https://laserengraverbuyer.com/about/): Who runs Laser Engraver Buyer, why we started it, and how we keep our recommendations independent.
 - [About Raheel, who runs Laser Engraver Buyer](https://laserengraverbuyer.com/author-raheel/): Raheel runs Laser Engraver Buyer, an independent site about diode, CO2, fiber and UV laser engravers and running a laser business. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.
@@ -17,4 +20,5 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [Laser business: buying guides and comparisons | Laser Engraver Buyer](https://laserengraverbuyer.com/laser-business/): Starting an engraving side business: what sells, material costs, pricing, break-even math and which machine fits.
 - [Which Laser Engraver Should I Buy? Laser Engraver Finder | Laser Engraver Buyer](https://laserengraverbuyer.com/laser-engraver-finder/): Answer five questions (materials, budget, space, hobby or business) and get the laser type that fits (diode, CO2, fiber or UV) plus matching models with prices checked on the date shown.
 - [Setup and safety: buying guides and comparisons | Laser Engraver Buyer](https://laserengraverbuyer.com/setup-safety/): Ventilation, fume extraction, eye protection, fire safety, rotaries, settings and materials you should never laser.
-- [Free Laser Engraver Tools: Finder and Profit Calculator | Laser Engraver Buyer](https://laserengraverbuyer.com/tools/): Free tools: find which laser engraver fits what you want to make, your budget and space, and work out an engraving side business's profit and break-even.
+- [Free Laser Engraver Tools: Finder, Profit Calculator and Material Chooser | Laser Engraver Buyer](https://laserengraverbuyer.com/tools/): Free tools: find which laser engraver fits what you want to make, check what each laser type can cut or engrave, and work out an engraving side business's profit and break-even.
+- [What Can a Laser Engrave or Cut? Material Chooser by Laser Type | Laser Engraver Buyer](https://laserengraverbuyer.com/what-can-a-laser-engrave/): Pick a material (wood, acrylic, glass, stainless steel, tumblers, leather and more) and see whether a diode, IR, CO2, fiber or UV laser can cut or engrave it, based on the makers' own material lists. Includes materials you should never laser.
