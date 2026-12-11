@@ -1,0 +1,20 @@
+# Laser Engraver Buyer
+
+> Independent guides to diode, CO2, fiber and UV laser engravers. Compare power, work area, enclosures, ventilation, software and true cost, with safety stated plainly.
+
+Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
+
+## Tools and site pages
+- [About us | Laser Engraver Buyer](https://laserengraverbuyer.com/about/): Who runs Laser Engraver Buyer, why we started it, and how we keep our recommendations independent.
+- [About Raheel, who runs Laser Engraver Buyer](https://laserengraverbuyer.com/author-raheel/): Raheel runs Laser Engraver Buyer, an independent site about diode, CO2, fiber and UV laser engravers and running a laser business. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.
+- [CO2 lasers: buying guides and comparisons | Laser Engraver Buyer](https://laserengraverbuyer.com/co2-lasers/): Desktop and full-size CO2 lasers compared by tube power, bed size, cutting depth, cooling, ventilation and true cost.
+- [Deals | Laser Engraver Buyer](https://laserengraverbuyer.com/deals/): Current sales on diode, CO2, fiber and UV laser engravers and running a laser business, checked weekly.
+- [Diode lasers: buying guides and comparisons | Laser Engraver Buyer](https://laserengraverbuyer.com/diode-lasers/): Open-frame and enclosed diode laser engravers compared by laser power, speed, work area, enclosure, air assist and software.
+- [Laser Engraving Business Profit Calculator (Break-Even) | Laser Engraver Buyer](https://laserengraverbuyer.com/engraving-business-profit-calculator/): Is a laser engraving side business worth it? Enter your machine cost, price per item, material cost and time per item to see profit per item, profit per hour and how many sales to break even.
+- [Fiber and UV lasers: buying guides and comparisons | Laser Engraver Buyer](https://laserengraverbuyer.com/fiber-uv-lasers/): Fiber, UV and infrared lasers for metal marking, tumblers and fine detail, compared by wavelength, lens size and price.
+- [All guides | Laser Engraver Buyer](https://laserengraverbuyer.com/guides/): Every Laser Engraver Buyer buying guide, comparison and how-to about diode, CO2, fiber and UV laser engravers and running a laser business.
+- [How we review | Laser Engraver Buyer](https://laserengraverbuyer.com/how-we-review/): The method behind every Laser Engraver Buyer guide: specs, true running costs, owner feedback and honest labels.
+- [Laser business: buying guides and comparisons | Laser Engraver Buyer](https://laserengraverbuyer.com/laser-business/): Starting an engraving side business: what sells, material costs, pricing, break-even math and which machine fits.
+- [Which Laser Engraver Should I Buy? Laser Engraver Finder | Laser Engraver Buyer](https://laserengraverbuyer.com/laser-engraver-finder/): Answer five questions (materials, budget, space, hobby or business) and get the laser type that fits (diode, CO2, fiber or UV) plus matching models with prices checked on the date shown.
+- [Setup and safety: buying guides and comparisons | Laser Engraver Buyer](https://laserengraverbuyer.com/setup-safety/): Ventilation, fume extraction, eye protection, fire safety, rotaries, settings and materials you should never laser.
+- [Free Laser Engraver Tools: Finder and Profit Calculator | Laser Engraver Buyer](https://laserengraverbuyer.com/tools/): Free tools: find which laser engraver fits what you want to make, your budget and space, and work out an engraving side business's profit and break-even.
