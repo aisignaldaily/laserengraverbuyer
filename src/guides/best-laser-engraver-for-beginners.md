@@ -16,11 +16,11 @@ This guide is researched from specs, prices and owner feedback. We have not test
 For a first machine, pick on four things: enclosure, what you want to make, software, and total cost. Peak wattage matters less than any of them.
 
 - **Best for most beginners:** [Creality Falcon A1 10W](https://www.crealityfalcon.com/collections/laser-engravers), $439 (regular $599). It's enclosed, has a 305 x 381 mm work area, and the maker claims it cuts 6 mm wood. It runs Creality's free Falcon Design Space, LightBurn or LaserGRBL.
-- **Best for crafters who want print-then-cut:** [xTool M2 10W](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver), $499 (regular $599). It pairs a 10W optical diode with an inkjet printer. xTool claims single-pass cuts of up to 8 mm basswood or 3 mm black acrylic at 10W, describes Class 1 safety features, and gives a 12-month warranty.
-- **Easiest, most hands-off software:** [Glowforge Spark](https://shop.glowforge.com/products/glowforge-spark), $899, or [Glowforge Aura](https://shop.glowforge.com/products/glowforge-aura), $999 (regular $1,199). Both are enclosed 6W diodes with a 12 x 12 in bed, and Glowforge's specs say they cut up to 1/4 in. They run only through Glowforge's browser app, with an optional paid Premium subscription.
-- **Best beginner pick for metal:** [Creality Falcon A1 Pro 20W](https://www.crealityfalcon.com/collections/laser-engravers), $835 (regular $1,099). It's enclosed and adds a 2W infrared (IR) module, which Creality says is needed for bare and precious metals.
-- **Best first CO2 laser:** [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter), $1,899.99 (regular $2,699.99). It's enclosed, has a 510 x 300 mm bed, works with LightBurn, and has the longest warranty here: 24 months.
-- **Cheapest for a garage:** the open-frame [AtomStack A24 Pro](https://atomstack.com/collections/laser-engraver) at $459 or the [Creality Falcon2 22W](https://www.crealityfalcon.com/collections/laser-engravers) at $549. Open frames are cheap and have big beds, but you must add eye protection, venting and fire precautions yourself.
+- Best for crafters who want print-then-cut: [xTool M2 10W](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver), $499 (regular $599). It pairs a 10W optical diode with an inkjet printer. xTool claims single-pass cuts of up to 8 mm basswood or 3 mm black acrylic at 10W, describes Class 1 safety features, and gives a 12-month warranty.
+- Easiest, most hands-off software: [Glowforge Spark](https://shop.glowforge.com/products/glowforge-spark), $899, or [Glowforge Aura](https://shop.glowforge.com/products/glowforge-aura), $999 (regular $1,199). Both are enclosed 6W diodes with a 12 x 12 in bed, and Glowforge's specs say they cut up to 1/4 in. They run only through Glowforge's browser app, with an optional paid Premium subscription.
+- Best beginner pick for metal: [Creality Falcon A1 Pro 20W](https://www.crealityfalcon.com/collections/laser-engravers), $835 (regular $1,099). It's enclosed and adds a 2W infrared (IR) module, which Creality says is needed for bare and precious metals.
+- Best first CO2 laser: [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter), $1,899.99 (regular $2,699.99). It's enclosed, has a 510 x 300 mm bed, works with LightBurn, and has the longest warranty here: 24 months.
+- Cheapest for a garage: the open-frame [AtomStack A24 Pro](https://atomstack.com/collections/laser-engraver) at $459 or the [Creality Falcon2 22W](https://www.crealityfalcon.com/collections/laser-engravers) at $549. Open frames are cheap and have big beds, but you must add eye protection, venting and fire precautions yourself.
 
 Not sure which laser type fits what you want to make? Our [laser engraver finder](/laser-engraver-finder/) matches materials, budget and space to models. The [material chooser](/what-can-a-laser-engrave/) shows what each laser type can cut or engrave.
 
@@ -53,7 +53,7 @@ Every row links the maker's own store, where each price and spec was checked. "N
 Most beginners should start with a diode laser. Diodes are cheaper (from $439 here), smaller and simpler, with no glass tube or water cooling. They cut and engrave wood, leather, paper, cardboard and dark or opaque acrylic. Buy CO2 if you know you'll need either of these:
 
 - **Clear acrylic or glass.** Blue diode light passes through clear acrylic. xTool's own M2 material sheet says clear acrylic doesn't suit diode cutting. A CO2 laser cuts clear acrylic and frost-engraves glass ([xTool: types of laser engravers](https://www.xtool.com/blogs/xtool-academy/types-of-laser-engravers-explained)).
-- **Thick sheets cut quickly**, for example when you sell in volume. High-power diodes such as the Falcon2 Pro 60W claim cuts of up to 22 mm wood, but they cut more slowly than a CO2 tube.
+- Thick sheets cut quickly, for example when you sell in volume. High-power diodes such as the Falcon2 Pro 60W claim cuts of up to 22 mm wood, but they cut more slowly than a CO2 tube.
 
 Neither a blue diode nor a CO2 laser engraves bare stainless steel well. For that you need an IR module or a fiber laser (see the FAQ below).
 
@@ -86,25 +86,25 @@ Owners in apartments and row houses report the most trouble. Some describe smell
 ## Who should buy which beginner laser?
 
 **Good for:**
-- **Gifts and crafts at home** (wood signs, leather tags, cards): an enclosed 10W-20W diode such as the Falcon A1 or xTool M2.
-- **Families with kids or pets in the house:** enclosed machines only. Glowforge and the Falcon A1 series keep the beam inside the lid.
-- **Beginners who want the least setup:** Glowforge, if a browser-only workflow suits you.
-- **A garage or workshop with room to vent:** an open-frame Falcon2 22W or AtomStack A24 Pro, which give big beds for little money.
-- **Clear acrylic signs, or a planned side business:** a CO2 machine such as the OMTech Polar Lite 55W.
+- Gifts and crafts at home (wood signs, leather tags, cards): an enclosed 10W-20W diode such as the Falcon A1 or xTool M2.
+- Families with kids or pets in the house: enclosed machines only. Glowforge and the Falcon A1 series keep the beam inside the lid.
+- Beginners who want the least setup: Glowforge, if a browser-only workflow suits you.
+- A garage or workshop with room to vent: an open-frame Falcon2 22W or AtomStack A24 Pro, which give big beds for little money.
+- Clear acrylic signs, or a planned side business: a CO2 machine such as the OMTech Polar Lite 55W.
 
-**Skip it if:**
-- **Your main project is bare stainless tumblers or jewelry:** skip blue-diode-only machines. Look at the Falcon A1 Pro (IR), the xTool F2, or a fiber laser.
-- **You need to work offline or want to switch software later:** skip Glowforge. It runs only through its own cloud app, and Make: magazine's reviewer couldn't use a Glowforge during an internet outage ([Make:](https://makezine.com/article/maker-news/review-glowforge-pro-laser-cutter)).
-- **You plan to rely on LightBurn with xTool machines:** several LightBurn forum threads report partial support for some xTool models ([example thread](https://forum.lightburnsoftware.com/t/xtool-p2s-lightburn-compatibility/156417/13)). Check the current compatibility list for your model first.
-- **You can't vent outdoors and don't want to buy a filter:** skip laser engraving at home for now.
+Skip it if:
+- Your main project is bare stainless tumblers or jewelry: skip blue-diode-only machines. Look at the Falcon A1 Pro (IR), the xTool F2, or a fiber laser.
+- You need to work offline or want to switch software later: skip Glowforge. It runs only through its own cloud app, and Make: magazine's reviewer couldn't use a Glowforge during an internet outage ([Make:](https://makezine.com/article/maker-news/review-glowforge-pro-laser-cutter)).
+- You plan to rely on LightBurn with xTool machines: several LightBurn forum threads report partial support for some xTool models ([example thread](https://forum.lightburnsoftware.com/t/xtool-p2s-lightburn-compatibility/156417/13)). Check the current compatibility list for your model first.
+- You can't vent outdoors and don't want to buy a filter: skip laser engraving at home for now.
 
 ## Laser engraver safety basics for beginners
 
 - **Fumes:** vent outdoors or use a rated extractor, every time.
-- **Eyes:** wear glasses rated for your laser's wavelength (about 450 nm for blue diodes, 1064 nm for IR and fiber, 10,600 nm for CO2) whenever the machine is open-frame or the lid is open. xTool says its hood doesn't replace goggles ([xTool](https://support.xtool.com/article/354)).
-- **Fire:** never leave a running laser unattended, and keep a fire extinguisher nearby. Thin wood, paper and cardboard catch fire easily.
-- **Never laser** PVC, vinyl or faux leather (they release chlorine gas), ABS (xTool says it releases cyanide gas), polycarbonate, HDPE, foam, coated carbon fiber or chrome-tanned leather ([xTool](https://support.xtool.com/article/354), [Glowforge](https://support.glowforge.com/hc/en-us/articles/4605593296027-Non-Proofgrade-Materials-FAQ)). Our [material chooser](/what-can-a-laser-engrave/) lists the rest.
-- **Settings:** start from your machine's own material settings library, and treat any settings as a starting point. Test on scrap first.
+- Eyes: wear glasses rated for your laser's wavelength (about 450 nm for blue diodes, 1064 nm for IR and fiber, 10,600 nm for CO2) whenever the machine is open-frame or the lid is open. xTool says its hood doesn't replace goggles ([xTool](https://support.xtool.com/article/354)).
+- Fire: never leave a running laser unattended, and keep a fire extinguisher nearby. Thin wood, paper and cardboard catch fire easily.
+- Never laser PVC, vinyl or faux leather (they release chlorine gas), ABS (xTool says it releases cyanide gas), polycarbonate, HDPE, foam, coated carbon fiber or chrome-tanned leather ([xTool](https://support.xtool.com/article/354), [Glowforge](https://support.glowforge.com/hc/en-us/articles/4605593296027-Non-Proofgrade-Materials-FAQ)). Our [material chooser](/what-can-a-laser-engrave/) lists the rest.
+- Settings: start from your machine's own material settings library, and treat any settings as a starting point. Test on scrap first.
 
 More on setup in our [setup and safety guides](/setup-safety/) and [diode laser guides](/diode-lasers/).
 
