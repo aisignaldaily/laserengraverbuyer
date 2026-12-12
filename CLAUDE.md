@@ -31,7 +31,7 @@ Affiliate review site: diode, CO2, fiber and UV laser engravers and cutters, set
 xTool (up to 6-8%, 30-day), OMTech (4%, 30-day), Glowforge (~$75/sale), The Maker's Chest (5-10%), Xlaserlab (5%, 90-day), Creality Falcon, Atomstack, Sculpfun, LaserPecker (check terms on each program page). Amazon only as backup.
 
 ## SEO / AEO checklist for every guide
-Searcher-wording title and H2s (from Google/Bing autocomplete); answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced, drawn from data/products.json); "Good for / Skip it if"; true cost-to-own math with assumptions shown; FAQ in searcher wording (bold questions or H3s under an "FAQ" H2); 3-5 internal links including the matching tool; visible updated date; sources. Never pad or duplicate; drop a weak topic.
+Searcher-wording title and H2s (from Google/Bing autocomplete); answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced, drawn from data/products.json); who should skip it (format varies per the Voice section); true cost-to-own math with assumptions shown; FAQ in searcher wording (bold questions or H3s under an "FAQ" H2); 3-5 internal links including the matching tool; visible updated date; sources. Never pad or duplicate; drop a weak topic.
 
 ## Pain gaps
 Before choosing a topic, read research/pain-gaps.md (when present). Prefer its topics and add its table columns where they apply.
