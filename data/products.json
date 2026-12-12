@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "notes": "Prices and specs from each maker's own store page on the date checked; 'from price' means the lowest configuration. Power figures are as the maker states them (optical where the maker says so). Cutting figures are the maker's claims. null = not stated on the page.",
  "products": [
   {
@@ -107,19 +107,21 @@
    "power_w": 10,
    "power_note": "10W optical (20W/40W options)",
    "work_area": null,
-   "enclosed": null,
+   "enclosed": true,
    "bare_metal": false,
    "cut_note": "up to 8 mm basswood at 10W (maker)",
    "price": 499,
    "regular_price": 599,
    "warranty_months": 12,
-   "url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver",
+   "url": "https://www.xtool.com/pages/xtool-m2-color-craft-laser-cutter-engraver",
    "software": "xTool Studio",
    "business": false,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "sources": [
-    "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver"
-   ]
+    "https://www.xtool.com/pages/xtool-m2-color-craft-laser-cutter-engraver"
+   ],
+   "max_height_mm": 100,
+   "rotary": "RA3 Lite (M2 only) sold separately; optional 3W IR module"
   },
   {
    "id": "xtool-f2",
@@ -133,16 +135,19 @@
    "enclosed": null,
    "bare_metal": true,
    "cut_note": null,
-   "price": 1149,
-   "regular_price": 1299,
+   "price": 1299,
+   "regular_price": null,
    "warranty_months": 12,
-   "url": "https://www.xtool.com/collections/diy-machine1/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
+   "url": "https://www.xtool.com/pages/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
    "software": "xTool Studio",
    "business": true,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "sources": [
-    "https://www.xtool.com/collections/diy-machine1/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver"
-   ]
+    "https://www.xtool.com/pages/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver"
+   ],
+   "price_note": "Christmas sale price; was $1,149 on 2026-12-11",
+   "max_height_mm": 120,
+   "rotary": "sold separately (xTool RA3 $349 at Stemfinity; RA2 Pro)"
   },
   {
    "id": "xtool-p2s",
@@ -179,18 +184,21 @@
    "enclosed": true,
    "bare_metal": true,
    "cut_note": null,
-   "price": 3899,
-   "regular_price": null,
-   "price_note": "from price",
+   "price": 4299,
+   "regular_price": 5299,
+   "price_note": "from price (Christmas sale); comparison page lists $5,299 standard",
    "warranty_months": 12,
    "url": "https://www.xtool.com/pages/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver",
    "sources": [
     "https://www.xtool.com/pages/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver",
-    "https://uk.xtool.com/pages/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver"
+    "https://uk.xtool.com/pages/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver",
+    "https://www.xtool.com/pages/laser-machine-comparison"
    ],
    "software": "xTool Studio",
    "business": true,
-   "checked": "2026-12-11"
+   "checked": "2026-12-12",
+   "max_height_mm": 150,
+   "rotary": "sold separately (RA3 or RA2 Pro)"
   },
   {
    "id": "omtech-polar-lite-55w",
@@ -292,7 +300,7 @@
    "category": "diode",
    "laser_type": "Diode + 2W IR",
    "power_w": 20,
-   "power_note": "20W optical diode (+2W IR module)",
+   "power_note": "20W optical diode; 2W IR module sold separately (needed for bare metal per maker)",
    "work_area": "268 x 358 mm",
    "enclosed": true,
    "bare_metal": true,
@@ -300,14 +308,14 @@
    "price": 835,
    "regular_price": 1099,
    "warranty_months": 12,
-   "url": "https://www.crealityfalcon.com/collections/laser-engravers",
+   "url": "https://www.crealityfalcon.com/products/falcon-a1-pro-20w-dual-laser-engraver",
    "sources": [
-    "https://www.crealityfalcon.com/collections/laser-engravers",
-    "https://www.creality.com/products/falcon-a1-pro-20w"
+    "https://www.crealityfalcon.com/products/falcon-a1-pro-20w-dual-laser-engraver"
    ],
    "software": "Falcon Design Space (free), LightBurn, LaserGRBL",
    "business": true,
-   "checked": "2026-12-11"
+   "checked": "2026-12-12",
+   "rotary": "Rotary Kit Pro $109 (reg. $189)"
   },
   {
    "id": "creality-falcon2-pro",
@@ -369,15 +377,16 @@
    "bare_metal": false,
    "cut_note": null,
    "price": 459,
-   "regular_price": null,
-   "warranty_months": null,
-   "url": "https://atomstack.com/collections/laser-engraver",
+   "regular_price": 799,
+   "warranty_months": 12,
+   "url": "https://atomstack.com/products/atomstack-a24-pro",
    "software": null,
    "business": false,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "sources": [
-    "https://atomstack.com/collections/laser-engraver"
-   ]
+    "https://atomstack.com/products/atomstack-a24-pro"
+   ],
+   "rotary": "R6 roller $149 / R8 chuck $189"
   },
   {
    "id": "atomstack-x70-max",
@@ -464,14 +473,15 @@
    "cut_note": null,
    "price": 1499,
    "regular_price": 1799,
-   "warranty_months": null,
-   "url": "https://www.sculpfun.com/collections/laser-engraver",
+   "warranty_months": 12,
+   "url": "https://www.sculpfun.com/products/sculpfun-g20",
    "software": null,
    "business": true,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "sources": [
-    "https://www.sculpfun.com/collections/laser-engraver"
-   ]
+    "https://www.sculpfun.com/products/sculpfun-g20"
+   ],
+   "rotary": "RA Pro Max $209.99"
   },
   {
    "id": "sculpfun-g60",
@@ -487,14 +497,15 @@
    "cut_note": null,
    "price": 3599,
    "regular_price": 3999,
-   "warranty_months": null,
-   "url": "https://www.sculpfun.com/collections/laser-engraver",
+   "warranty_months": 12,
+   "url": "https://www.sculpfun.com/products/sculpfun-g60",
    "software": null,
    "business": true,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "sources": [
-    "https://www.sculpfun.com/collections/laser-engraver"
-   ]
+    "https://www.sculpfun.com/products/sculpfun-g60"
+   ],
+   "rotary": "RA Pro Max $209.99"
   },
   {
    "id": "sculpfun-v12",
@@ -518,6 +529,81 @@
    "sources": [
     "https://www.sculpfun.com/collections/laser-engraver"
    ]
+  },
+  {
+   "id": "omtech-galvo-30w",
+   "brand": "OMTech",
+   "model": "Galvo 30W Compact Integrated Fiber",
+   "category": "fiber",
+   "laser_type": "Fiber (galvo)",
+   "power_w": 30,
+   "power_note": "30W fiber, 1064 nm",
+   "work_area": "150 x 150 mm",
+   "enclosed": false,
+   "bare_metal": true,
+   "cut_note": null,
+   "price": 1499.99,
+   "regular_price": 2548.99,
+   "price_note": "$1,619.99 with 70 mm rotary bundle",
+   "warranty_months": 24,
+   "url": "https://omtech.com/products/galvo-fiber-30-30w-integrated-fiber-laser-marker-engraving-machine-with-5-9x-5-9-working-area-for-metal",
+   "sources": [
+    "https://omtech.com/products/galvo-fiber-30-30w-integrated-fiber-laser-marker-engraving-machine-with-5-9x-5-9-working-area-for-metal"
+   ],
+   "software": "LightBurn bundle option",
+   "business": true,
+   "rotary": "70 mm 3-jaw bundle +$120",
+   "checked": "2026-12-12"
+  },
+  {
+   "id": "monport-ga-mini-20w",
+   "brand": "Monport",
+   "model": "GA MINI 20W Fiber",
+   "category": "fiber",
+   "laser_type": "Q-switched fiber (galvo)",
+   "power_w": 20,
+   "power_note": "20W fiber, 1064 nm (30W $1,399, 50W $1,999)",
+   "work_area": "110 x 110 mm (spec sheet)",
+   "enclosed": false,
+   "bare_metal": true,
+   "cut_note": null,
+   "price": 1299,
+   "regular_price": 2299,
+   "warranty_months": 24,
+   "url": "https://monportlaser.com/products/ga-mini-20w-30w-50w-integrated-fiber-laser-engraver-marking-machine",
+   "sources": [
+    "https://monportlaser.com/products/ga-mini-20w-30w-50w-integrated-fiber-laser-engraver-marking-machine"
+   ],
+   "software": null,
+   "business": true,
+   "max_height_mm": 150,
+   "rotary": "80 mm 3-jaw $289.99 (maker says integrated machines need arm rotated)",
+   "checked": "2026-12-12"
+  },
+  {
+   "id": "laserpecker-lp5",
+   "brand": "LaserPecker",
+   "model": "LP5 (20W fiber + 20W diode)",
+   "category": "fiber",
+   "laser_type": "Fiber + diode",
+   "power_w": 20,
+   "power_note": "20W 1064 nm fiber (optical) + 20W 450 nm diode",
+   "work_area": null,
+   "enclosed": false,
+   "bare_metal": true,
+   "cut_note": null,
+   "price": 2699,
+   "regular_price": 3299,
+   "warranty_months": 12,
+   "url": "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver",
+   "sources": [
+    "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver"
+   ],
+   "software": "LaserPecker app",
+   "business": true,
+   "max_height_mm": 137,
+   "rotary": "Rotary Extension $349",
+   "checked": "2026-12-12"
   }
  ]
 }

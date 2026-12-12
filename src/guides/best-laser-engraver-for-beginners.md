@@ -81,7 +81,7 @@ Assumptions: $150 a year of practice wood, leather and acrylic; air assist alrea
 
 Yes. Every laser engraver needs its smoke vented outdoors or run through a rated fume extractor, even an enclosed one. An enclosure contains the beam and most of the smoke, but the smoke still has to go somewhere. xTool's safety guide says the workspace must be well ventilated ([xTool](https://support.xtool.com/article/354)). OMTech says air filtration is essential if you can't vent outdoors ([OMTech](https://help.omtechlaser.com/hc/en-us/articles/32754784799257-Do-You-Need-an-Air-Filtration-System-for-Laser-Cutter-Technology)).
 
-Owners in apartments and row houses report the most trouble. Some describe smell reaching neighbors even with venting ([LightBurn forum](https://forum.lightburnsoftware.com/t/air-smoke-removal/67461)), and others say they stopped using their laser because they couldn't extract fumes ([Hacker News thread](https://news.ycombinator.com/item?id=39141816)). If you rent, plan your venting before you buy the machine.
+Owners in apartments and row houses report the most trouble. Some describe smell reaching neighbors even with venting ([LightBurn forum](https://forum.lightburnsoftware.com/t/air-smoke-removal/67461)), and others say they stopped using their laser because they couldn't extract fumes ([Hacker News thread](https://news.ycombinator.com/item?id=39141816)). If you rent, plan your venting before you buy the machine. Our guide to [laser engraver ventilation](/guides/do-laser-engravers-need-ventilation/) compares window venting and filter units, with 3-year costs.
 
 ## Who should buy which beginner laser?
 
@@ -116,7 +116,7 @@ More on setup in our [setup and safety guides](/setup-safety/) and [diode laser 
 
 **Is a diode or CO2 laser better for beginners?** A diode laser is better for most beginners because it's cheaper, smaller and simpler. Choose CO2 if you need to cut clear acrylic, engrave glass well, or cut thick sheets quickly for a business.
 
-**Can a beginner laser engraver engrave metal or tumblers?** Blue diode machines can engrave powder-coated tumblers by removing the coating, but they do little on bare metal. For bare stainless steel, brass or silver you need an IR module (Creality Falcon A1 Pro, xTool F2) or a fiber laser. Round tumblers also need a rotary attachment.
+**Can a beginner laser engraver engrave metal or tumblers?** Blue diode machines can engrave powder-coated tumblers by removing the coating, but they do little on bare metal. For bare stainless steel, brass or silver you need an IR module (Creality Falcon A1 Pro, xTool F2) or a fiber laser. Round tumblers also need a rotary attachment; our [tumbler laser guide](/guides/best-laser-engraver-for-tumblers/) prices each setup with its rotary.
 
 **Do I need ventilation for a beginner laser engraver?** Yes. Even enclosed machines need their smoke vented outdoors or run through a rated fume extractor. OMTech prices extractors at $150 to $500, and Glowforge's Craft filter costs $399.
 

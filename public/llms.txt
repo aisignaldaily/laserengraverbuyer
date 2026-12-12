@@ -7,6 +7,12 @@ Independent buying guides by Raheel, researched from maker specifications, price
 ## Diode lasers
 - [Best Laser Engraver for Beginners (2026): 11 Machines Compared by Price, Enclosure and Software](https://laserengraverbuyer.com/guides/best-laser-engraver-for-beginners/): The best laser engraver for most beginners is an enclosed 10W-20W diode machine under $900, such as the Creality Falcon A1 or xTool M2. We compare 11 models on price, power as stated, enclosure, software and warranty, with first-year cost math and safety basics.
 
+## Laser business
+- [Best Laser Engraver for Tumblers (2026): Coated vs Bare Stainless, With the Rotary Included in the Price](https://laserengraverbuyer.com/guides/best-laser-engraver-for-tumblers/): For powder-coated tumblers, a $600-$950 diode laser plus a rotary is enough. For bare stainless, budget about $1,600 for a fiber laser and rotary, such as the OMTech Galvo 30W bundle at $1,619.99. Nine setups compared on tumbler-ready cost, bare-metal ability and height clearance.
+
+## Setup and safety
+- [Do Laser Engravers Need Ventilation? Yes, Even Enclosed Ones. Venting vs Filters, With 3-Year Costs](https://laserengraverbuyer.com/guides/do-laser-engravers-need-ventilation/): Yes. Every laser engraver needs its smoke vented outdoors or run through a fume filter, enclosed or not. Venting out a window with a $90 inline fan costs about $130 over 3 years in our example; filter units cost $978 to $1,173 once you add replacement filters. Maker rules, apartment options and owner complaints.
+
 ## Tools and site pages
 - [About us | Laser Engraver Buyer](https://laserengraverbuyer.com/about/): Who runs Laser Engraver Buyer, why we started it, and how we keep our recommendations independent.
 - [About Raheel, who runs Laser Engraver Buyer](https://laserengraverbuyer.com/author-raheel/): Raheel runs Laser Engraver Buyer, an independent site about diode, CO2, fiber and UV laser engravers and running a laser business. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.

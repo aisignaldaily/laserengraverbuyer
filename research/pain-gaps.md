@@ -25,7 +25,16 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 - Evidence: diode owners expecting metal cutting (thread in gap 2); Creality's FAQ says its blue diodes mostly mark coated metal and need the IR module for precious metals (https://www.crealityfalcon.com/collections/laser-engravers).
 - What we do: finder routes bare metal to fiber/MOPA or diode + IR (done); guides "best laser engraver for tumblers", "best laser engraver for metal".
 
+## 6. Rotary distortion on tumblers (slipping and taper) (added 2026-12-12)
+- Evidence: round logo comes out oval on some mugs with a roller rotary on a Ruida machine, blamed on slipping (https://forum.lightburnsoftware.com/t/why-does-my-engraver-sometimes-distort-my-image-on-tumblers-but-other-times-look-great/63891); egg-shaped logo on a tapered tumbler with xTool D1 + RA2 Pro (https://forum.lightburnsoftware.com/t/xtool-d1-ra2-pro-roller-and-tumbler-distortion/69087); ovals on a tapered tumbler with a K40 + HM rotary (https://forum.lightburnsoftware.com/t/rotary-issue-tapered-tumbler-causing-output-of-ovals-instead-of-circles/10722). 3+ owners, 3 brands. Creality Rotary Kit Pro reviews on Creality's page report fit problems with Falcon2 Pro and A1.
+- Why underserved: only xTool's buyer guide mentions taper compensation; roundups leave rotary price and fit out.
+- What we do: "tumbler-ready cost" and height-clearance columns (done in best-laser-engraver-for-tumblers); future database field `rotary` (added 2026-12-12) and `max_height_mm`.
+
+## 1b. Filter life and cost (adds to gap 1, 2026-12-12)
+- Glowforge owners report small filters lasting 25-30 h cutting wood and replacement prompts after a month (https://community.glowforge.com/t/filter-longevity/69707); Snapmaker owner reports smell escaping the purifier after 30 min of plywood (https://forum.snapmaker.com/t/unhappy-with-air-purifier/33649); Bambu H2D owners report acrylic odor lingering with window venting (https://forum.bambulab.com/t/laser-fume-extraction/170642). Used in do-laser-engravers-need-ventilation (3-year cost chart).
+
 ## Topic log (chosen / runner-up)
+- From 2026-12-12 the log continues in research/topic-log.md.
 - Tools built 2026-12-11: laser engraver finder, engraving business profit calculator. Next tool: "What can each laser engrave or cut?".
 - 2026-12-11 (daily run): built tool 3 "What can a laser engrave or cut?" (/what-can-a-laser-engrave/), so all three tools are live. Guide: "Best laser engraver for beginners" (slug best-laser-engraver-for-beginners, hub diode-lasers). Why: it was first in the Dec 9 autocomplete list for "best laser engraver for" (project research doc), it has buying intent, and the Jan-Mar beginner season starts within 8 weeks. This run's live Google/Bing autocomplete calls were blocked (WebFetch permission and the network allowlist), so it relied on the Dec 9 autocomplete record. Pain-gap angles used: enclosure, optical vs input power, software lock-in, hidden costs.
   Runner-ups for the next runs: "do laser engravers need ventilation" / "laser engraver for apartment" (pain gap 1), "how much does a laser engraver cost" (gap 4), "best laser engraver for tumblers" (gap 5, still in the gift season), "diode vs CO2 laser engraver", "best laser engraver for small business" (Jan-Mar business season).
