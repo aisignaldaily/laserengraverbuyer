@@ -20,3 +20,5 @@ Autocomplete: live Google/Bing suggest calls were blocked again this run (WebFet
 - "best laser engraver for small business" (autocomplete, Jan-Mar business season starts within 8 weeks) - next.
 - "laser engraver for apartment" - now partly covered by an H2 in the ventilation guide; only write separately if it shows on both engines.
 - "how much does a laser engraver cost" (pain gap 4), "best laser engraver for metal" (gap 5; reuse the fiber rows from the tumbler guide), "diode vs CO2 laser engraver", "best laser engraver for wood", "best laser engraver for leather".
+
+PRIORITY (revenue review 2026-12-13): 1) xTool X1 vs P3 (autocomplete, new flagship, high ticket) 2) how much does a laser engraver cost (all-in) 3) what can you make with a laser engraver to sell (business math, no income promise) 4) best laser engraver for small business.
