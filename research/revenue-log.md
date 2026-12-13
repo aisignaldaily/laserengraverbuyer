@@ -9,3 +9,9 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Google autocomplete "xtool x1": price, review, dimensions, x1 vs p3, release date.
 - Money: 3 live guides; xTool (6-8%, 30-day) is the main program; apply at 8-10.
 - Changed: priority topics below.
+
+## 2026-12-13: daily run
+- Published "xTool X1 vs P3" (co2-lasers): highest-ticket xTool comparison on the site, from the revenue-review priority list; xTool is the best program (6-8%, 30-day cookie). Includes cheaper OMTech/Monport alternatives so non-xTool buyers still have a click.
+- Published "How much does a laser engraver cost?" (setup-safety): buying-intent topic for the Jan-Mar beginner season; every product row links the maker store; year-one cost chart; links to the finder, profit calculator and X1 vs P3.
+- Database: added xTool X1 and P3; re-checked 9 products (prices, included items, stock) on Dec 13. Linked the cost guide from the beginners and ventilation guides.
+- Live guides now 5; affiliate applications are due at 8-10 guides (about 2 more runs at 2/day).

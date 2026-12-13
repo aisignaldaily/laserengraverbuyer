@@ -22,3 +22,24 @@ Autocomplete: live Google/Bing suggest calls were blocked again this run (WebFet
 - "how much does a laser engraver cost" (pain gap 4), "best laser engraver for metal" (gap 5; reuse the fiber rows from the tumbler guide), "diode vs CO2 laser engraver", "best laser engraver for wood", "best laser engraver for leather".
 
 PRIORITY (revenue review 2026-12-13): 1) xTool X1 vs P3 (autocomplete, new flagship, high ticket) 2) how much does a laser engraver cost (all-in) 3) what can you make with a laser engraver to sell (business math, no income promise) 4) best laser engraver for small business.
+
+## 2026-12-13 daily run (2 guides; site had 3 live guides)
+Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission timeouts; shell proxy blocks the hosts). Used the Dec 13 revenue-review record (Google: "xtool x1" -> price, review, dimensions, x1 vs p3, release date) and the task topic list. Both picks were the top two of the revenue-review PRIORITY list.
+
+### 1. "how much does a laser engraver cost" (slug how-much-does-a-laser-engraver-cost, hub setup-safety, Buying guide)
+- Why: pain gap 4 (hidden costs) as the angle, plus gap 2 (optical vs input watts) and gap 3 (software/subscriptions); Jan-Mar beginner and budget season starts within 8 weeks; commissionable brands (Creality, xTool, OMTech, Monport, AtomStack).
+- Top results read: Creality cost guide (crealityfalcon.com/blogs/laser-academy/laser-engraving-cost), Tyvok 2026 guide, dev.to, atomm.com price blog, xTool affordable-engravers blog.
+- What they lack: dated store prices per model (Tyvok's text and listings disagree; Creality's ranges contradict current store prices, e.g. "fiber begins near $10,000" vs Monport GA Mini $1,299); what's in the box vs what you still need; LightBurn Core/Pro split and $40/yr updates; filter costs; a worked year-one total. Added: 11-machine table with included/still-need columns, "what each source says" table, year-one math + chart, "What we couldn't verify".
+- FAQ phrasing: "how much does a good laser engraver cost", "how much does a laser engraver for metal cost", "how much does a laser engraving machine cost for a small business", "is lightburn a subscription", "do laser engravers cost a lot to run".
+
+### 2. "xtool x1 vs p3" (slug xtool-x1-vs-p3, hub co2-lasers, Comparison)
+- Why: in Google autocomplete for "xtool x1" (Dec 13 record); new high-ticket flagship; xTool is the main program (6-8%, 30-day).
+- Top results read: makers101 X1 vs P2S vs P3, Notebookcheck X1 review, Tom's Hardware P3 review, thecraftycatsman lineup page, xTool's own pages.
+- What they lack: owner-complaint pattern (venting/odor, inline fan noise, LightBurn lock-in with the Oct 21 LightBurn statement); 3-year cost math (duct, optional Atomm Max, P3 1,400 W draw, tube life); to-scale bed/footprint drawing; cheaper cross-brand alternatives with a LightBurn column; the point that X1+MOPA ($6,679 Nov 16) costs about the same as a base P3.
+- Pain gaps used: 3 (software lock-in), 1/1b (fumes, purifier smell).
+
+### Runner-ups for next runs
+- "what can you make with a laser engraver to sell" (revenue priority 3; Jan-Mar business season).
+- "best laser engraver for small business" (priority 4).
+- "xtool x1 review" / "xtool x1 price" (autocomplete; refresh X1 vs P3 or write when real owner feedback accumulates).
+- "diode vs CO2 laser engraver", "best laser engraver for metal", "LightBurn vs xTool Creative Space" (gap 3; now has fresh LightBurn 2.2 compatibility evidence).

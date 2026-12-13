@@ -33,6 +33,13 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 ## 1b. Filter life and cost (adds to gap 1, 2026-12-12)
 - Glowforge owners report small filters lasting 25-30 h cutting wood and replacement prompts after a month (https://community.glowforge.com/t/filter-longevity/69707); Snapmaker owner reports smell escaping the purifier after 30 min of plywood (https://forum.snapmaker.com/t/unhappy-with-air-purifier/33649); Bambu H2D owners report acrylic odor lingering with window venting (https://forum.bambulab.com/t/laser-fume-extraction/170642). Used in do-laser-engravers-need-ventilation (3-year cost chart).
 
+## 3b. LightBurn lock-in on new xTool flagships (added 2026-12-13, adds to gap 3)
+- LightBurn's official forum (Oct 21, 2026): LightBurn 2.2 supports F1, F1 Ultra, P2, P2S, preliminary F2 series; "P3 and X1 are not supported yet" (https://forum.lightburnsoftware.com/t/xtool-compatibility-update/193347). xTool's own FAQs confirm Studio-only for X1 (https://support.xtool.com/article/3924) and P3 (https://support.xtool.com/article/2553). A P3 owner comment on Tom's Hardware calls it "locked into freemium software" (https://www.tomshardware.com/maker-stem/xtool-p3-review).
+- Used in xtool-x1-vs-p3 and how-much-does-a-laser-engraver-cost (LightBurn column / software costs).
+
+## 1c. Inline fan noise and odor on big enclosed CO2 machines (added 2026-12-13, adds to gap 1)
+- P3 hands-on reviewer: inline fan whine "borderline unbearable", wears hearing protection; smoke drifts back if the hose isn't sealed (https://sawsonskates.com/xtool-p3-laser-cutter-review/). P3 owner (Tom's Hardware comments): still had to vent outside for odor, purifier filters costly and short-lived. X1 review: feeder smoke curtains not airtight (https://www.notebookcheck.net/xTool-X1-review-When-55-W-of-CO%E2%82%82-power-meets-high-speed-galvo-and-UV-lasers.1449036.0.html). Noise is a candidate database field (maker dB where published: P3 <=65 dB alone, <=68 dB with fan + purifier).
+
 ## Topic log (chosen / runner-up)
 - From 2026-12-12 the log continues in research/topic-log.md.
 - Tools built 2026-12-11: laser engraver finder, engraving business profit calculator. Next tool: "What can each laser engrave or cut?".
