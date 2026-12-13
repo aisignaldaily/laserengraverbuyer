@@ -15,3 +15,7 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Published "How much does a laser engraver cost?" (setup-safety): buying-intent topic for the Jan-Mar beginner season; every product row links the maker store; year-one cost chart; links to the finder, profit calculator and X1 vs P3.
 - Database: added xTool X1 and P3; re-checked 9 products (prices, included items, stock) on Dec 13. Linked the cost guide from the beginners and ventilation guides.
 - Live guides now 5; affiliate applications are due at 8-10 guides (about 2 more runs at 2/day).
+
+## 2026-12-13 (computer on): Search Console + Bing Webmaster check
+- Google: indexing report still processing; sitemap read Dec 13, 21 URLs.
+- Sitemaps submitted and read on both Google and Bing. Bing: 0 impressions yet. Nothing to fix; next check at the weekly review.
