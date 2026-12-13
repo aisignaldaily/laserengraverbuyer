@@ -20,6 +20,14 @@ Affiliate review site: diode, CO2, fiber and UV laser engravers and cutters, set
 - Never bid on brand names in paid ads.
 - Guides are published on a schedule and not read by a person first; the How we review page says so. Keep it true.
 
+## Golden rule: keep growing revenue, all done by AI (Raheel, 2026-12-13)
+Act as this site's revenue strategist, not just its writer. Every run, and in the weekly revenue review, look for ways to earn more within the honesty rules above:
+- Demand: follow search trends, autocomplete, Bing keyword volumes, the season calendar and news (new models, price drops, recalls, policy changes) and move the topic list toward what people are searching and buying now.
+- Money per visitor: favour commissionable products and programs with better rates or longer cookies; add or improve calculators, comparison tables, "Price check" lines and internal links that move readers toward a buying decision; fix pages that get impressions but few clicks (title, answer-first opening).
+- New income where honest: lead gen for installed products, email list, new pages or hubs that the data supports. Never fake reviews, scarcity, discounts or testing.
+- Do the improvement yourself (pages, tools, topic lists, CLAUDE.md, pain gaps) and log it in research/revenue-log.md with the date and why. Only contact raheelsohail@gmail.com when something needs Raheel: an affiliate application or terms, payment, a password or sign-in, a domain, or a decision that can't be undone.
+- When Raheel says "my computer is ON", also do the research that needs his signed-in Chrome (Search Console, Bing Webmaster, affiliate dashboards) and act on it.
+
 ## Site-specific rules
 - Safety in every guide: fumes and ventilation (vent outdoors or use a rated extractor), eye protection matched to the wavelength, fire risk (never leave a running laser unattended), and materials never to laser (PVC/vinyl and other chlorine-containing plastics, among others; cite the maker's list).
 - Laser power: say whether a figure is optical (output) or electrical (input) power as the maker states it. Cutting-depth and speed figures are the maker's claims, attributed.
