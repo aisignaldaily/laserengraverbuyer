@@ -78,7 +78,7 @@ Here's the math, so you can swap in your own numbers:
 
 Assumptions: $100 of starter wood, acrylic and blanks; about $40 of duct and a window insert; you vent outdoors rather than buy a filter. Electricity is small next to these numbers, so we left it out. Year two is mostly materials, plus optional software updates or subscriptions.
 
-If you're buying to sell what you make, run your numbers through our [engraving business profit calculator](/engraving-business-profit-calculator/). It's an example tool, not a promise of income.
+If you're buying to sell what you make, run your numbers through our [engraving business profit calculator](/engraving-business-profit-calculator/). It's an example tool, not a promise of income. For machine picks by what you'll sell, see [best laser engraver for small business](/guides/best-laser-engraver-for-small-business/).
 
 ## Is a cheap laser engraver worth it?
 

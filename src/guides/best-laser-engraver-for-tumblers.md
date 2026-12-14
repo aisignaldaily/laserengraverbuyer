@@ -84,7 +84,7 @@ Plug in your real blank cost, Etsy fees and time in our [engraving business prof
 
 ## Safety for tumbler engraving
 
-- **Fumes:** burning off powder coat makes smoke. Vent outdoors or use a rated extractor, enclosed machine or not. Our guide to [laser ventilation](/guides/do-laser-engravers-need-ventilation/) compares the options and their filter costs.
+- **Fumes:** burning off powder coat makes smoke. Vent outdoors or use a rated extractor, enclosed machine or not. Our guide to [laser ventilation](/guides/do-laser-engravers-need-ventilation/) compares the options and their filter costs. Selling tumblers alongside wood and acrylic? See our [best laser engraver for small business](/guides/best-laser-engraver-for-small-business/) picks.
 - Eyes: blue diodes are about 455 nm and fiber and IR lasers 1064 nm. Glasses rated for one don't protect against the other. Wear the right pair whenever the beam isn't fully enclosed, which is every fiber machine here except the F2 Ultra.
 - Fire: never leave a running laser alone, and keep an extinguisher nearby.
 - Never laser PVC, vinyl or other chlorine-containing plastics, or ABS ([xTool's safety guide](https://support.xtool.com/article/354)). Plastic lids and straws often aren't labelled, so take them off before engraving. Our [material chooser](/what-can-a-laser-engrave/) lists what's safe.

@@ -95,7 +95,7 @@ Owners in apartments and row houses report the most trouble. Some describe smell
 Skip it if:
 - Your main project is bare stainless tumblers or jewelry: skip blue-diode-only machines. Look at the Falcon A1 Pro (IR), the xTool F2, or a fiber laser.
 - You need to work offline or want to switch software later: skip Glowforge. It runs only through its own cloud app, and Make: magazine's reviewer couldn't use a Glowforge during an internet outage ([Make:](https://makezine.com/article/maker-news/review-glowforge-pro-laser-cutter)).
-- You haven't budgeted for the extras: venting, air assist and software can add $100 to $330. Our [laser engraver cost guide](/guides/how-much-does-a-laser-engraver-cost/) adds them up for 11 machines.
+- You haven't budgeted for the extras: venting, air assist and software can add $100 to $330. Our [laser engraver cost guide](/guides/how-much-does-a-laser-engraver-cost/) adds them up for 11 machines. Still deciding between a laser and a 3D printer? Our [3D printer vs laser engraver](/guides/3d-printer-vs-laser-engraver/) comparison covers which to buy first.
 - You plan to rely on LightBurn with xTool machines: several LightBurn forum threads report partial support for some xTool models ([example thread](https://forum.lightburnsoftware.com/t/xtool-p2s-lightburn-compatibility/156417/13)). Check the current compatibility list for your model first.
 - You can't vent outdoors and don't want to buy a filter: skip laser engraving at home for now.
 

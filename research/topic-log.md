@@ -45,3 +45,25 @@ Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission 
 - "diode vs CO2 laser engraver", "best laser engraver for metal", "LightBurn vs xTool Creative Space" (gap 3; now has fresh LightBurn 2.2 compatibility evidence).
 
 PRIORITY (Bing demand 2026-12-14): 3d printer vs laser engraver (which first) | best 3d printer for beginners | best 3d printer for small business | Bambu Lab A1 vs P1S (check models) | 3d printer cost per print. Max 1 in 3 new guides from the 3D printers hub.
+
+## 2026-12-14 daily run (2 guides; site had 5 live guides)
+Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission timeouts). Picks came from the Bing Webmaster demand check (2026-12-14, "3d printer" 124.2K vs "laser engraver" 5.9K) and the Dec 9 autocomplete record ("best laser engraver for small business"). 3D printer quota: 1 of the last 7 guides.
+
+### 1. "3d printer vs laser engraver" (slug 3d-printer-vs-laser-engraver, hub 3d-printers, Comparison)
+- Why: top of the 2026-12-14 PRIORITY list; first guide in the new 3D printers hub; crossover term a small site can win; gift season now, beginner season Jan-Mar.
+- Top results read: xTool "laser cutter vs 3d printer", Glowforge "Desktop laser or 3D printer" (2019), plus Creality/OMTech/Monport brand blogs in the SERP.
+- What they lack: current prices (Glowforge's are 2019); any cost-per-item math; fumes/ventilation (xTool never mentions it); combo-machine vs two-machine cost; owner complaints. Added: per-item math with assumptions (coaster vs phone stand, EIA power price, Bambu measured watts), 9-machine table with venting column, combo vs separate chart, H2D laser owner-complaint pattern (smoke residue, lingering smell), "What we couldn't verify".
+- Pain gaps used: 1 (fumes, apartments), 1b (purifiers catch smoke not gas).
+- FAQ phrasing: "should I buy a 3d printer or a laser engraver first", "is a laser engraver more profitable than a 3d printer", "can a 3d printer be used as a laser engraver", "what's a good cheap 3d printer and laser engraver combo".
+
+### 2. "best laser engraver for small business" (slug best-laser-engraver-for-small-business, hub laser-business, Buying guide)
+- Why: Dec 9 autocomplete record (buying intent), revenue priority 4, Jan-Mar "start a business" season within 8 weeks, commissionable brands (OMTech, Monport, xTool, Creality).
+- Top results read: xTool's own roundup (xTool-only, no prices except M2), OMTech's blog (no models, ROI ignores costs), parasite roundups (clevelandheart, mayfairfarms, talkofthehouse) claiming testing.
+- What they lack: dated prices across brands; warranty fine print on tubes/laser sources; downtime planning; year-one cost and payback math with Etsy fees. Added all four plus "What we couldn't verify".
+- NEW pain gap 7 (added below): tube/laser-source warranty shorter than machine warranty.
+
+### Runner-ups for next runs
+- "what can you make with a laser engraver to sell" (business season; link to small-business guide).
+- "best 3d printer for beginners" / "best 3d printer for small business" (3D hub; max 1 in 3).
+- "diode vs CO2 laser engraver", "best laser engraver for metal", "LightBurn vs xTool Creative Space".
+- "bambu h2d laser review" (owner feedback is growing on Bambu forum).
