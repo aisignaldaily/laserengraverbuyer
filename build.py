@@ -27,7 +27,7 @@ GA_ID = (ROOT / "ga_id.txt").read_text().strip() if (ROOT / "ga_id.txt").exists(
 TEMPLATE = (ROOT / "templates" / "base.html").read_text().replace("{{ga_id}}", GA_ID)
 GUIDES = []
 SITE_NAME = "Laser Engraver Buyer"
-HUB_NAMES = {'diode-lasers': 'Diode lasers', 'co2-lasers': 'CO2 lasers', 'fiber-uv-lasers': 'Fiber and UV lasers', 'laser-business': 'Laser business', 'setup-safety': 'Setup and safety'}
+HUB_NAMES = {'diode-lasers': 'Diode lasers', 'co2-lasers': 'CO2 lasers', 'fiber-uv-lasers': 'Fiber and UV lasers', 'laser-business': 'Laser business', 'setup-safety': 'Setup and safety', '3d-printers': '3D printers'}
 
 
 def parse(path):

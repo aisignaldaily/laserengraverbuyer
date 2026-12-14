@@ -19,3 +19,5 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 ## 2026-12-13 (computer on): Search Console + Bing Webmaster check
 - Google: indexing report still processing; sitemap read Dec 13, 21 URLs.
 - Sitemaps submitted and read on both Google and Bing. Bing: 0 impressions yet. Nothing to fix; next check at the weekly review.
+
+- 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.

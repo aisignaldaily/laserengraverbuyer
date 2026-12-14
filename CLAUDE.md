@@ -6,7 +6,7 @@ Affiliate review site: diode, CO2, fiber and UV laser engravers and cutters, set
 - Static site. Edit sources, run `python3 build.py`, commit BOTH sources and `public/`, push to `main`.
 - Cloudflare Pages serves `public/` (no build command). Pushing to `main` deploys in ~1 minute.
 - `src/pages/*.html`: page bodies with front matter (title, description). `{{guides:<hub>}}`, `{{guides:all}}`, `{{latest:N}}` insert guide cards.
-- `src/guides/<slug>.md`: articles. Front matter: title, description, hub (diode-lasers|co2-lasers|fiber-uv-lasers|laser-business|setup-safety), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
+- `src/guides/<slug>.md`: articles. Front matter: title, description, hub (diode-lasers|co2-lasers|fiber-uv-lasers|laser-business|setup-safety|3d-printers), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
 - `data/products.json`: the product database (brand, model, price, specs, official URL, source URLs, date checked). Guide tables and the tools use these numbers. Update a product's entry when you re-check it.
 - `static/`: style.css, favicon, robots.txt, `_redirects` (affiliate short links `/go/<name>`). `ga_id.txt` holds the Google Analytics ID.
 - `social/<slug>.md`: social kit per guide (not published). `research/`: not published.
@@ -34,6 +34,9 @@ Act as this site's revenue strategist, not just its writer. Every run, and in th
 - Settings advice quotes the maker's material settings library, labelled as a starting point.
 - Business/profit math is an example with assumptions shown, never a promise of income.
 - Skip weapons/gun engraving topics.
+
+## 3D printers hub (added 2026-12-14, from Bing Webmaster demand)
+Bing (3-month impressions): "3d printer" 124.2K (54.1K US) vs "laser engraver" 5.9K. The head term belongs to big publishers; win the maker/small-business crossover long tail: "3d printer vs laser engraver" (which to buy first), "best 3d printer for beginners", "best 3d printer for small business / Etsy", "Bambu Lab A1 vs P1S" (check current models), "multicolor 3d printer", "3d printer cost per print", "do 3d printers need ventilation", "xTool/Creality laser + 3d printer combos". Programs: Bambu Lab (Awin, 15-day cookie), Creality, Elegoo, Anycubic, LayerLine marketplace (Awin, 5%, 30-day). Same honesty rules: speed and quality figures are the maker's claims; ventilation and fume notes in every guide. At most 1 in 3 new guides on this site is a 3D printer guide until it proves itself in Search Console.
 
 ## Affiliate programs (apply at 8-10 guides)
 xTool (up to 6-8%, 30-day), OMTech (4%, 30-day), Glowforge (~$75/sale), The Maker's Chest (5-10%), Xlaserlab (5%, 90-day), Creality Falcon, Atomstack, Sculpfun, LaserPecker (check terms on each program page). Amazon only as backup.

@@ -43,3 +43,5 @@ Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission 
 - "best laser engraver for small business" (priority 4).
 - "xtool x1 review" / "xtool x1 price" (autocomplete; refresh X1 vs P3 or write when real owner feedback accumulates).
 - "diode vs CO2 laser engraver", "best laser engraver for metal", "LightBurn vs xTool Creative Space" (gap 3; now has fresh LightBurn 2.2 compatibility evidence).
+
+PRIORITY (Bing demand 2026-12-14): 3d printer vs laser engraver (which first) | best 3d printer for beginners | best 3d printer for small business | Bambu Lab A1 vs P1S (check models) | 3d printer cost per print. Max 1 in 3 new guides from the 3D printers hub.
