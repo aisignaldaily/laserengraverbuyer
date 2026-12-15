@@ -21,3 +21,9 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Sitemaps submitted and read on both Google and Bing. Bing: 0 impressions yet. Nothing to fix; next check at the weekly review.
 
 - 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.
+
+## 2026-12-15: daily run
+- Published "Best laser engraver for metal" (fiber-uv-lasers, hub was empty) and "Diode vs CO2 laser engraver" (co2-lasers). Both point to machines from $439 to $4,299 with maker links, and cross-link the finder, profit calculator and material tool.
+- Database: 9 machines added (ComMarker B6 and B6 MOPA, OMTech 50W and MOPA 30W, xTool F1 Ultra, Creality T1, Falcon2 40W and Pro S, Bambu R1) and 13 re-checked, so the finder has more results to show.
+- Small-business guide: added a stock note because Monport's GM20 page marks its versions unavailable; points to the OMTech instead.
+- Live guides: 9. Affiliate applications are due at 8-10 guides, so this needs Raheel now.

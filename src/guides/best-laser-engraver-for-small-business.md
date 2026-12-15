@@ -87,6 +87,8 @@ A fiber laser, if you'll mark bare stainless, aluminum or brass. Diode and CO2 l
 
 The Monport GM20 is the low-cost route at $1,325.40, but its 20W manual-focus version has a small 4.3 x 4.3 in field, and the rotary for tumblers is a separate package. The xTool F2 Ultra at $4,899 adds a 40W diode for wood and leather and does MOPA color marking on steel, in a 220 x 220 mm field. If metal is a side line, the GM20 is enough. Our [tumbler guide](/guides/best-laser-engraver-for-tumblers/) prices rotaries for each brand.
 
+**Stock note (December 15, 2026):** Monport's page now marks the GM20 versions "sold out or unavailable" even though its table says in stock. If you can't order it, the OMTech Galvo 30W at $1,499.99 is our pick in [best laser engraver for metal](/guides/best-laser-engraver-for-metal/).
+
 ## Who should skip buying a business laser right now?
 
 Skip it if you can't vent outdoors. A business runs the laser for hours, and smoke from wood, leather and acrylic has to go outside through a duct or into a rated filter, which owners say smells and costs more than expected ([our ventilation guide](/guides/do-laser-engravers-need-ventilation/) has the 3-year math). Skip a $2,000 CO2 machine if you haven't sold anything yet: a $466 Falcon A1 will tell you whether people buy your designs.

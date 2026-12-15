@@ -67,3 +67,25 @@ Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission 
 - "best 3d printer for beginners" / "best 3d printer for small business" (3D hub; max 1 in 3).
 - "diode vs CO2 laser engraver", "best laser engraver for metal", "LightBurn vs xTool Creative Space".
 - "bambu h2d laser review" (owner feedback is growing on Bambu forum).
+
+## 2026-12-15 daily run (2 guides; site had 7 live guides)
+Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission timeouts). Tried Semrush keyword reports as a substitute: account has no API units left. So phrasing was NOT re-verified on both engines today. "best laser engraver for metal" comes from the Dec 9 autocomplete record; "diode vs CO2 laser engraver" from the task topic list and three runs of runner-up lists. 3D printer quota: 1 of the last 9 guides.
+
+### 1. "best laser engraver for metal" (slug best-laser-engraver-for-metal, hub fiber-uv-lasers, Buying guide)
+- Why: Dec 9 autocomplete, buying intent, first guide in an empty hub, high-ticket commissionable machines (OMTech, xTool, Creality, Monport), Jan-Mar business season.
+- Top results read: clevercreations (last modified 2024, 4 of 6 products unavailable), laserpecker.net (own products on top, 2023-era prices), xometry (undated prices, no pick).
+- What they lack: current prices; enclosure status; depth-claim conflicts; rust risk; all-in cost with enclosure. Added all five, plus "What we couldn't verify".
+- Pain gaps used: 5, 7, new 8 and 10.
+
+### 2. "diode vs CO2 laser engraver" (slug diode-vs-co2-laser-engraver, hub co2-lasers, Comparison)
+- Why: year-round decision query, gives the co2 hub a narrow/broad entry, links diode and CO2 machines with programs.
+- Top results read: Make: (2023), tech-insider 2026 (prices disagree, no speeds), Creality, xTool, Monport and WeCreat brand pages (each favours what it sells).
+- What they lack: cut time for one job from maker settings; tube vs diode-module replacement price; "what each maker says" on tube life; freezing risk; enclosed 40W diode now costs more than an entry CO2. Added all.
+- Pain gaps used: 2, new 9.
+
+### Runner-ups for next runs
+- "what can you make with a laser engraver to sell" (Jan-Mar season; laser-business).
+- "best 3d printer for beginners" / "best 3d printer for small business" (allowed again by the 1-in-3 quota).
+- "LightBurn vs xTool Creative Space", "best enclosed laser engraver", "best laser engraver for wood".
+- "Bambu Lab R1 vs xTool P2S" (new Sept 2026 launch, $2,499 vs $2,999; Bambu pays via Awin). Needs Bambu's store page for warranty and tube price, which did not load today.
+- "CO2 laser in a cold garage" / "how to passivate laser engraved stainless" (pain gaps 8 and 9).

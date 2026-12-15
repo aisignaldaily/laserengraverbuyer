@@ -50,3 +50,15 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 - Evidence: OMTech: machines 2 years, tubes and power supplies 1 year (YL/EFR/SPT) or 6 months (other models) (https://help.omtechlaser.com/hc/en-us/articles/32395574971033); Monport GM20: 2 years, 1 year laser source (https://monportlaser.com/products/gm20-fiber-laser-machine); Glowforge business owner lost nine machines to tube failures 2019-2020, replacements carried no separate warranty, ~$1,000 out-of-warranty quote (https://community.glowforge.com/t/a-warning-for-those-considering-a-gf-based-business/71201); new Monport 40W tube fading after ~2 h (https://forum.lightburnsoftware.com/t/i-heard-a-small-pop/91783). 3+ owners/sources, 3 brands.
 - Why underserved: product pages headline "2-year warranty"; roundups never mention tube coverage.
 - What we do: warranty chart and table column in best-laser-engraver-for-small-business; candidate database field warranty_note (added for OMTech, Monport GM20).
+
+## 8. Engraved stainless steel that rusts later (added 2026-12-15)
+- Evidence: Tykma fiber owner, rust spots on annealed 300-series after dishwasher + caustic cleaner (https://sawmillcreek.org/goto/post?id=2762798); fiber-marked high-carbon stainless knife rusts at the mark when wet (https://www.bladeforums.com/threads/fiber-laser-marking-fail-newbie-question.1735640); Snapmaker 10W diode mark on 304 spotted after salt soak (https://forum.snapmaker.com/t/marking-ss-with-10w-laser/25577); xTool support confirms engraving destroys the passivation layer (https://support.xtool.com/article/2793). 3 owners, 2+ brands.
+- Why underserved: metal roundups and product pages never mention it.
+- What we do: H2 in best-laser-engraver-for-metal. Future guide idea: "how to passivate laser engraved stainless steel".
+
+## 9. Frozen coolant cracking CO2 tubes in unheated garages (added 2026-12-15)
+- Evidence: two tubes lost in a UK garage (https://forum.lightburnsoftware.com/t/laser-coolant-freezing-and-breaking-tube/126161); 60W tube cracked at mirror end (https://forum.lightburnsoftware.com/t/tube-cracked-in-freezing-uk-temps/85052?page=2); tube lost when space heater failed (https://forum.lightburnsoftware.com/t/running-a-co2-laser-in-the-winter-freezing-temperatures/157136). 3 owners; brands mostly not named. OMTech K60 operating range 5-35 C.
+- What we do: H2 in diode-vs-co2-laser-engraver; "What cools it" table column. Seasonal guide idea (now to Feb): "CO2 laser in a cold garage".
+
+## 10. Non-comparable metal depth claims (added 2026-12-15, adds to gap 2)
+- OMTech 30W 0.08 mm, Monport 0.08-0.10 mm per pass, vs SCULPFUN G20 1.5 mm / G60 3 mm and xTool F2 Ultra 1-2 mm relief. Hackster reviewer could not cut 1.5 mm stainless on F2 Ultra (claimed 2 mm). Used in best-laser-engraver-for-metal (chart).

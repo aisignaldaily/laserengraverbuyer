@@ -21,6 +21,8 @@ Bare steel is different. Creality's own spec sheet for the Falcon A1 Pro says me
 
 So ask one question before you shop: will you ever sell engraved bare-steel cups, flasks or tool tags? If not, skip fiber. It's twice the money for a job you don't need.
 
+Selling flat metal too, like tags and cards? See [best laser engraver for metal](/guides/best-laser-engraver-for-metal/), including why marked stainless can rust.
+
 ## Tumbler laser setups compared, rotary included (December 12, 2026)
 
 Every number below comes from the maker's own store page, except the xTool RA3 rotary, which xTool's page wasn't showing a price for; we used a US retailer listing. "Tumbler-ready" means the machine plus the rotary the maker lists for it. Max height is how tall an object (or a rotary with a cup on it) the maker says fits; it decides whether a 40 oz tumbler fits at all.

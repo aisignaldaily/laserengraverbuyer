@@ -8,7 +8,11 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [Best Laser Engraver for Beginners (2026): 11 Machines Compared by Price, Enclosure and Software](https://laserengraverbuyer.com/guides/best-laser-engraver-for-beginners/): The best laser engraver for most beginners is an enclosed 10W-20W diode machine under $900, such as the Creality Falcon A1 or xTool M2. We compare 11 models on price, power as stated, enclosure, software and warranty, with first-year cost math and safety basics.
 
 ## CO2 lasers
+- [Diode vs CO2 Laser Engraver: Which Should You Buy?](https://laserengraverbuyer.com/guides/diode-vs-co2-laser-engraver/): Buy a diode (from $439) for engraving and cutting wood up to about 5 mm. Buy CO2 (from $1,299.99) for clear acrylic, glass or regular cutting. Cut times, tube and module replacement costs, and the winter problem that cracks CO2 tubes. Checked December 15, 2026.
 - [xTool X1 vs P3: Which xTool CO2 Laser Should You Buy?](https://laserengraverbuyer.com/guides/xtool-x1-vs-p3/): Buy the xTool P3 (from $6,599) if you cut full sheets and need its 36 x 18 in bed and 80W tube. Buy the X1 (from $3,499) if your work fits 24.2 x 12.6 in or you want to add fiber, MOPA or UV later. Specs, 3-year costs, owner complaints and cheaper alternatives, checked December 13, 2026.
+
+## Fiber and UV lasers
+- [Best Laser Engraver for Metal (2026): Bare vs Coated](https://laserengraverbuyer.com/guides/best-laser-engraver-for-metal/): For bare stainless, brass and aluminum, the OMTech Galvo 30W fiber laser at $1,499.99 is our value pick. For coated metal only, a $439 diode is enough. 11 machines priced December 15, 2026, plus the depth claims that don't match and why marked steel can rust.
 
 ## Laser business
 - [Best Laser Engraver for Small Business (by What You Sell)](https://laserengraverbuyer.com/guides/best-laser-engraver-for-small-business/): For most new engraving shops selling wood, acrylic and leather, the OMTech Polar Lite 55W ($1,899.99) is the best value; add a Monport GM20 fiber ($1,325) for metal. 10 machines priced December 14, 2026, with the warranty fine print on tubes and laser sources.

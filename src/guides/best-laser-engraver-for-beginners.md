@@ -109,6 +109,8 @@ Skip it if:
 
 More on setup in our [setup and safety guides](/setup-safety/) and [diode laser guides](/diode-lasers/).
 
+Not sure a diode is the right type at all? Our [diode vs CO2 laser engraver](/guides/diode-vs-co2-laser-engraver/) guide compares cut times, tube costs and what each can't do.
+
 ## FAQ
 
 **What is the easiest laser engraver for beginners to use?** Glowforge's Spark ($899) and Aura ($999) need the least setup. They're enclosed and run from a browser app, but they work only with that app and need an internet connection. The Creality Falcon A1 ($439) and xTool M2 ($499) are also enclosed and come with free beginner software, and the Falcon also works with LightBurn.
