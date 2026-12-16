@@ -1,0 +1,85 @@
+---
+title: 3D Printer Cost Per Print Calculator (Filament + Power) | Laser Engraver Buyer
+description: What does one 3D print cost? Enter filament price, grams used, print hours, printer watts and your electricity rate to get cost per print, prints per spool and your margin at a selling price.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / 3D printer cost per print</p>
+<h1>How much does a 3D print cost?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Usually well under a dollar for a small part, and almost all of it is filament. Enter your own spool price, the grams and hours your slicer shows, and your electricity rate to see the cost per print. The defaults are an example, with sources below.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="cp-spool">Filament price per spool ($)</label><input id="cp-spool" type="number" min="0" step="0.5" value="17.99"><div class="hint">Default: a 1 kg spool of Bambu PLA Basic, listed at $17.99 at B&amp;H on Dec 16, 2026.</div></div>
+<div><label for="cp-kg">Spool weight (g)</label><input id="cp-kg" type="number" min="1" step="50" value="1000"></div>
+<div><label for="cp-g">Filament this print uses (g)</label><input id="cp-g" type="number" min="0" step="1" value="40"><div class="hint">From your slicer, including supports, brim and purge waste.</div></div>
+<div><label for="cp-h">Print time (hours)</label><input id="cp-h" type="number" min="0" step="0.25" value="1.5"></div>
+<div><label for="cp-printer">Printer (average watts printing PLA)</label><select id="cp-printer">
+<option value="80">Bambu Lab A1 mini: 80 W</option>
+<option value="95" selected>Bambu Lab A1: 95 W</option>
+<option value="105">Bambu Lab P1S or X1C: 105 W</option>
+<option value="110">Bambu Lab P1P: 110 W</option>
+<option value="185">Bambu Lab X1E: 185 W</option>
+<option value="197">Bambu Lab H2D: 197 W</option>
+<option value="custom">Other: type the watts</option>
+</select><div class="hint">Bambu's own measurements. Other brands: use a plug-in power meter or the maker's figure.</div></div>
+<div><label for="cp-w">Average power while printing (W)</label><input id="cp-w" type="number" min="0" step="5" value="95"><div class="hint">Hotter filaments such as ABS and enclosed chambers draw more.</div></div>
+<div><label for="cp-rate">Electricity rate (cents per kWh)</label><input id="cp-rate" type="number" min="0" step="0.1" value="18.16"><div class="hint">Default: US residential average in EIA's table. Your bill has your real rate.</div></div>
+<div><label for="cp-fail">Failed and test prints (%)</label><input id="cp-fail" type="number" min="0" max="90" step="1" value="0"><div class="hint">Share of prints you throw away. We don't have a sourced figure, so it starts at 0.</div></div>
+<div><label for="cp-price">Printer price ($, optional)</label><input id="cp-price" type="number" min="0" step="10" value="0"><div class="hint">Leave at 0 to ignore machine wear.</div></div>
+<div><label for="cp-life">Hours you expect from the printer (optional)</label><input id="cp-life" type="number" min="0" step="100" value="0"><div class="hint">Your own estimate. Makers don't publish a lifetime.</div></div>
+<div><label for="cp-sell">Selling price per print ($, optional)</label><input id="cp-sell" type="number" min="0" step="0.5" value="0"><div class="hint">Leave at 0 if you print for yourself.</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="cp-o-total">–</b><span>cost per print</span></div>
+<div><b id="cp-o-fil">–</b><span>filament</span></div>
+<div><b id="cp-o-el">–</b><span>electricity</span></div>
+<div><b id="cp-o-wear">–</b><span>machine wear</span></div>
+<div><b id="cp-o-n">–</b><span>prints per spool</span></div>
+<div><b id="cp-o-margin">–</b><span>left after costs, per print</span></div>
+</div>
+<p class="calc-note" id="cp-note"></p>
+</div>
+<h2>How is the cost per print worked out?</h2>
+<ul>
+<li><strong>Filament</strong> = spool price ÷ spool weight × grams used.</li>
+<li><strong>Electricity</strong> = watts × hours ÷ 1,000 × your rate per kWh.</li>
+<li><strong>Machine wear</strong> = printer price ÷ expected hours × print hours. It's zero until you fill in both boxes.</li>
+<li><strong>Failed prints</strong>: the sum of the three is divided by (1 − failure %), so the prints you keep carry the cost of the ones you bin.</li>
+<li><strong>Prints per spool</strong> = spool weight ÷ grams used, rounded down.</li>
+<li>It leaves out your time, nozzles and build plates, packaging, shipping, marketplace fees and taxes.</li>
+</ul>
+<h2>What does the example come to?</h2>
+<p>A 40 g phone stand that takes 1.5 hours on a Bambu Lab A1 costs about <strong>$0.75</strong>. Filament is $17.99 ÷ 1,000 g × 40 g = $0.72. Electricity is 95 W × 1.5 h = 0.14 kWh, about $0.03 at 18.16 cents per kWh. One spool makes 25 of them.</p>
+<p>So power barely matters on a small printer. Filament price and failed prints decide your cost, and print time decides how many you can make in a day. That last part is why a laser often earns more per hour than a printer: see <a href="/guides/3d-printer-vs-laser-engraver/">3D printer vs laser engraver</a>, and run the laser side in the <a href="/engraving-business-profit-calculator/">engraving business profit calculator</a>.</p>
+<h2>Where do the default numbers come from?</h2>
+<ul>
+<li><strong>Printer watts:</strong> Bambu Lab's <a href="https://wiki.bambulab.com/en/general/power-consumption">power consumption page</a> lists average power while printing PLA: A1 mini 80 W, A1 95 W, P1S and X1C 105 W, P1P 110 W, X1E 185 W, H2D 197 W. These are Bambu's measurements on short test prints, not ours.</li>
+<li><strong>Filament:</strong> <a href="https://www.bhphotovideo.com/c/product/1940045-REG/bambu_lab_a00_w01_1_75_1000_spl_us_pla_basic_ffffff.html">B&amp;H listed Bambu PLA Basic, 1 kg</a>, at $17.99 on December 16, 2026 (marked down $1 from $18.99, and temporarily out of stock that day).</li>
+<li><strong>Electricity:</strong> 18.16 cents per kWh is the US residential average in <a href="https://www.eia.gov/electricity/monthly/update/end-use.php">EIA's Electric Monthly Update</a> table as we read it on December 16, 2026 (August 2026 data). Rates vary a lot by state.</li>
+</ul>
+<p><strong>What we couldn't verify:</strong> a typical failure rate or a printer's lifetime in hours. No maker we checked publishes either, so both boxes start at 0 and are yours to fill in. We haven't tested these printers; the tool is researched from specs and prices.</p>
+<p><strong>Safety:</strong> print in a ventilated room, and follow the maker's guidance for ABS, ASA and resin, which give off more fumes than PLA. Don't leave a printer running where a fault couldn't be noticed.</p>
+<h2>Related tools</h2>
+<ul><li><a href="/engraving-business-profit-calculator/">Engraving side-business profit calculator</a></li><li><a href="/laser-engraver-finder/">Which laser engraver should I buy?</a></li></ul>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};function v(i){var x=parseFloat($(i).value);return isFinite(x)&&x>0?x:0}
+function m(x){return (x<0?"−$":"$")+Math.abs(x).toFixed(2)}
+function calc(){var kg=v("cp-kg"),g=v("cp-g"),h=v("cp-h"),fail=Math.min(v("cp-fail"),90)/100;
+var fil=kg>0?v("cp-spool")/kg*g:0,el=v("cp-w")*h/1000*v("cp-rate")/100;
+var wear=(v("cp-price")>0&&v("cp-life")>0)?v("cp-price")/v("cp-life")*h:0;
+var k=1/(1-fail),total=(fil+el+wear)*k;
+$("cp-o-fil").textContent=m(fil*k);$("cp-o-el").textContent=m(el*k);
+$("cp-o-wear").textContent=wear>0?m(wear*k):"Not counted";$("cp-o-total").textContent=m(total);
+$("cp-o-n").textContent=(kg>0&&g>0)?Math.floor(kg/g).toLocaleString():"–";
+var sell=v("cp-sell");$("cp-o-margin").textContent=(sell>0&&total>0)?m(sell-total):"–";
+var note="Example only. Uses the numbers you entered; it leaves out your time, fees, packaging and shipping.";
+if(g<=0&&h<=0)note="Enter the grams and hours your slicer shows for this print.";
+else if(sell>0&&sell<total)note="At these numbers each print sells for less than it costs to make.";
+else if(fail>0)note="Each figure includes a "+Math.round(fail*100)+"% allowance for failed prints. It leaves out your time, fees, packaging and shipping.";
+$("cp-note").textContent=note;}
+$("cp-printer").addEventListener("change",function(){if(this.value!=="custom"){$("cp-w").value=this.value}else{$("cp-w").focus()}calc()});
+$("cp-w").addEventListener("input",function(){var s=$("cp-printer"),w=String(parseFloat(this.value)),hit="custom";for(var i=0;i<s.options.length;i++){if(s.options[i].value===w)hit=w}s.value=hit});
+document.querySelectorAll('.calc input').forEach(function(i){i.addEventListener('input',calc)});calc();})();
+</script>

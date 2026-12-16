@@ -32,7 +32,7 @@ The last row is the money row. Personalization is the easiest thing to sell, and
 
 For most people selling online or at markets, the laser. Material cost per item is similar on both machines; the difference is how many items you can finish in an hour.
 
-Here's a worked example with our assumptions shown. Your numbers will differ, so run your own in the [engraving business profit calculator](/engraving-business-profit-calculator/). It's an example tool, not a promise of income.
+Here's a worked example with our assumptions shown. Your numbers will differ, so run your own in the [engraving business profit calculator](/engraving-business-profit-calculator/). It's an example tool, not a promise of income. For the printer side, the [3D printer cost per print calculator](/3d-printer-cost-per-print-calculator/) does the filament and power math with your own numbers.
 
 - **Laser coaster:** a 4 in coaster cut from 3 mm basswood. At $17.99 for six sheets, each 12 x 12 in sheet is $3.00, and nine coasters fit on one, so the wood is $0.33. Assume 5 minutes of engraving and cutting on a 10W diode: power is 120 W x 5 min = 0.01 kWh, about $0.002 at the [US average 18.17 cents/kWh](https://www.eia.gov/electricity/monthly/update/end-use.php) (EIA, September 2026). That's about 12 coasters an hour.
 - **3D-printed phone stand:** 40 g of PLA at $17.99/kg is $0.72. Assume 1.5 hours on an A1: 95 W x 1.5 h = 0.14 kWh, about $0.03. That's under one item an hour per printer, though you can fill the plate and let it run while you do something else.

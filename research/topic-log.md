@@ -89,3 +89,14 @@ Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission 
 - "LightBurn vs xTool Creative Space", "best enclosed laser engraver", "best laser engraver for wood".
 - "Bambu Lab R1 vs xTool P2S" (new Sept 2026 launch, $2,499 vs $2,999; Bambu pays via Awin). Needs Bambu's store page for warranty and tube price, which did not load today.
 - "CO2 laser in a cold garage" / "how to passivate laser engraved stainless" (pain gaps 8 and 9).
+
+## 2026-12-16 weekly revenue review: priorities for the daily task
+Autocomplete: Google and Bing suggest URLs were blocked again (WebFetch permission timeout on suggestqueries.google.com and api.bing.com), so phrasing below comes from WebSearch result titles and the earlier records, NOT from live autocomplete. Re-verify when the suggest calls work.
+
+PRIORITY (replaces the Dec 13 list; items 1 and 2 of that list are published):
+1. "what can you make with a laser engraver to sell" (laser-business; Jan-Mar business season starts within 8 weeks). Link the profit calculator.
+2. "how much does it cost to 3D print" / "3d printer cost per print" (3d-printers hub, How-to). The calculator is live at /3d-printer-cost-per-print-calculator/ and has no guide feeding it yet. Top results (Prusa calculator, Snapmaker, Flashforge, Qidi, eufyMake blogs) are maker blogs; none shows dated spool prices across brands or per-printer watts from the maker side by side. Angle: filament vs power vs failed prints, with a cross-brand spool price table checked that day. Counts toward the 1-in-3 quota.
+3. "best 3d printer for beginners" (3d-printers hub). Anycubic (5%+, 60-day), Elegoo (from 5%, 30-day) and Bambu (15-day) are all on Awin, which Raheel can now join.
+4. "Bambu Lab R1 vs xTool P2S" (co2-lasers; $2,499 vs $2,999 on Dec 15). Only if Bambu's store page loads for warranty and tube price.
+5. Refresh "xTool X1 vs P3" when xTool's product pages show prices again: on Dec 16 the X1 page showed "Out of Stock" beside Single CO2 and CO2 + Diode Galvo and no readable prices, so the Dec 13 prices could not be re-checked.
+Still queued: "best laser engraver for wood", "best enclosed laser engraver", "LightBurn vs xTool Creative Space", pain gaps 8 and 9.

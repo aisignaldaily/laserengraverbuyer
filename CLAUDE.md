@@ -40,6 +40,7 @@ Bing (3-month impressions): "3d printer" 124.2K (54.1K US) vs "laser engraver" 5
 
 ## Affiliate programs (apply at 8-10 guides)
 xTool (up to 6-8%, 30-day), OMTech (4%, 30-day), Glowforge (~$75/sale), The Maker's Chest (5-10%), Xlaserlab (5%, 90-day), Creality Falcon, Atomstack, Sculpfun, LaserPecker (check terms on each program page). Amazon only as backup.
+Terms re-read 2026-12-16 (program pages; details and URLs in research/revenue-log.md). Awin account approved Dec 16, so Awin-hosted programs come first: Anycubic (5%+, 60-day, Awin or Impact), Elegoo (from 5%, 30-day, Awin), LayerLine (5%, 30-day, Awin), Creality (1-8%, 30-day, Awin for 'existing and preferred publishers', else Impact), Bambu Lab (Awin, 15-day, rate varies by product and is not published). xTool's own page now says 4-6% (not 6-8%) and names no network or cookie; OMTech 4%, 30-day is listed on FlexOffers, no Awin listing found.
 
 ## SEO / AEO checklist for every guide
 Searcher-wording title and H2s (from Google/Bing autocomplete); answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced, drawn from data/products.json); who should skip it (format varies per the Voice section); true cost-to-own math with assumptions shown; FAQ in searcher wording (bold questions or H3s under an "FAQ" H2); 3-5 internal links including the matching tool; visible updated date; sources. Never pad or duplicate; drop a weak topic.

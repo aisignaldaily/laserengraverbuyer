@@ -27,3 +27,29 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Database: 9 machines added (ComMarker B6 and B6 MOPA, OMTech 50W and MOPA 30W, xTool F1 Ultra, Creality T1, Falcon2 40W and Pro S, Bambu R1) and 13 re-checked, so the finder has more results to show.
 - Small-business guide: added a stock note because Monport's GM20 page marks its versions unavailable; points to the OMTech instead.
 - Live guides: 9. Affiliate applications are due at 8-10 guides, so this needs Raheel now.
+
+## 2026-12-16: weekly revenue review
+Found:
+- Demand: live Google/Bing autocomplete was blocked again (WebFetch would not open suggestqueries.google.com or api.bing.com), so no fresh suggest data; used WebSearch. The 3D printers hub (Bing "3d printer" 124.2K impressions, Dec 14 check) had 1 guide and no tool. Search results for "3d printer cost per print" are maker calculators and blogs (Prusa, Snapmaker, Flashforge, Qidi, eufyMake).
+- News: xTool runs Christmas and New Year sale pages. The New Year page showed savings labels only (P2S "Save $1,100", F1 Ultra "Save $600", S1 10W "Save $250") with no final prices or end date readable. The X1 product page showed "Out of Stock" beside Single CO2 and CO2 + Diode Galvo and no readable prices, and its launch offers ended Dec 6. So no xTool price could be re-checked today and no Price check line or products.json entry was changed.
+- Program terms read today (nothing applied for):
+  - xTool: "up to 6% (4%-6%)", cookie and network not stated on https://www.xtool.com/pages/affiliate-program. This is lower than the 6-8% we had. Awin lists an xTool DE program with a 30-day cookie (https://ui.awin.com/merchant-profile/54429); we did not find a US xTool program on Awin.
+  - OMTech: 4% per sale, 30-day cookie, listed on FlexOffers (https://www.flexoffers.com/affiliate-programs/omtech-laser-affiliate-program/). No Awin listing found.
+  - Bambu Lab: on Awin, 15-day cookie, "different commission rates on selected products", rate not published (https://ui.awin.com/merchant-profile/46345).
+  - Creality: Impact for new partners, Awin "for existing & preferred publishers" (https://www.creality.com/pages/affiliate-program); Awin profile says 1%-8%, 30-day cookie (https://ui.awin.com/merchant-profile/97013).
+  - Anycubic: starts at 5% plus bonuses, 60-day cookie, Impact or Awin (https://store.anycubic.com/pages/affiliate-program).
+  - Elegoo: "5%+" on its own page, which names ShareASale and Impact (https://us.elegoo.com/pages/elegoo-affiliate-impact-awin); Awin profile says from 5%, 30-day cookie (https://ui.awin.com/merchant-profile/61127).
+  - LayerLine: 5% on all sales, 30-day cookie, Awin (https://ui.awin.com/merchant-profile/127141).
+  - Some of these pages came back as stored copies (Awin profiles dated late October), so confirm the terms inside the Awin dashboard before joining.
+- Competitor gap: Prusa's price calculator takes a g-code file, labor, markup and machine payback but has no per-printer power presets and no sourced default prices. Ours is simpler and shows where each default comes from.
+
+Changed:
+- New tool: /3d-printer-cost-per-print-calculator/ (src/pages/3d-printer-cost-per-print-calculator.html). Inputs are all the reader's own; defaults are sourced: $17.99 per 1 kg Bambu PLA Basic at B&H (Dec 16, out of stock that day), 18.16 cents/kWh from EIA's table (August 2026 data as fetched Dec 16; the Dec 14 guide recorded 18.17 for September, so EIA's page or our copy may differ by a month), and Bambu's own average-watts figures (A1 mini 80, A1 95, P1S/X1C 105, P1P 110, X1E 185, H2D 197). Failure rate and printer lifetime start at 0 because we found no sourced figure. Why: gives the highest-demand hub a tool, and it links to the 3D printer vs laser guide and the profit calculator, which point at commissionable machines.
+- Linked it from tools.html (title and description widened to cover 3D printers), the 3D printers hub page, the profit calculator and the 3D printer vs laser engraver guide (one sentence; no prices touched, so the updated date stays Dec 14).
+- CLAUDE.md affiliate line: added today's terms and which programs are on Awin. topic-log.md: new priority list.
+- Checked: the finder and material tool read data/products.json at build time, so the 9 machines added Dec 15 already appear there. No change needed.
+
+Watch next week:
+- Whether xTool's X1 and P3 pages show prices and stock again; then refresh X1 vs P3 with a dated Price check.
+- Bambu's Christmas price list ends January 5, 2027; the 3D printer vs laser guide quotes it and needs a refresh after that date.
+- Search Console: impressions for the new calculator and the 3D hub.
