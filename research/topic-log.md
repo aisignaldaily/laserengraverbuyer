@@ -100,3 +100,25 @@ PRIORITY (replaces the Dec 13 list; items 1 and 2 of that list are published):
 4. "Bambu Lab R1 vs xTool P2S" (co2-lasers; $2,499 vs $2,999 on Dec 15). Only if Bambu's store page loads for warranty and tube price.
 5. Refresh "xTool X1 vs P3" when xTool's product pages show prices again: on Dec 16 the X1 page showed "Out of Stock" beside Single CO2 and CO2 + Diode Galvo and no readable prices, so the Dec 13 prices could not be re-checked.
 Still queued: "best laser engraver for wood", "best enclosed laser engraver", "LightBurn vs xTool Creative Space", pain gaps 8 and 9.
+
+## 2026-12-16 daily run (2 guides; site had 9 live guides)
+Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission timeouts), so phrasing was NOT re-verified on both engines. Used WebSearch result pages as the demand signal (many brand pages and roundups target both exact phrases). No 3D printer guide this run (1 of 11).
+
+### 1. "what can you make with a laser engraver to sell" (slug what-can-you-make-with-a-laser-engraver-to-sell, hub laser-business, How-to)
+- Why: task topic list, runner-up in four runs, revenue priority 3, Jan-Mar business season within 8 weeks; feeds the profit calculator and small-business guide.
+- Top results read: xTool profitable products, makers101 ideas, OMTech Etsy pricing guide, CraftsTrack price list, The Craft Map.
+- What they lack: minutes allowed per item at a set wage; blank prices linked to a store; Etsy's original-design rule; CPSC children's rules (xTool and makers101); owner reports of weak sales. Added all, plus a tumbler-price table where sources disagree.
+- Pain gap used: new 12.
+
+### 2. "best enclosed laser engraver" (slug best-enclosed-laser-engraver, hub diode-lasers, Buying guide)
+- Why: task topic list, buying intent, commissionable brands (Creality, xTool, OMTech, WeCreat), Jan-Mar beginner season.
+- Top results read: Tom's Hardware best picks, acfc.org and ovrclock.com (parasite roundups: no prices, Amazon links, claimed tests).
+- What they lack: object height, laser class with a riser, dated prices, venting kit in the box. Added all, plus setup cost (M2 $539 vs A1 $569) and the M2 100 mm vs 26 mm conflict.
+- Pain gaps used: 1, 3, new 11.
+
+### Runner-ups for next runs
+- "Bambu Lab R1 vs xTool P2S" (needs Bambu's store page for warranty and current price; failed to load again Dec 16).
+- "best 3d printer for beginners" / "best 3d printer for small business" (quota allows it).
+- "LightBurn vs xTool Creative Space", "best laser engraver for wood", "best laser engraver for leather".
+- "can you sell laser cut items on Etsy" (new, from gap 12; check autocomplete first).
+- "CO2 laser in a cold garage" (season now to Feb).

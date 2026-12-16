@@ -79,7 +79,7 @@ Now a worked payback example. It's an illustration with our assumptions, not a p
 - Left over: about $9.98 per ornament before packaging, shipping, ads and your time.
 - To cover $2,328 you'd need about 234 sales.
 
-Change any number in our [engraving business profit calculator](/engraving-business-profit-calculator/). Selling price and how many you actually sell are the two that matter most, and nobody can promise either.
+Change any number in our [engraving business profit calculator](/engraving-business-profit-calculator/). Selling price and how many you actually sell are the two that matter most, and nobody can promise either. For ten products with today's blank prices and how long you can spend on each, see [what you can make with a laser engraver to sell](/guides/what-can-you-make-with-a-laser-engraver-to-sell/).
 
 ## Which type of laser should a small business buy for metal?
 

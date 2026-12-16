@@ -87,7 +87,7 @@ Owners in apartments and row houses report the most trouble. Some describe smell
 
 **Good for:**
 - Gifts and crafts at home (wood signs, leather tags, cards): an enclosed 10W-20W diode such as the Falcon A1 or xTool M2.
-- Families with kids or pets in the house: enclosed machines only. Glowforge and the Falcon A1 series keep the beam inside the lid.
+- Families with kids or pets in the house: enclosed machines only. Glowforge and the Falcon A1 series keep the beam inside the lid. Check the height of what you'll engrave first, though: A1 owners report very little clearance, and our [enclosed laser guide](/guides/best-enclosed-laser-engraver/) lists what fits in each machine.
 - Beginners who want the least setup: Glowforge, if a browser-only workflow suits you.
 - A garage or workshop with room to vent: an open-frame Falcon2 22W or AtomStack A24 Pro, which give big beds for little money.
 - Clear acrylic signs, or a planned side business: a CO2 machine such as the OMTech Polar Lite 55W.

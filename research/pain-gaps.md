@@ -62,3 +62,14 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 
 ## 10. Non-comparable metal depth claims (added 2026-12-15, adds to gap 2)
 - OMTech 30W 0.08 mm, Monport 0.08-0.10 mm per pass, vs SCULPFUN G20 1.5 mm / G60 3 mm and xTool F2 Ultra 1-2 mm relief. Hackster reviewer could not cut 1.5 mm stainless on F2 Ultra (claimed 2 mm). Used in best-laser-engraver-for-metal (chart).
+
+## 11. Enclosed lasers: little headroom and weak built-in fans (added 2026-12-16)
+- Evidence: Falcon A1 owners must remove the bottom panel for items over about 5 mm on the honeycomb, then fumes escape; fan underpowered and stops soon after a job (https://forum.creality.com/t/falcon-a1-10w-feeling-a-bit-ripped-off/45537); A1 reviewer needed powered extraction (https://grouchyfarmer.com/2025/06/05/laser-engravers-creality-falcon-a1-review/); Tom's Hardware lists a weak exhaust fan on the A1 Pro (https://www.tomshardware.com/maker-stem/creality-falcon-a1-pro-20-watt-review); A1C head jammed on a bowl rim (https://3dprinting.com/reviews/hands-on-review-creality-falcon-a1c-enclosed-laser-engraver/). Mostly Creality; xTool contradicts itself on the M2 (100 mm sales page vs 26 mm FAQ https://support.xtool.com/article/3324).
+- Related: adding a riser turns the P2S (https://support.xtool.com/article/904) and Bambu R1 (https://makers101.com/bambu-lab-r1/) into Class 4 machines.
+- Why underserved: "best enclosed" roundups print bed size, never object height or class with a riser.
+- What we do: height and class columns in best-enclosed-laser-engraver; database fields max_height_mm, height_note, safety_class.
+
+## 12. Selling is harder than making (added 2026-12-16)
+- Evidence: LightBurn forum owners: Etsy "a waste", signs take too long (https://forum.lightburnsoftware.com/t/selling-your-work-who-does-it/103253); 16 laser vendors across 3 shows, sales "just OK" (https://forum.lightburnsoftware.com/t/some-tips-on-craft-shows/186696); no steady customers (https://forum.lightburnsoftware.com/t/im-shifting-my-focus-from-trying-to-sell-to-enjoying-the-craft/184810). 5+ owners.
+- Why underserved: brand idea lists quote $55-$160 an hour without design or message time, and skip Etsy's original-design rule and CPSC children's rules.
+- What we do: "minutes you can spend" column in what-can-you-make-with-a-laser-engraver-to-sell. Ideas: "can you sell laser cut items on Etsy", "laser engraving pricing guide".

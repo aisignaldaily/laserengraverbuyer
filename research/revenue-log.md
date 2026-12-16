@@ -53,3 +53,10 @@ Watch next week:
 - Whether xTool's X1 and P3 pages show prices and stock again; then refresh X1 vs P3 with a dated Price check.
 - Bambu's Christmas price list ends January 5, 2027; the 3D printer vs laser guide quotes it and needs a refresh after that date.
 - Search Console: impressions for the new calculator and the 3D hub.
+
+## 2026-12-16: daily run
+- Published "What can you make with a laser engraver to sell" (laser-business) and "Best enclosed laser engraver" (diode-lasers). The first leads into the profit calculator, small-business guide and the xTool M2; the second compares 11 machines from $269 to $2,999 with store links.
+- Database: 4 machines added (Creality Falcon A1C, SCULPFUN E1 Pro, WeCreat Vision, xTool S1 40W), 6 re-checked, with object height and laser class fields.
+- Added links from the small-business, ventilation and beginner guides.
+- WeCreat is not on the affiliate list yet; worth checking for a program.
+- Live guides: 11. The site is past the 8-10 guides needed for affiliate applications (needs Raheel).
