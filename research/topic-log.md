@@ -130,3 +130,18 @@ Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission 
 - Gaps: Bambu A1/P2S store pages failed to load (client_error); Kobra X and A1 mini Combo copies undated; table has 7 rows, not 8+.
 - /go/anycubic-kobra-x added (Awin 129417 deep link); click-tested Dec 17: lands on the Kobra X page with Awin tracking (source=aw, id 3190435).
 - Runner-ups: "best 3d printer for small business / Etsy", "best 3d printer for kids", "Bambu A1 mini vs Elegoo Centauri Carbon 2", "best multicolor 3d printer", "do 3d printers need ventilation".
+
+## 2026-12-17 daily run, afternoon (1 guide; site had 12 live guides)
+Autocomplete: Google and Bing suggest URLs blocked again (WebFetch permission timeouts). Phrase comes from the Dec 9 autocomplete record ("best laser engraver for" -> wood); not re-verified on Bing today.
+
+### "best laser engraver for wood" (slug best-laser-engraver-for-wood, hub diode-lasers, Buying guide)
+- Why: buying intent, queued in five runs, Jan-Mar beginner season within 8 weeks, commissionable brands (Creality, xTool, OMTech, Bambu). Not a 3D printer guide (2 of 13).
+- Top results read: Tom's Hardware best picks (one wood thickness figure, no plywood), kiddofspeed.com (15 "tested" models, one price, implausible specs), engraverhq.pages.dev (old prices, no speeds), Creality's wood page (no thickness, speed or price). The rest of page one is parasite roundups.
+- What they lack: cutting speed at each thickness; sales claim vs settings page; 10W vs 40W payback; plywood glue failures. Added all four, plus setup totals and "What we couldn't verify".
+- Pain gaps used: 2 (new 2b), 4, new 13.
+
+### Runner-ups for next runs
+- "Bambu Lab R1 vs xTool P2S" (R1 now priced at shop3duniverse, $2,499; specs at MatterHackers).
+- "LightBurn vs xTool Creative Space" (page one is mostly spam pages plus xTool's own blog, so winnable).
+- "best plywood for laser cutting" (new, from gap 13), "best laser engraver for leather", "CO2 laser in a cold garage" (season now to Feb).
+- "3d printer cost per print" (calculator has no guide yet), "best 3d printer for small business" (quota).

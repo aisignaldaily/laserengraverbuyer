@@ -84,7 +84,7 @@ A filter is the pricier route. WeCreat's extractor is [$599](https://wecreat.com
 
 The OMTech Polar Lite at $1,899.99, if you cut often or want clear acrylic. It's a 55W CO2 laser with built-in exhaust fans and a 24-month machine warranty. It's also the cheapest CO2 machine on this list. The R1 at $2,499 gets you a larger bed, but Tom's Hardware called it the [loudest laser it had reviewed](https://makers101.com/bambu-lab-r1/), and we couldn't find its warranty terms.
 
-We'd skip the Aura for cutting. It's a 6W machine with 19 mm of headroom, and $999 is twice the price of the M2. It makes sense if you want Glowforge's very simple app and only do thin sheets. See [diode vs CO2](/guides/diode-vs-co2-laser-engraver/) for cut times side by side.
+We'd skip the Aura for cutting. It's a 6W machine with 19 mm of headroom, and $999 is twice the price of the M2. It makes sense if you want Glowforge's very simple app and only do thin sheets. See [diode vs CO2](/guides/diode-vs-co2-laser-engraver/) for cut times side by side, or [best laser engraver for wood](/guides/best-laser-engraver-for-wood/) for how thick each one really goes.
 
 ## When is an open-frame laser the better buy?
 

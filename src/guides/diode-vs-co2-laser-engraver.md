@@ -38,7 +38,7 @@ About 2.5 times faster than a 40W diode, and about 6 times faster than a 10W one
 
 The CO2 figure is xTool's [35 mm per second for the P2S](https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter). The diode figures are from [Creality's material settings](https://www.crealityfalcon.com/blogs/crealityfalcon-tutorial/creality-falcon-laser-series-material-settings): 350 mm a minute at 10W, 500 at 20W, 550 at 22W and 850 at 40W, all at 100% power in one pass. Treat them as starting points, since every maker picks a flattering sheet of wood.
 
-Twenty-three extra minutes doesn't matter if you make one batch on a Sunday. It matters a lot if you do ten batches a week.
+Twenty-three extra minutes doesn't matter if you make one batch on a Sunday. It matters a lot if you do ten batches a week. For thicker boards, our [wood laser guide](/guides/best-laser-engraver-for-wood/) shows how quickly each power level slows down.
 
 ## Is a 40W diode laser as good as a CO2 laser?
 

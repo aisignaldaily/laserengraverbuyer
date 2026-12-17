@@ -73,3 +73,11 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 - Evidence: LightBurn forum owners: Etsy "a waste", signs take too long (https://forum.lightburnsoftware.com/t/selling-your-work-who-does-it/103253); 16 laser vendors across 3 shows, sales "just OK" (https://forum.lightburnsoftware.com/t/some-tips-on-craft-shows/186696); no steady customers (https://forum.lightburnsoftware.com/t/im-shifting-my-focus-from-trying-to-sell-to-enjoying-the-craft/184810). 5+ owners.
 - Why underserved: brand idea lists quote $55-$160 an hour without design or message time, and skip Etsy's original-design rule and CPSC children's rules.
 - What we do: "minutes you can spend" column in what-can-you-make-with-a-laser-engraver-to-sell. Ideas: "can you sell laser cut items on Etsy", "laser engraving pricing guide".
+
+## 13. Plywood that won't cut through in spots (added 2026-12-17)
+- Evidence: 50W CO2 owner, WBP-glue 4 mm birch dropped from 10 to 2 mm/s and caught fire (https://forum.lightburnsoftware.com/t/new-batch-of-ply-wont-cut-whats-wrong-with-the-material/153130); 60W CO2 owner, 1/4 in ply attached in patches after two passes (https://forum.lightburnsoftware.com/t/issues-cutting-1-4-plywood-with-60watt/46686); Glowforge (https://community.glowforge.com/t/problems-cutting-plywood/96590); Snapmaker (https://forum.snapmaker.com/t/laser-cant-cut-2-2mm-plywood/12662); several owners in https://forum.lightburnsoftware.com/t/is-this-plywood-unsuitable-for-laser/187366?page=2. 5+ owners, 3+ brands.
+- Why underserved: roundups quote a thickness and never mention glue type, knots or grade.
+- What we do: H2 in best-laser-engraver-for-wood. Guide idea: "best plywood for laser cutting" (cheap, commissionable materials; check autocomplete).
+
+## 2b. Sales-page thickness vs the same maker's settings page (added 2026-12-17, adds to gap 2)
+- Falcon A1 Pro 10 mm "one pass" vs two passes; Falcon CR 10W 12 mm vs 6 mm; xTool M2 10W 8 mm single pass vs two in FAQ 3324; WeCreat Vision 3 mm at 15 vs 7 vs 8 mm/s. Owner/reviewer: CNX A1 Pro 10 mm not through after 7 passes; Snapmaker 10W 8 mm "a lie". Links in best-laser-engraver-for-wood. Database field wood_cut_settings added.
