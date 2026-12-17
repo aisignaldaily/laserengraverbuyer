@@ -62,3 +62,6 @@ Watch next week:
 - Live guides: 11. The site is past the 8-10 guides needed for affiliate applications (needs Raheel).
 ## 2026-12-17 Anycubic US approved on Awin (mid 129417)
 Added /go/anycubic (store.anycubic.com home; check destination domain before first use). No Anycubic mentions on the site yet: use it in the 3D printer hub guides.
+
+## 2026-12-17 Awin demand-vs-commission scan (Google and Bing autocomplete, 6 seeds)
+Both engines agree on: 3D printer for beginners / kids / home use (Bing adds small business, multicolor, car parts), robot vacuum for pet hair / carpet / hardwood, pickleball paddles and shoes, standing desk and mattress head terms, e-bike for seniors / adults. Best fit for us: 3D printer long tail here (Anycubic approved; Bambu, Elegoo, Creality pending), then air purifiers (homepowerandair), robot vacuums as a possible lawnandpoolrobots hub, Hydragun for Stillwater. Hold: e-bikes (injury liability, crowded), mattresses (health-flavoured demand). No volumes pulled; autocomplete shows what people type, not how many.
