@@ -122,3 +122,11 @@ Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission 
 - "LightBurn vs xTool Creative Space", "best laser engraver for wood", "best laser engraver for leather".
 - "can you sell laser cut items on Etsy" (new, from gap 12; check autocomplete first).
 - "CO2 laser in a cold garage" (season now to Feb).
+
+## 2026-12-17 "best 3d printer for beginners" (slug best-3d-printer-for-beginners, hub 3d-printers, Buying guide; 2 of 12 on the 3D hub, within quota)
+- Autocomplete (Google and Bing via Chrome, Dec 17): "best 3d printer for beginners", "for kids", "for home use", "for beginners 2026" appear on BOTH engines; Bing adds "small business", "multicolor prints", "car parts".
+- Top results read (search snippets): Tom's Hardware, All3DP, SlashGear, BGR, Bambu blog. They lack: dated per-maker prices side by side, warranty and noise as the maker states them, what multicolor waste costs per print, owner-complaint pattern. Added all, plus a "what we couldn't verify" list.
+- Pain gap: multicolor purge waste and AMS Lite feed failures (Bambu forum threads, Fabbaloo, Micro Center). Waste percentages in the cost table are our assumptions, labelled so.
+- Gaps: Bambu A1/P2S store pages failed to load (client_error); Kobra X and A1 mini Combo copies undated; table has 7 rows, not 8+.
+- /go/anycubic-kobra-x added (Awin 129417 deep link); NOT click-tested yet, destination to verify in Chrome.
+- Runner-ups: "best 3d printer for small business / Etsy", "best 3d printer for kids", "Bambu A1 mini vs Elegoo Centauri Carbon 2", "best multicolor 3d printer", "do 3d printers need ventilation".
