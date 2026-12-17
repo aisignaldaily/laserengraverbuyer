@@ -60,3 +60,5 @@ Watch next week:
 - Added links from the small-business, ventilation and beginner guides.
 - WeCreat is not on the affiliate list yet; worth checking for a program.
 - Live guides: 11. The site is past the 8-10 guides needed for affiliate applications (needs Raheel).
+## 2026-12-17 Anycubic US approved on Awin (mid 129417)
+Added /go/anycubic (store.anycubic.com home; check destination domain before first use). No Anycubic mentions on the site yet: use it in the 3D printer hub guides.
