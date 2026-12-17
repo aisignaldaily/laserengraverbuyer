@@ -128,5 +128,5 @@ Autocomplete: live Google/Bing suggest calls blocked again (WebFetch permission 
 - Top results read (search snippets): Tom's Hardware, All3DP, SlashGear, BGR, Bambu blog. They lack: dated per-maker prices side by side, warranty and noise as the maker states them, what multicolor waste costs per print, owner-complaint pattern. Added all, plus a "what we couldn't verify" list.
 - Pain gap: multicolor purge waste and AMS Lite feed failures (Bambu forum threads, Fabbaloo, Micro Center). Waste percentages in the cost table are our assumptions, labelled so.
 - Gaps: Bambu A1/P2S store pages failed to load (client_error); Kobra X and A1 mini Combo copies undated; table has 7 rows, not 8+.
-- /go/anycubic-kobra-x added (Awin 129417 deep link); NOT click-tested yet, destination to verify in Chrome.
+- /go/anycubic-kobra-x added (Awin 129417 deep link); click-tested Dec 17: lands on the Kobra X page with Awin tracking (source=aw, id 3190435).
 - Runner-ups: "best 3d printer for small business / Etsy", "best 3d printer for kids", "Bambu A1 mini vs Elegoo Centauri Carbon 2", "best multicolor 3d printer", "do 3d printers need ventilation".
