@@ -145,3 +145,7 @@ Autocomplete: Google and Bing suggest URLs blocked again (WebFetch permission ti
 - "LightBurn vs xTool Creative Space" (page one is mostly spam pages plus xTool's own blog, so winnable).
 - "best plywood for laser cutting" (new, from gap 13), "best laser engraver for leather", "CO2 laser in a cold garage" (season now to Feb).
 - "3d printer cost per print" (calculator has no guide yet), "best 3d printer for small business" (quota).
+
+## 2026-12-18 Search Console signal (28 days, impressions only, 0 clicks so far)
+Queries already showing for the site with no matching guide: "laser engraver safety" (5), "laser engraving safety for beginners" (2), "laser engraving safety guide" (1), "types of laser engravers" (3), "laser engraver buying guide" (3), "do enclosed laser engravers need smoke extraction or air purifier" (1). Covered: "xtool x1 vs p3" (8+5+2), now the site's top query; check that guide's title and first 100 words still match that wording.
+Next guide pick: a laser engraver safety guide (eye protection by wavelength, fire, fumes, materials never to cut). It fits the setup-safety hub, links to do-laser-engravers-need-ventilation, and Google already ranks the site around position 28 for it.
