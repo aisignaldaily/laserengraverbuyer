@@ -74,3 +74,6 @@ Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3
 - Database: added xTool M2 20W and 40W and OMTech K40+; re-checked 10 machines; new wood_cut_settings field. The finder picks these up.
 - xTool's M2 page marked all wattages out of stock; All American Print Supply lists them in stock. Recheck before pushing M2 traffic.
 - Live guides: 13.
+
+## 2026-12-18 Awin approvals check and /go/ click-test
+Awin dashboard 18 Dec: 8 joined, 20 pending, 1 rejected. Pending for this site: Creality, Bambu Lab, Elegoo, Layerline, Xlaserlab. Click-tested /go/anycubic: lands on store.anycubic.com. No Anycubic guide link yet; use it in the 3D printer hub.
