@@ -77,3 +77,8 @@ Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3
 
 ## 2026-12-18 Awin approvals check and /go/ click-test
 Awin dashboard 18 Dec: 8 joined, 20 pending, 1 rejected. Pending for this site: Creality, Bambu Lab, Elegoo, Layerline, Xlaserlab. Click-tested /go/anycubic: lands on store.anycubic.com. No Anycubic guide link yet; use it in the 3D printer hub.
+
+## 2026-12-18: daily run
+- Published "Laser engraver safety for beginners" (setup-safety): first guide chosen from our own Search Console queries. Eight glasses linked to stores ($25-$70), plus extinguishers and a kit-cost table that steers beginners to enclosed machines and the finder.
+- Linked from the ventilation, enclosed, metal and beginner guides. New database key safety_glasses (8 pairs).
+- Live guides: 14.

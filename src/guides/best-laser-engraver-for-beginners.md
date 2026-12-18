@@ -102,7 +102,7 @@ Skip it if:
 ## Laser engraver safety basics for beginners
 
 - **Fumes:** vent outdoors or use a rated extractor, every time.
-- Eyes: wear glasses rated for your laser's wavelength (about 450 nm for blue diodes, 1064 nm for IR and fiber, 10,600 nm for CO2) whenever the machine is open-frame or the lid is open. xTool says its hood doesn't replace goggles ([xTool](https://support.xtool.com/article/354)).
+- Eyes: wear glasses rated for your laser's wavelength (about 450 nm for blue diodes, 1064 nm for IR and fiber, 10,600 nm for CO2) whenever the machine is open-frame or the lid is open. xTool says its hood doesn't replace goggles ([xTool](https://support.xtool.com/article/354)). The [laser engraver safety guide](/guides/laser-engraver-safety/) compares eight pairs and what each one covers.
 - Fire: never leave a running laser unattended, and keep a fire extinguisher nearby. Thin wood, paper and cardboard catch fire easily.
 - Never laser PVC, vinyl or faux leather (they release chlorine gas), ABS (xTool says it releases cyanide gas), polycarbonate, HDPE, foam, coated carbon fiber or chrome-tanned leather ([xTool](https://support.xtool.com/article/354), [Glowforge](https://support.glowforge.com/hc/en-us/articles/4605593296027-Non-Proofgrade-Materials-FAQ)). Our [material chooser](/what-can-a-laser-engrave/) lists the rest.
 - Settings: start from your machine's own material settings library, and treat any settings as a starting point. Test on scrap first.

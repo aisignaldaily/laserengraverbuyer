@@ -112,7 +112,7 @@ We'd also pass on an open fiber laser in a home with kids or pets wandering thro
 
 ## What safety gear do you need for laser engraving metal?
 
-Glasses rated for 1064 nm, an enclosure, and air extraction to the outdoors. Glasses sold for blue diode or CO2 lasers don't protect you from fiber light. Monport sells an OD7 pair for $45; OMTech, ComMarker and SCULPFUN include eyewear.
+Glasses rated for 1064 nm, an enclosure, and air extraction to the outdoors. Glasses sold for blue diode or CO2 lasers don't protect you from fiber light. Monport sells an OD7 pair for $45; OMTech, ComMarker and SCULPFUN include eyewear. Check the label against our [laser engraver safety guide](/guides/laser-engraver-safety/) before you rely on a bundled pair.
 
 Metal makes less smoke than wood, but the dust isn't harmless, and stainless fumes are the ones the Hackster reviewer singled out. Never laser galvanized metal, because the zinc coating turns into hazardous fume, or PVC, which releases chlorine gas ([xTool's list](https://www.xtool.com/blogs/xtool-academy/laser-cutting-materials-list)). Stay with the machine whenever it's running. Our [ventilation guide](/guides/do-laser-engravers-need-ventilation/) covers fans and filters.
 

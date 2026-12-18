@@ -81,3 +81,13 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 
 ## 2b. Sales-page thickness vs the same maker's settings page (added 2026-12-17, adds to gap 2)
 - Falcon A1 Pro 10 mm "one pass" vs two passes; Falcon CR 10W 12 mm vs 6 mm; xTool M2 10W 8 mm single pass vs two in FAQ 3324; WeCreat Vision 3 mm at 15 vs 7 vs 8 mm/s. Owner/reviewer: CNX A1 Pro 10 mm not through after 7 passes; Snapmaker 10W 8 mm "a lie". Links in best-laser-engraver-for-wood. Database field wood_cut_settings added.
+
+## 14. Bundled or cheap laser glasses nobody can trust (added 2026-12-18)
+- Evidence: Make: writer measured a bundled pair (2.5W 450 nm diode) below OD 2 (https://makezine.com/article/digital-fabrication/laser-cutting-digital-fabrication/laser-eye-safety-in-digital-fabrication-protecting-your-vision/); J Tech says every cheap imported pair failed (seller, interested party; https://jtechphotonics.com/?p=1117); Falcon 10W owner doubts an Amazon "OD 6+" label (https://forum.lightburnsoftware.com/t/paranoid-about-these-goggles/95756); Gweike fiber owners unsure about boxed glasses (https://forum.lightburnsoftware.com/t/gweike-included-green-safety-glasses/162974); Ortur/Neje owners distrust bundled pairs (https://forum.lightburnsoftware.com/t/laser-protective-glasses/18813). 4+ owners, 3+ brands.
+- Conflict: xTool IR goggles 190-460 nm (support article 631) vs 316-450 nm (Ultimate 3D Printing Store body text); xTool's blue diodes run 445 +/-15 or 455 nm. xTool bundled OD 4+ vs OD 6+ now recommended for 20W and up (article 1443).
+- What we do: label-coverage chart and table in laser-engraver-safety; database key safety_glasses.
+
+## 15. Fires when the owner steps away, mostly acrylic (added 2026-12-18)
+- Evidence: OMTech 100W (https://forum.lightburnsoftware.com/t/so-this-happened-small-fire/132582); Glowforge x3 (https://community.glowforge.com/t/fire-damaged-glowforge-another-cautionary-tale-of-impatience/89351, https://community.glowforge.com/t/machine-caught-fire-please-help/87491, https://community.glowforge.com/t/glowforge-just-caught-on-fire-glowforge-is-destroyed/34934); 10W diode on MPCNC, hole in MDF, no flames (https://forum.v1e.com/t/laser-danger/34447).
+- Why underserved: laser brands recommend CO2 extinguishers (5B:C, no Class A rating); OSHA says CO2 isn't recommended for Class A fires; MIT calls ABC standard.
+- What we do: extinguisher table in laser-engraver-safety. Use ABC (or ABC + CO2) advice in every guide.

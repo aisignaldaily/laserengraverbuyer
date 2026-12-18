@@ -96,7 +96,7 @@ Not sure which camp you're in? The [laser engraver finder](/laser-engraver-finde
 
 ## What safety rules still apply with the lid closed?
 
-Never leave it running alone, even with flame detection, because wood and acrylic can catch fire. Keep an extinguisher next to it. Don't defeat the lid switch to squeeze in a tall item; that turns a Class 1 machine into an open Class 4 laser.
+Never leave it running alone, even with flame detection, because wood and acrylic can catch fire. Keep an extinguisher next to it (our [laser engraver safety guide](/guides/laser-engraver-safety/) explains why an ABC one beats CO2 for wood). Don't defeat the lid switch to squeeze in a tall item; that turns a Class 1 machine into an open Class 4 laser.
 
 And no PVC, vinyl or ABS. PVC releases chlorine gas ([xTool safety guide](https://support.xtool.com/article/354)), and a sealed box doesn't make that safe.
 

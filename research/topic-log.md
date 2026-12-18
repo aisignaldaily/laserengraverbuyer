@@ -149,3 +149,19 @@ Autocomplete: Google and Bing suggest URLs blocked again (WebFetch permission ti
 ## 2026-12-18 Search Console signal (28 days, impressions only, 0 clicks so far)
 Queries already showing for the site with no matching guide: "laser engraver safety" (5), "laser engraving safety for beginners" (2), "laser engraving safety guide" (1), "types of laser engravers" (3), "laser engraver buying guide" (3), "do enclosed laser engravers need smoke extraction or air purifier" (1). Covered: "xtool x1 vs p3" (8+5+2), now the site's top query; check that guide's title and first 100 words still match that wording.
 Next guide pick: a laser engraver safety guide (eye protection by wavelength, fire, fumes, materials never to cut). It fits the setup-safety hub, links to do-laser-engravers-need-ventilation, and Google already ranks the site around position 28 for it.
+
+## 2026-12-18 daily run (1 guide; site had 13 live guides)
+Autocomplete: Google and Bing suggest URLs blocked again (WebFetch permission timeouts), so phrasing was NOT verified on both engines. Choice rests on our own Search Console queries, which are real demand.
+
+### "laser engraver safety" (slug laser-engraver-safety, hub setup-safety, How-to)
+- Why: Search Console showed "laser engraver safety" (5), "laser engraving safety for beginners" (2), "laser engraving safety guide" (1) and "do enclosed laser engravers need smoke extraction or air purifier" (1), with no matching guide. Also folds in the topic-list item "laser engraver safety glasses (wavelengths)". Year-round, Jan-Mar beginner season.
+- Top results read: AtomStack guide, Creality guide, Tom's Hardware guide, Thunder Laser, Make: eye safety, MIT/UW/Stanford PDFs, engraverhq and cncsourced glasses roundups.
+- What they lack: prices for glasses or extinguishers (brands, Tom's, engraverhq), OD (Creality, Tom's), 2026 prices (cncsourced is March 2024), the Class A problem with CO2 extinguishers, label-range conflicts. Added all, plus a kit-cost table and "What we couldn't verify".
+- Pain gaps used: 1, 11, new 14 and 15.
+- Commission: LaserPecker, Creality (pending on Awin), Monport and xTool rows; picks follow the stated specs.
+
+### Runner-ups for next runs
+- "types of laser engravers" / "laser engraver buying guide" (3 impressions each in Search Console, no matching guide): strongest next pick.
+- "LightBurn vs xTool Creative Space", "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "best plywood for laser cutting", "best laser engraver for leather".
+- "best laser safety glasses for engraving" as a narrow follow-up if the safety guide gets glasses queries.
+- 3D printer quota: 2 of 14.

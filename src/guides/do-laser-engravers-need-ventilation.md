@@ -96,7 +96,7 @@ Glowforge's own rules are for its machines; follow your machine's manual where i
 
 - **Never laser PVC, vinyl or faux leather** (they release chlorine gas) or ABS. No ventilation makes them safe ([xTool safety guide](https://support.xtool.com/article/354)). Check materials in our [material chooser](/what-can-a-laser-engrave/).
 - Never leave a running laser alone, and keep a fire extinguisher nearby. A clogged duct or filter can let heat and smoke build up.
-- Eye protection matched to your laser's wavelength still applies with an open-frame machine or an open lid.
+- Eye protection matched to your laser's wavelength still applies with an open-frame machine or an open lid. Our [laser engraver safety guide](/guides/laser-engraver-safety/) shows which glasses cover which laser.
 - Change filters on the maker's schedule. xTool's guidance for its first-generation purifier is pre-filter every 7 to 15 days and HEPA every 3 to 6 months ([xTool](https://www.xtool.com/products/filter-replacement-kit-for-xtool-smoke-purifier-pack)).
 
 Buying your first machine with venting in mind? Our [beginner laser engraver guide](/guides/best-laser-engraver-for-beginners/) covers enclosed models, our [laser engraver cost guide](/guides/how-much-does-a-laser-engraver-cost/) adds venting into each machine's year-one price, and the [laser engraver finder](/laser-engraver-finder/) can limit results to enclosed machines for indoor use. If you engrave thick or tall items, check [what fits inside an enclosed laser](/guides/best-enclosed-laser-engraver/) first, since some need the floor panel off, and that lets smoke out. Planning to engrave tumblers? The [tumbler guide](/guides/best-laser-engraver-for-tumblers/) covers the extra smoke from burning off powder coat.
