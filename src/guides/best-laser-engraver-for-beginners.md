@@ -109,7 +109,7 @@ Skip it if:
 
 More on setup in our [setup and safety guides](/setup-safety/) and [diode laser guides](/diode-lasers/).
 
-Not sure a diode is the right type at all? Our [diode vs CO2 laser engraver](/guides/diode-vs-co2-laser-engraver/) guide compares cut times, tube costs and what each can't do.
+Not sure a diode is the right type at all? Our guide to the [types of laser engravers](/guides/types-of-laser-engravers/) shows what each can't do and the cheapest machine of each kind. The [diode vs CO2 laser engraver](/guides/diode-vs-co2-laser-engraver/) guide compares cut times, tube costs and what each can't do.
 
 ## FAQ
 

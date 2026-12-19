@@ -165,3 +165,18 @@ Autocomplete: Google and Bing suggest URLs blocked again (WebFetch permission ti
 - "LightBurn vs xTool Creative Space", "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "best plywood for laser cutting", "best laser engraver for leather".
 - "best laser safety glasses for engraving" as a narrow follow-up if the safety guide gets glasses queries.
 - 3D printer quota: 2 of 14.
+
+## 2026-12-19 daily run (1 guide; site had 14 live guides)
+Autocomplete: Google and Bing suggest URLs blocked again (WebFetch permission timeouts), so phrasing was NOT verified on both engines. Choice rests on our own Search Console queries.
+
+### "types of laser engravers" (slug types-of-laser-engravers, hub setup-safety, Buying guide)
+- Why: Search Console showed "types of laser engravers" (3) and "laser engraver buying guide" (3) with no matching guide; flagged as the strongest next pick on Dec 18. Title and opening use both phrases. Also answers "do enclosed laser engravers need smoke extraction or air purifier" in the FAQ. Acts as the top-level page linking the wood, metal, tumbler, diode vs CO2, cost and safety guides. Jan-Mar beginner season.
+- Top results read: xTool Academy (updated Oct 25, 2026), Tom's Hardware explainer (Jan 2026), LightBurn docs, Make: (May 2023), JPPlus (Sept 2025), The Hans India (guest post).
+- What they lack: xTool gives price ranges whose floors are all above today's cheapest machine and no source-life hours; Tom's has no prices or lifespans; Make: prices are 2023; none prices a dual machine against two separate ones. Added all, plus the wrong-type complaint pattern and "What we couldn't verify".
+- Pain gaps used: 1, 7 (new 7b), new 16.
+
+### Runner-ups for next runs
+- "LightBurn vs xTool Creative Space", "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
+- "best UV laser engraver" (new: Omni XE $3,099, F2 Ultra UV $4,299, SCULPFUN V12; high ticket, fills the thin fiber-uv hub).
+- "best laser engraver for leather", "best plywood for laser cutting", "3d printer cost per print".
+- 3D printer quota: 2 of 15.

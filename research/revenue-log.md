@@ -82,3 +82,10 @@ Awin dashboard 18 Dec: 8 joined, 20 pending, 1 rejected. Pending for this site: 
 - Published "Laser engraver safety for beginners" (setup-safety): first guide chosen from our own Search Console queries. Eight glasses linked to stores ($25-$70), plus extinguishers and a kit-cost table that steers beginners to enclosed machines and the finder.
 - Linked from the ventilation, enclosed, metal and beginner guides. New database key safety_glasses (8 pairs).
 - Live guides: 14.
+
+## 2026-12-19: daily run
+- Published "Types of laser engravers: a buying guide with real prices" (setup-safety): 13 machines from $242 to $4,299, each linked to a store, with a dual machine vs two machines table. It sends readers to six narrower money guides and the finder.
+- Linked from the beginner, diode vs CO2 and metal guides.
+- Database: added Falcon CR 5W, ComMarker Omni XE and xTool F2 Ultra UV (the UV category had one machine); re-checked 16; new source_life field.
+- Falcon A1C now has a Basic version without the AI camera at $242; the AI camera version quoted in the enclosed guide is still $269. Falcon A1 ($439) was on pre-order.
+- Live guides: 15.

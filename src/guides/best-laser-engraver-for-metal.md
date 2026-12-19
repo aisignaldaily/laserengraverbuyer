@@ -25,7 +25,7 @@ A fiber laser, or a weaker infrared (IR) module at the same 1064 nm wavelength. 
 | Color on stainless or titanium | MOPA fiber | Adjustable pulse width is what gives strong colors |
 | Relief, coins, deep logos | 50W or 60W fiber | More metal removed per pass |
 
-MOPA just means a fiber laser whose pulse length you can change. If nobody's asking you for color, you don't need it.
+MOPA just means a fiber laser whose pulse length you can change. If nobody's asking you for color, you don't need it. If metal is only part of what you'll make, our guide to the [types of laser engravers](/guides/types-of-laser-engravers/) weighs one dual machine against two separate ones.
 
 ## Which laser engraver for metal is the best value right now?
 

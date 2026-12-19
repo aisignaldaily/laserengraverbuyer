@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-19",
  "notes": "Prices and specs from each maker's own store page on the date checked; 'from price' means the lowest configuration. Power figures are as the maker states them (optical where the maker says so). Cutting figures are the maker's claims. null = not stated on the page.",
  "products": [
   {
@@ -221,13 +221,14 @@
    "url": "https://www.xtool.com/pages/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
    "software": "xTool Studio",
    "business": true,
-   "checked": "2026-12-15",
+   "checked": "2026-12-19",
    "sources": [
     "https://www.xtool.com/pages/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
     "https://www.bhphotovideo.com/c/product/1992599-REG/xtool_p1010148_f2_5w_ir.html",
-    "https://support.xtool.com/article/2818"
+    "https://support.xtool.com/article/2818",
+    "https://shop3duniverse.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver"
    ],
-   "price_note": "from $1,299 on xTool store 2026-12-15; $1,149 at B&H on 2026-12-14",
+   "price_note": "$1,299 on xTool store; $1,499 at Shop3DUniverse (2026-12-19)",
    "max_height_mm": 120,
    "rotary": "sold separately (xTool RA3 $349 at Stemfinity; RA2 Pro)",
    "safety_class": "Class 4 (xTool FAQ)"
@@ -250,7 +251,7 @@
    "url": "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter",
    "software": "xTool Studio (free); LightBurn compatible",
    "business": true,
-   "checked": "2026-12-17",
+   "checked": "2026-12-19",
    "sources": [
     "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter",
     "https://www.bestbuy.com/product/xtool-p2s-55w-co2-laser-cutter-smart-desktop-co2-laser-engraver-and-cutter-machine-dual-smart-16mp-cameras/CZP3SCV43Z",
@@ -261,7 +262,8 @@
    "tube_note": "6,000-8,000 h, about 70% power by then (maker)",
    "max_height_mm": 71,
    "height_note": "71 mm tray out, 215 mm with riser",
-   "safety_class": "Class 4 product; Class 1 in normal use without riser (xTool)"
+   "safety_class": "Class 4 product; Class 1 in normal use without riser (xTool)",
+   "source_life": "6,000-8,000 h (to about 70% output)"
   },
   {
    "id": "xtool-f2-ultra",
@@ -313,7 +315,7 @@
    "url": "https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
    "software": "RDWorks included; LightBurn compatible (free license in $2,199.99 bundle with rotary)",
    "business": true,
-   "checked": "2026-12-17",
+   "checked": "2026-12-19",
    "sources": [
     "https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
@@ -348,12 +350,14 @@
    "url": "https://omtech.com/products/40w-usb-032r-us",
    "software": "LaserGRBL included; LightBurn sold as add-on",
    "business": false,
-   "checked": "2026-12-17",
+   "checked": "2026-12-19",
    "sources": [
     "https://omtech.com/products/40w-usb-032r-us",
-    "https://omtech.com/collections/desktop-co2-laser-engravers"
+    "https://omtech.com/collections/desktop-co2-laser-engravers",
+    "https://themakerschest.com/products/omtech-k40-45w-desktop-co2-laser-engraver"
    ],
-   "included": "Water pump, exhaust pipe; no air assist"
+   "included": "Water pump, exhaust pipe; no air assist",
+   "source_life": "3,500 h (The Maker's Chest)"
   },
   {
    "id": "omtech-k60",
@@ -373,7 +377,7 @@
    "url": "https://omtech.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60",
    "software": "LightBurn not included; bundle $1,499.99; with rotary $1,659.99",
    "business": true,
-   "checked": "2026-12-17",
+   "checked": "2026-12-19",
    "sources": [
     "https://omtech.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
@@ -381,7 +385,8 @@
    ],
    "included": "Water pump and hoses (no chiller), air assist, exhaust fan and hose",
    "warranty_note": "Machine 24 months; tubes and power supplies 12 months (YL/EFR/SPT) or 6 months (other models) per OMTech help center",
-   "tube_note": "2,000 h below 40% power, 1,200 h at 40-70%, 600 h above 70% (maker); operate at 5-35 C"
+   "tube_note": "2,000 h below 40% power, 1,200 h at 40-70%, 600 h above 70% (maker); operate at 5-35 C",
+   "source_life": "2,000 h below 40% power, 1,200 h at 40-70%, 600 h above 70%"
   },
   {
    "id": "omtech-polar-2",
@@ -402,7 +407,7 @@
    "url": "https://omtech.com/products/omtech-polar-2-50w-desktop-rf-co2-laser-engraver-and-cutter",
    "software": "LightBurn compatible",
    "business": true,
-   "checked": "2026-12-14",
+   "checked": "2026-12-19",
    "sources": [
     "https://omtech.com/products/omtech-polar-2-50w-desktop-rf-co2-laser-engraver-and-cutter",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
@@ -428,7 +433,7 @@
    "url": "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
    "software": "Falcon Design Space (free), LightBurn, LaserGRBL",
    "business": false,
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "sources": [
     "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
     "https://www.adorama.com/CR1005010222.html",
@@ -436,10 +441,11 @@
     "https://uk.crealityfalcon.com/blogs/crealityfalcon-tutorial/creality-falcon-laser-series-material-settings"
    ],
    "included": "Air assist set, exhaust pipe, built-in extraction fan; All in One Kit $699 adds rotary and purifier",
-   "price_note": "$439 on Creality store 2026-12-15; $466 at Adorama 2026-12-14",
+   "price_note": "$439 (reg. $599); pre-order on 2026-12-19",
    "safety_class": "Class 1 (FDA, maker)",
    "height_note": "not published; owners report about 5 mm on honeycomb before removing bottom panel",
-   "wood_cut_settings": "basswood 3 mm 350 mm/min, 5 mm 150 mm/min, one pass (maker)"
+   "wood_cut_settings": "basswood 3 mm 350 mm/min, 5 mm 150 mm/min, one pass (maker)",
+   "source_life": "not stated"
   },
   {
    "id": "creality-falcon-a1-pro",
@@ -713,10 +719,11 @@
    "software": "LightBurn bundle option",
    "business": true,
    "rotary": "70 mm 3-jaw bundle +$120",
-   "checked": "2026-12-15",
+   "checked": "2026-12-19",
    "max_depth_note": "max marking depth 0.08 mm (maker)",
    "warranty_note": "2 years, machine only; laser source term not stated",
-   "included": "1x protective eyewear; EZCad"
+   "included": "1x protective eyewear; EZCad",
+   "source_life": "100,000 h"
   },
   {
    "id": "monport-ga-mini-20w",
@@ -741,7 +748,10 @@
    "business": true,
    "max_height_mm": 150,
    "rotary": "80 mm 3-jaw $289.99 (maker says integrated machines need arm rotated)",
-   "checked": "2026-12-13"
+   "checked": "2026-12-19",
+   "source_life": "up to 100,000 h",
+   "price_note": "$1,299 (reg. $2,299); ships late January per page 2026-12-19",
+   "warranty_note": "2 years machine, 1 year laser source"
   },
   {
    "id": "laserpecker-lp5",
@@ -766,7 +776,8 @@
    "business": true,
    "max_height_mm": 137,
    "rotary": "Rotary Extension $349",
-   "checked": "2026-12-15"
+   "checked": "2026-12-19",
+   "safety_class": "Class 1 only with the add-on Safety Enclosure"
   },
   {
    "id": "xtool-x1",
@@ -848,7 +859,7 @@
    ],
    "software": "LightBurn compatible",
    "business": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-19"
   },
   {
    "id": "monport-gm20",
@@ -898,7 +909,9 @@
    "software": "EZCAD; LightBurn",
    "business": true,
    "price_note": "Ultimate bundle with enclosure $2,315",
-   "checked": "2026-12-15"
+   "checked": "2026-12-19",
+   "source_life": "100,000 h",
+   "safety_class": "Class 4 alone, Class 1 with enclosure"
   },
   {
    "id": "commarker-b6-mopa-20w",
@@ -921,7 +934,9 @@
    ],
    "software": "EZCAD; LightBurn",
    "business": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-19",
+   "source_life": "100,000 h",
+   "safety_class": "Class 4 alone, Class 1 with enclosure"
   },
   {
    "id": "omtech-galvo-50w-compact",
@@ -960,14 +975,17 @@
    "cut_note": null,
    "price": 2199.99,
    "regular_price": 3848.99,
-   "warranty_months": null,
-   "url": "https://omtech.com/collections/dedicated-fiber-laser-machines",
+   "warranty_months": 24,
+   "url": "https://omtech.com/products/mopa-30-30w-integrated-fiber-laser-marker-engraving-machine-for-metal",
    "sources": [
-    "https://omtech.com/collections/dedicated-fiber-laser-machines"
+    "https://omtech.com/collections/dedicated-fiber-laser-machines",
+    "https://omtech.com/products/mopa-30-30w-integrated-fiber-laser-marker-engraving-machine-for-metal"
    ],
    "software": "EZCad; LightBurn",
    "business": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-19",
+   "source_life": "100,000 h",
+   "warranty_note": "machine only"
   },
   {
    "id": "xtool-f1-ultra",
@@ -1005,18 +1023,20 @@
    "enclosed": true,
    "bare_metal": true,
    "cut_note": null,
-   "price": 2699,
-   "regular_price": null,
+   "price": 1999,
+   "regular_price": 2499,
    "warranty_months": 12,
-   "url": "https://www.crealityfalcon.com/blogs/product-reviews/creality-falcon-t1-review",
+   "url": "https://www.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver",
    "sources": [
     "https://www.crealityfalcon.com/blogs/product-reviews/creality-falcon-t1-review",
-    "https://crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver?amp=&amp="
+    "https://crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver?amp=&amp=",
+    "https://www.crealityfalcon.com/products/creality-falcon-t1-laser-modules"
    ],
    "software": "Falcon Design Space; LightBurn (check module)",
    "business": true,
-   "price_note": "20W fiber version regular price per Creality article; store shows from $1,999 for all options",
-   "checked": "2026-12-15"
+   "price_note": "store shows $1,999 for every module choice; launch prices were higher for some modules, so check the cart. Extra modules $764 (reg. $899)",
+   "checked": "2026-12-19",
+   "safety_class": "Class 1 with lid closed"
   },
   {
    "id": "creality-falcon2-40w",
@@ -1108,20 +1128,22 @@
    "enclosed": true,
    "bare_metal": false,
    "cut_note": null,
-   "price": 269,
-   "regular_price": 299,
-   "price_note": "from price, 5W",
+   "price": 242,
+   "regular_price": 269,
+   "price_note": "Basic version without AI camera, page shows one price for 5W and 10W; with AI camera $269 (reg. $299)",
    "warranty_months": 12,
-   "url": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
+   "url": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
    "software": "Falcon Design Space",
    "business": false,
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "max_height_mm": 148,
    "safety_class": "Class 1 under manual conditions",
    "sources": [
     "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
-    "https://3dprinting.com/reviews/hands-on-review-creality-falcon-a1c-enclosed-laser-engraver/"
-   ]
+    "https://3dprinting.com/reviews/hands-on-review-creality-falcon-a1c-enclosed-laser-engraver/",
+    "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver"
+   ],
+   "source_life": "not stated"
   },
   {
    "id": "sculpfun-e1-pro",
@@ -1204,6 +1226,83 @@
    "sources": [
     "https://ultimate3dprintingstore.com/products/xtool-s1-laser-cutter",
     "https://toolstoday.com/xtool-s1-enclosed-diode-laser-cutter-20w.html"
+   ]
+  },
+  {
+   "id": "creality-falcon-cr-5w",
+   "brand": "Creality",
+   "model": "Falcon CR 5W",
+   "category": "diode",
+   "laser_type": "Diode (open, folding cover)",
+   "power_w": 5,
+   "power_note": "5W diode, 455 nm",
+   "work_area": "400 x 415 mm",
+   "enclosed": false,
+   "bare_metal": false,
+   "cut_note": null,
+   "price": 99,
+   "regular_price": 299,
+   "warranty_months": 12,
+   "safety_class": "Class 4 (FDA) per page",
+   "url": "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-5w",
+   "software": null,
+   "business": false,
+   "checked": "2026-12-19",
+   "sources": [
+    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-5w"
+   ]
+  },
+  {
+   "id": "commarker-omni-xe-6w",
+   "brand": "ComMarker",
+   "model": "Omni XE 6W UV",
+   "category": "uv",
+   "laser_type": "UV (galvo)",
+   "power_w": 6,
+   "power_note": "6W UV, 355 nm (12W $5,399)",
+   "work_area": "150 x 150 mm",
+   "enclosed": false,
+   "bare_metal": true,
+   "cut_note": null,
+   "price": 3099,
+   "regular_price": 4799,
+   "warranty_months": 12,
+   "warranty_note": "1 year per The Maker's Chest; length not on ComMarker page",
+   "safety_class": "Class 4",
+   "source_life": "not stated",
+   "url": "https://store.commarker.com/products/omni-xe-laser-engraver",
+   "software": null,
+   "business": true,
+   "checked": "2026-12-19",
+   "sources": [
+    "https://store.commarker.com/products/omni-xe-laser-engraver",
+    "https://themakerschest.com/products/commarker-omni-xe-uv-laser-engraver"
+   ]
+  },
+  {
+   "id": "xtool-f2-ultra-uv",
+   "brand": "xTool",
+   "model": "F2 Ultra UV 5W",
+   "category": "uv",
+   "laser_type": "UV (galvo)",
+   "power_w": 5,
+   "power_note": "5W UV, 355 nm",
+   "work_area": null,
+   "enclosed": null,
+   "bare_metal": true,
+   "cut_note": "wood to 15 mm, acrylic to 12 mm, glass to 1 mm (maker lab figures, no speed given)",
+   "price": 4299,
+   "regular_price": null,
+   "warranty_months": null,
+   "source_life": "not stated",
+   "url": "https://www.xtool.com/pages/xtool-f2-ultra-uv-5w-uv-laser-engraver",
+   "software": "xTool Studio",
+   "business": true,
+   "checked": "2026-12-19",
+   "max_height_mm": 150,
+   "sources": [
+    "https://www.xtool.com/pages/xtool-f2-ultra-uv-5w-uv-laser-engraver",
+    "https://support.xtool.com/article/2870"
    ]
   }
  ],

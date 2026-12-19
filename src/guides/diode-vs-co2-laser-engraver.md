@@ -136,7 +136,7 @@ Cutting times are our arithmetic from published settings, not a test. OMTech doe
 
 **How many watts of diode equal a 40W CO2 laser?** There's no clean conversion. On 3 mm basswood, a 40W diode runs at about 40% of a 55W CO2's speed by the makers' own figures.
 
-Still undecided? Put your budget, materials and room into the [laser engraver finder](/laser-engraver-finder/).
+Working with bare metal or glass? Neither of these may be right, so see all the [types of laser engravers](/guides/types-of-laser-engravers/). Still undecided? Put your budget, materials and room into the [laser engraver finder](/laser-engraver-finder/).
 
 ## Sources
 

@@ -91,3 +91,11 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 - Evidence: OMTech 100W (https://forum.lightburnsoftware.com/t/so-this-happened-small-fire/132582); Glowforge x3 (https://community.glowforge.com/t/fire-damaged-glowforge-another-cautionary-tale-of-impatience/89351, https://community.glowforge.com/t/machine-caught-fire-please-help/87491, https://community.glowforge.com/t/glowforge-just-caught-on-fire-glowforge-is-destroyed/34934); 10W diode on MPCNC, hole in MDF, no flames (https://forum.v1e.com/t/laser-danger/34447).
 - Why underserved: laser brands recommend CO2 extinguishers (5B:C, no Class A rating); OSHA says CO2 isn't recommended for Class A fires; MIT calls ABC standard.
 - What we do: extinguisher table in laser-engraver-safety. Use ABC (or ABC + CO2) advice in every guide.
+
+## 16. Bought the wrong laser type (added 2026-12-19)
+- Evidence: diode on clear or mirrored acrylic: Two Trees 40W (https://forum.lightburnsoftware.com/t/acrylic-cutting-help/139743), AtomStack X20 Pro (https://forum.lightburnsoftware.com/t/problem-in-cutting-acrylic/88651), Algo Delta 22W (https://forum.lightburnsoftware.com/t/acrylic-cutting/121719), Bambu 40W module (https://forum.bambulab.com/t/laser-cutting-acrylic-fail/192293). Diode on bare metal: 30W, brass and aluminum (https://forum.lightburnsoftware.com/t/laser-engrave-metal-30w-diode-laser/159315). Fiber on wood: JPT MOPA 60W, no mark or fire on plywood (https://forum.lightburnsoftware.com/t/can-a-jpt-mopa-60w-mark-wood/142948). 6 owners, 5+ brands.
+- Why underserved: seller pages list what a machine can do and leave out what it can't; OMTech and Monport fiber pages list no unsuitable materials.
+- What we do: "what it can't do" column and H2 in types-of-laser-engravers; finder already routes clear acrylic and bare metal.
+
+## 7b. Stated source life isn't comparable (added 2026-12-19, adds to gap 7)
+- K60 600-2,000 h by power level vs P2S 6,000-8,000 h vs K40+ 3,500 h (reseller); fiber 100,000 h; no maker figure found for diode or UV on the product pages read. 7 of 13 pages don't state any. Database field source_life added.
