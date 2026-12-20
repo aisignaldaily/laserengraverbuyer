@@ -180,3 +180,18 @@ Autocomplete: Google and Bing suggest URLs blocked again (WebFetch permission ti
 - "best UV laser engraver" (new: Omni XE $3,099, F2 Ultra UV $4,299, SCULPFUN V12; high ticket, fills the thin fiber-uv hub).
 - "best laser engraver for leather", "best plywood for laser cutting", "3d printer cost per print".
 - 3D printer quota: 2 of 15.
+
+## 2026-12-20 daily run (1 guide; site had 15 live guides)
+Autocomplete: Google and Bing suggest URLs blocked again (shell proxy 403 and WebFetch permission timeouts), so phrasing was NOT verified on either engine today. Choice rests on the runner-up list, the SERP and money value.
+
+### "best UV laser engraver" (slug best-uv-laser-engraver, hub fiber-uv-lasers, Buying guide)
+- Why: flagged as a runner-up on Dec 19; high-ticket machines ($2,700-$5,699) sold by commissionable sellers (The Maker's Chest 5-10%, xTool, Monport, ComMarker); the fiber-uv hub had only the metal guide; page one is weak (brand blogs and AI roundups). Year-round topic; gift crystal demand runs through the season.
+- Top results read: atomm.com (xTool's own blog, July 2026), wecreat.com (promotes its own Lumos Ultra as best overall), boundbyflame.com (claims "three weeks" testing, no prices, half its picks aren't UV), Tom's Hardware best laser cutters (general).
+- What they lack: dated prices (all use "from" or estimates), warranty terms, Class 1 vs Class 4 for every row, software needed for 3D crystal, cost to set up indoors, owner complaints, any affiliate disclosure (atomm). Added all, plus a "What we couldn't verify" list (Omni X 5W vs 6W, Omni XE work area, Monport warranty banner).
+- Pain gaps used: 3 (software lock-in, new 3c), 1 (fumes), new 17 (UV focus window on glass and tumblers).
+- Runner-up topic "LightBurn vs xTool Creative Space" SERP checked today: page one is xTool's own blog, craftetch.com and many spam pages, so it's still winnable.
+
+### Runner-ups for next runs
+- "LightBurn vs xTool Creative Space" (gap 3; SERP mostly spam), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
+- "UV laser vs fiber laser" (narrow follow-up to this guide), "3d crystal laser engraving business" (check autocomplete), "best laser engraver for leather", "best plywood for laser cutting".
+- 3D printer quota: 2 of 16.

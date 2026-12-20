@@ -43,7 +43,7 @@ Start from the one thing you'll make most, and buy for that.
 - **Knives, tags, jewelry, bare steel cups:** fiber. The [metal guide](/guides/best-laser-engraver-for-metal/) compares eleven.
 - **Wine glasses and crystal blocks in volume:** UV.
 
-Only a handful of glasses a year? Don't buy UV. A CO2 laser frosts glass, and a diode can mark it through a coating.
+Our [best UV laser engraver](/guides/best-uv-laser-engraver/) guide prices eight UV machines and what each needs to run safely indoors. Only a handful of glasses a year? Don't buy UV. A CO2 laser frosts glass, and a diode can mark it through a coating.
 
 For anything not on this list, type the material into [what can a laser engrave](/what-can-a-laser-engrave/).
 

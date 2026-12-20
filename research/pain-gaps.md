@@ -99,3 +99,11 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 
 ## 7b. Stated source life isn't comparable (added 2026-12-19, adds to gap 7)
 - K60 600-2,000 h by power level vs P2S 6,000-8,000 h vs K40+ 3,500 h (reseller); fiber 100,000 h; no maker figure found for diode or UV on the product pages read. 7 of 13 pages don't state any. Database field source_life added.
+
+## 17. UV lasers on glass and tumblers: a focus window owners can't hit (added 2026-12-20)
+- Evidence: Omni 1 + R5 rotary, tapered glass, letters fine on one side and malformed on the other, cracks at slow speed (https://forum.lightburnsoftware.com/t/omni-uv-laser-with-r5-rotary-poor-edge-engraving-need-advice/186134); 10W UV, skipped letters and marks on the far side of the glass (https://forum.lightburnsoftware.com/t/glass-engraving-problem-uv-10w/166844); JPT 5W UV fill engraving the card under the crystal (https://forum.lightburnsoftware.com/t/5w-uv-engraving-inside-glass-doesnt-fill/187645); Hackster F2 Ultra UV glass "very mixed", rotary failed when tilt "even slightly off" (https://www.hackster.io/news/the-maker-s-toolbox-xtool-f2-ultra-uv-laser-machine-8ebaaea81825); Tom's raised the Omni X head 2-3 mm above auto-focus for a shot glass (https://www.tomshardware.com/maker-stem/commarker-omni-x-review).
+- Why underserved: UV roundups sell "glass and crystal" as the headline use and never mention focus tolerance or test-blank waste.
+- What we do: H2 in best-uv-laser-engraver; steer tumbler volume to diode/fiber with rotary.
+
+## 3c. 3D crystal engraving is locked to the maker's software (added 2026-12-20, adds to gap 3)
+- ComMarker Studio required for 3D subsurface (Maker's Chest Omni X/XE pages); Monport SapphireMark, Windows-only, required for 3D (monportlaser.com UV product page); F2 Ultra UV xTool Studio only (Hackster); XLaserlab E3 Edone, "partial LightBurn" (Wellbots). Used as a table column in best-uv-laser-engraver.

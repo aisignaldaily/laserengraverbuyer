@@ -106,7 +106,7 @@ If you plan to sell, run your own price per item through the [engraving business
 
 ## Who shouldn't buy a fiber laser?
 
-Anyone who mostly works in wood, clear acrylic or leather. A plain fiber laser is the wrong tool for wood and clear acrylic, so start with our [diode vs CO2 comparison](/guides/diode-vs-co2-laser-engraver/) instead. Skip it too if your "metal" is all coated cups.
+Anyone who mostly works in wood, clear acrylic, leather or glass. For glass and crystal, see our [best UV laser engraver](/guides/best-uv-laser-engraver/) picks. A plain fiber laser is the wrong tool for wood and clear acrylic, so start with our [diode vs CO2 comparison](/guides/diode-vs-co2-laser-engraver/) instead. Skip it too if your "metal" is all coated cups.
 
 We'd also pass on an open fiber laser in a home with kids or pets wandering through. The beam is invisible and reflects off the shiny things you're engraving. The Hackster team's reviewer of an open 60W Acmer put it bluntly: [don't use it without an enclosure](https://www.hackster.io/news/the-maker-s-toolbox-acmer-am-60w-mopa-laser-review-e27f379a53ba).
 
