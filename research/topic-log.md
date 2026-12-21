@@ -195,3 +195,19 @@ Autocomplete: Google and Bing suggest URLs blocked again (shell proxy 403 and We
 - "LightBurn vs xTool Creative Space" (gap 3; SERP mostly spam), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
 - "UV laser vs fiber laser" (narrow follow-up to this guide), "3d crystal laser engraving business" (check autocomplete), "best laser engraver for leather", "best plywood for laser cutting".
 - 3D printer quota: 2 of 16.
+
+## 2026-12-21 daily run (1 guide; site had 16 live guides)
+Autocomplete worked today. Google "lightburn vs": lasergrbl, xtool, xtool studio, lightburn pro, falcon design space, xtool software, ezcad, xcs, grbl, rdworks. Bing "lightburn vs": lasergrbl, xtool studio, lightburn pro, ezcad, ezcad2, grbl software, falcon design space, rdworks, inkscape, coreldraw, vectric laser, xtool creative space. Google "lightburn software": cost, download, requirements, free version, tutorial, discount code. Google "best laser engraver for leather": hat patches, patches, and metal, and wood, budget, beginner, small.
+
+### "LightBurn vs xTool Studio" (slug lightburn-vs-xtool-studio, hub setup-safety, Comparison)
+- Why: "lightburn vs xtool studio" is on BOTH engines (xTool renamed XCS to xTool Studio, so the old "xTool Creative Space" phrasing is fading); "lightburn software cost" also strong on Google. Runner-up for five runs, pain gap 3 (software lock-in), year-round plus Jan-Mar beginner season. Monday slot.
+- Top results read: xTool's own XCS vs LightBurn blog (2023 with an update note, no model-by-model list, xTool-owned), atomm.com LightBurn alternatives (Sept 2026, xTool-owned, no machine list), craftetch.com (July 2024, wrongly calls LightBurn "subscription-based", no prices, no 2.2), makers101 X1 software guide (X1 only). The rest of page one is spam/scraped pages.
+- What they lack: a cross-brand table of which machines LightBurn runs and with which licence; what you lose on xTool (camera, autofocus per xTool's P2S page); 5-year cost of Core vs Pro vs Atomm vs Glowforge Premium; the Core-then-Pro upgrade math ($99 + $100 = $199); the owner-complaint pattern. Added all, plus "What we couldn't verify" (F1/F2 Ultra licence tier, Atomm plan prices today, trial length).
+- Pain gaps used: 3, 3b.
+
+### Runner-ups for next runs
+- "LightBurn vs LaserGRBL" (top Google and Bing suggestion for "lightburn vs"; free vs $99, diode owners; links to this guide).
+- "lightburn core vs pro" ("lightburn vs lightburn pro" on both engines) could be a short narrow guide or a refresh section here.
+- "best laser engraver for leather" (patches, hat patches: leather patch hats are a strong Etsy niche, Jan-Mar business season).
+- "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "UV laser vs fiber laser", "best plywood for laser cutting".
+- 3D printer quota: 2 of 17.

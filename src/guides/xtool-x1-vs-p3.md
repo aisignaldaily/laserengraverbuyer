@@ -79,7 +79,7 @@ Venting, fan noise and being locked into xTool's software come up most. These ar
 - Software lock-in: LightBurn's official forum said on October 21 that the P3 and X1 aren't supported yet and that support is being explored ([LightBurn forum](https://forum.lightburnsoftware.com/t/xtool-compatibility-update/193347)). xTool's own FAQs say the same. Tom's Hardware also hit "software wrinkles" with SVG and DXF imports losing their sizing.
 - X1 handling: Notebookcheck found no automatic beam calibration, manual UV alignment, and module swaps that are safer with two people.
 
-These match patterns we've seen across brands: smell getting past purifiers and "LightBurn compatible" claims that don't hold for every model. If you already own LightBurn and rely on it, that alone rules both machines out today.
+These match patterns we've seen across brands: smell getting past purifiers and "LightBurn compatible" claims that don't hold for every model. If you already own LightBurn and rely on it, that alone rules both machines out today. Our [LightBurn vs xTool Studio](/guides/lightburn-vs-xtool-studio/) comparison shows which xTool models LightBurn does run.
 
 ## Which should you skip, and what to buy instead?
 
