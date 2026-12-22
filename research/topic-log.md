@@ -211,3 +211,18 @@ Autocomplete worked today. Google "lightburn vs": lasergrbl, xtool, xtool studio
 - "best laser engraver for leather" (patches, hat patches: leather patch hats are a strong Etsy niche, Jan-Mar business season).
 - "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "UV laser vs fiber laser", "best plywood for laser cutting".
 - 3D printer quota: 2 of 17.
+
+## 2026-12-22 daily run (1 guide; site had 17 live guides)
+Autocomplete: reused the Dec 21 Google pull (1 day old) and pulled Bing today. Bing "best laser engraver for leather": leather, leather patches, leather hat patches, stone and leather, "what is the best...", laser engraver for leather and wood, laser engraving machine for leather, can you laser engrave pu leather. Google "laser engraving leather": settings, leatherette, gloves, belt, patches, hat patches, wallet. Google "best laser engraver for leather" (Dec 21): hat patches, patches, and metal, and wood, budget, beginner, small.
+
+### "best laser engraver for leather" (slug best-laser-engraver-for-leather, hub co2-lasers, Buying guide)
+- Why: on BOTH engines with "patches" and "hat patches" variants; buying intent; queued five runs; patch hats are a Jan-Mar small-business topic; commissionable brands (Creality, xTool, OMTech, Bambu, WeCreat). co2-lasers hub had only 2 guides. Not a 3D printer guide (2 of 18).
+- Top results read: xTool buyer guide (Nov 2026, xTool-only picks, no settings, P3 price conflict), xTool Academy (Nov 2026, no settings, no chrome-tanned), cncsourced (2024 prices, no PVC warning), Creality blog (Nov 2025, only Creality prices, no settings), Monport (2024, no prices or thickness, keyword stuffing), Epilog (no machines). 
+- What they lack: cross-brand prices; patches per job by bed size; the fact that laser patch-sheet listings don't name PU vs PVC; a who-says-what table on chrome-tanned leather (Creality and Trotec vs silent xTool and Epilog); setup and per-patch cost math. Added all, plus "What we couldn't verify".
+- Pain gaps used: 1 (smell/fumes), new 18 (can't tell what the leather is), 12 (selling harder than making, via link).
+
+### Runner-ups for next runs
+- "LightBurn vs LaserGRBL" (top suggestion for "lightburn vs" on both engines).
+- "best laser engraver for leather and wood" (Bing; could be a section refresh rather than a new guide), "laser engraving leather settings" (Google; only if we can find maker settings tables), "can you laser engrave pu leather" (Bing; answered in this guide's FAQ, skip as a separate page).
+- "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "UV laser vs fiber laser", "best plywood for laser cutting".
+- 3D printer quota: 2 of 18.

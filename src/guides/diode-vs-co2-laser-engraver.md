@@ -118,7 +118,7 @@ There's a middle road: xTool's X1 is a 55W CO2 from $3,499 that takes an optiona
 
 Smoke going outdoors, someone in the room, and glasses that match the wavelength if the beam is ever exposed. Diode glasses (about 450 nm) don't protect against CO2 light (10,600 nm), or the other way round.
 
-[Stanford's laser cutter guidance](https://ehs.stanford.edu/wp-content/uploads/Laser-Cutters-Safety-Guidance.pdf) says never leave a running cutter unattended, keep an extinguisher nearby, and never process PVC, PTFE or anything else containing halogens. Vinyl and many faux leathers are PVC. Duct and fan costs are in our [ventilation guide](/guides/do-laser-engravers-need-ventilation/); allow about $130 for a window setup if your machine has no fan.
+[Stanford's laser cutter guidance](https://ehs.stanford.edu/wp-content/uploads/Laser-Cutters-Safety-Guidance.pdf) says never leave a running cutter unattended, keep an extinguisher nearby, and never process PVC, PTFE or anything else containing halogens. Vinyl and many faux leathers are PVC; our [leather laser guide](/guides/best-laser-engraver-for-leather/) shows how to check before you cut. Duct and fan costs are in our [ventilation guide](/guides/do-laser-engravers-need-ventilation/); allow about $130 for a window setup if your machine has no fan.
 
 ## What we couldn't verify
 

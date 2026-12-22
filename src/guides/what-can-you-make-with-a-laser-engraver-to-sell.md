@@ -107,7 +107,7 @@ Hold off completely if you can't vent smoke outdoors or run a proper filter, or 
 
 ## Which materials should you never engrave for a customer?
 
-PVC, vinyl and most faux leather, because they release chlorine gas ([xTool safety guide](https://support.xtool.com/article/354)). Leatherette sold as laserable is a different product, but ask the seller what it's made of. If a customer sends their own item and can't say what it is, turn it down. Our [material tool](/what-can-a-laser-engrave/) lists the rest.
+PVC, vinyl and most faux leather, because they release chlorine gas ([xTool safety guide](https://support.xtool.com/article/354)). Leatherette sold as laserable is a different product, but ask the seller what it's made of; our [leather laser guide](/guides/best-laser-engraver-for-leather/) found three patch-sheet listings that don't say. If a customer sends their own item and can't say what it is, turn it down. Our [material tool](/what-can-a-laser-engrave/) lists the rest.
 
 Orders pile up in December, and that's when people walk away from a running machine. Don't. Stay in the room, keep an extinguisher within reach, and wear glasses rated for your laser's wavelength any time a lid is open.
 
