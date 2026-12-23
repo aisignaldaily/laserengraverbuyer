@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "notes": "Prices and specs from each maker's own store page on the date checked; 'from price' means the lowest configuration. Power figures are as the maker states them (optical where the maker says so). Cutting figures are the maker's claims. null = not stated on the page.",
  "products": [
   {
@@ -24,7 +24,9 @@
    ],
    "software": "Glowforge app (browser); Premium subscription optional",
    "business": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "stock": "sold out 2026-12-23",
+   "price_note": "sold out 2026-12-23"
   },
   {
    "id": "glowforge-aura",
@@ -38,7 +40,7 @@
    "enclosed": true,
    "bare_metal": false,
    "cut_note": "up to 1/4 in (maker tech specs)",
-   "price": 999,
+   "price": 799,
    "regular_price": 1199,
    "warranty_months": 12,
    "url": "https://shop.glowforge.com/products/glowforge-aura",
@@ -48,12 +50,12 @@
    ],
    "software": "Glowforge app (browser); Premium subscription optional",
    "business": false,
-   "checked": "2026-12-16",
-   "stock": "sold out 2026-12-13",
+   "checked": "2026-12-23",
+   "stock": "sold out 2026-12-23",
    "included": "Craft Filter $399 separately, or window within 8 ft",
    "max_height_mm": 19,
    "safety_class": "Class 1",
-   "price_note": "sold out 2026-12-16"
+   "price_note": "sold out 2026-12-23"
   },
   {
    "id": "glowforge-plus-hd",
@@ -132,7 +134,7 @@
    ],
    "max_height_mm": 100,
    "rotary": "RA3 Lite (M2 only) sold separately; optional 3W IR module",
-   "price_note": "$499 at All American Print Supply; xTool's page showed no price and marked all wattages out of stock on 2026-12-17",
+   "price_note": "Christmas Sale; no stock label shown, check the cart",
    "safety_class": "Class 1 (TUV SUD, per MatterHackers)",
    "height_note": "100 mm on sales page; 26 mm with baseplate in FAQ 3324",
    "wood_cut_settings": "basswood ply 3 mm 4 mm/s, 6 mm 2 mm/s one pass; 8 mm 3 mm/s two passes (maker FAQ)",
@@ -222,14 +224,15 @@
    "url": "https://www.xtool.com/pages/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
    "software": "xTool Studio",
    "business": true,
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     "https://www.xtool.com/pages/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
     "https://www.bhphotovideo.com/c/product/1992599-REG/xtool_p1010148_f2_5w_ir.html",
     "https://support.xtool.com/article/2818",
-    "https://shop3duniverse.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver"
+    "https://shop3duniverse.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
+    "https://www.xtool.com/pages/xtool-laser"
    ],
-   "price_note": "$1,299 on xTool store; $1,499 at Shop3DUniverse (2026-12-19)",
+   "price_note": "from $1,299 in xTool's Christmas Sale ('up to $150 off')",
    "max_height_mm": 120,
    "rotary": "sold separately (xTool RA3 $349 at Stemfinity; RA2 Pro)",
    "safety_class": "Class 4 (xTool FAQ)",
@@ -253,7 +256,7 @@
    "url": "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter",
    "software": "xTool Studio/XCS (free); LightBurn works but camera and autofocus don't per xTool page Dec 21, 2026; LightBurn 2.2 adds rangefinder autofocus, no camera on latest firmware",
    "business": true,
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter",
     "https://www.bestbuy.com/product/xtool-p2s-55w-co2-laser-cutter-smart-desktop-co2-laser-engraver-and-cutter-machine-dual-smart-16mp-cameras/CZP3SCV43Z",
@@ -261,7 +264,7 @@
     "https://support.xtool.com/article/904",
     "https://forum.lightburnsoftware.com/t/xtool-compatibility-update/193347"
    ],
-   "price_note": "$2,999 at xTool (from) and Woodcraft",
+   "price_note": "from $2,999 at xTool; $2,999 at Woodcraft, ships in about 5 business days",
    "tube_note": "6,000-8,000 h, about 70% power by then (maker)",
    "max_height_mm": 71,
    "height_note": "71 mm tray out, 215 mm with riser",
@@ -296,7 +299,7 @@
    ],
    "software": "xTool Studio; LightBurn 2.2 preliminary support (LightBurn forum Oct 21, 2026), licence tier not stated",
    "business": true,
-   "checked": "2026-12-15",
+   "checked": "2026-12-23",
    "max_height_mm": 150,
    "rotary": "sold separately (RA3 or RA2 Pro)",
    "max_depth_note": "1-2 mm relief (xTool support)"
@@ -319,7 +322,7 @@
    "url": "https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
    "software": "RDWorks included; LightBurn compatible (free license in $2,199.99 bundle with rotary)",
    "business": true,
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     "https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
@@ -449,7 +452,7 @@
     "https://www.crealityfalcon.com/pages/faqs"
    ],
    "included": "Air assist set, exhaust pipe, built-in extraction fan; All in One Kit $699 adds rotary and purifier",
-   "price_note": "$439 (reg. $599); pre-order on 2026-12-19",
+   "price_note": "reg. $599; Add to cart, no pre-order label on 2026-12-23",
    "safety_class": "Class 1 (FDA, maker)",
    "height_note": "not published; owners report about 5 mm on honeycomb before removing bottom panel",
    "wood_cut_settings": "basswood 3 mm 350 mm/min, 5 mm 150 mm/min, one pass (maker)",
@@ -505,7 +508,7 @@
    "url": "https://www.crealityfalcon.com/collections/laser-engravers",
    "software": "Falcon Design Space (free), LightBurn, LaserGRBL",
    "business": true,
-   "checked": "2026-12-11",
+   "checked": "2026-12-23",
    "sources": [
     "https://www.crealityfalcon.com/collections/laser-engravers"
    ]
@@ -805,20 +808,21 @@
    "cut_note": "18 mm basswood, 20 mm acrylic (maker claim)",
    "price": 3499,
    "regular_price": null,
-   "price_note": "page shows $3,499 and $3,699; Single CO2 config out of stock on product page 2026-12-13",
+   "price_note": "from price; options labelled Out of Stock on the product page copy of 2026-12-22",
    "warranty_months": 12,
    "url": "https://www.xtool.com/pages/xtool-x1-laser-cutter-and-engraver",
    "sources": [
     "https://www.xtool.com/pages/xtool-x1-laser-cutter-and-engraver",
     "https://www.xtool.com/collections/shop-all/products/xtool-x1-laser-cutter-and-engraver",
-    "https://support.xtool.com/article/3924"
+    "https://support.xtool.com/article/3924",
+    "https://www.xtool.com/pages/xtool-laser"
    ],
    "software": "xTool Studio only; LightBurn not supported",
    "business": true,
    "max_height_mm": 150,
    "rotary": "RA3 sold separately",
    "dimensions": "1000 x 580 x 420 mm, 60 kg",
-   "checked": "2026-12-13"
+   "checked": "2026-12-23"
   },
   {
    "id": "xtool-p3",
@@ -834,12 +838,13 @@
    "cut_note": "20 mm basswood, 25 mm acrylic (maker claim)",
    "price": 6599,
    "regular_price": null,
-   "price_note": "'From $6,599' with 'up to $1,300 off' banner, final price not shown",
+   "price_note": "from $6,599 in xTool's Christmas Sale ('up to $1,300 off')",
    "warranty_months": 12,
    "url": "https://www.xtool.com/pages/xtool-p3-the-flagship-80w-co2-laser-cutter",
    "sources": [
     "https://www.xtool.com/pages/xtool-p3-the-flagship-80w-co2-laser-cutter",
-    "https://support.xtool.com/article/2553"
+    "https://support.xtool.com/article/2553",
+    "https://www.xtool.com/pages/xtool-laser"
    ],
    "software": "xTool Studio (PC) only; LightBurn not supported",
    "business": true,
@@ -847,7 +852,7 @@
    "rotary": "RA3 sold separately unless bundled",
    "included": "Inverter water chiller, air assist, IF2 2.0 inline fan, CO2 fire suppression (cylinder not included per a reviewer)",
    "dimensions": "1250 x 808 x 496 mm, 105 kg; 1,400 W max",
-   "checked": "2026-12-13"
+   "checked": "2026-12-23"
   },
   {
    "id": "omtech-polar-s-55w",
@@ -1020,7 +1025,7 @@
    ],
    "software": "xTool Studio",
    "business": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-23"
   },
   {
    "id": "creality-falcon-t1",
@@ -1046,7 +1051,7 @@
    "software": "Falcon Design Space; LightBurn (check module)",
    "business": true,
    "price_note": "store shows $1,999 for every module choice; launch prices were higher for some modules, so check the cart. Extra modules $764 (reg. $899)",
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "safety_class": "Class 1 with lid closed"
   },
   {
@@ -1120,12 +1125,13 @@
     "https://blog.bambulab.com/big-job-light-work-bambu-lab-launches-r1/",
     "https://makers101.com/bambu-lab-r1/",
     "https://shop3duniverse.com/collections/laser-cutters/products/bambu-lab-r1",
-    "https://www.matterhackers.com/store/l/bambu-lab-r1-laser-engraver-cutter/sk/MWG7JN2M"
+    "https://www.matterhackers.com/store/l/bambu-lab-r1-laser-engraver-cutter/sk/MWG7JN2M",
+    "https://ultimate3dprintingstore.com/products/bambu-lab-r1-55w-co2-laser-cutter-and-engraver"
    ],
    "software": "Bambu Suite (no LightBurn support announced)",
    "business": true,
-   "price_note": "Shop3D Universe $2,499 standalone Dec 22; page shows both in stock and not in stock",
-   "checked": "2026-12-22",
+   "price_note": "$2,499 standalone at Ultimate 3D Printing Store",
+   "checked": "2026-12-23",
    "leather_note": "Leather listed for cut and engrave (Shop3D Universe spec table)"
   },
   {
@@ -1142,18 +1148,19 @@
    "cut_note": null,
    "price": 242,
    "regular_price": 269,
-   "price_note": "Basic version without AI camera, page shows one price for 5W and 10W; with AI camera $269 (reg. $299)",
+   "price_note": "Basic, no AI camera, can't add one later; with camera $269 (5W) or $339 (10W)",
    "warranty_months": 12,
    "url": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
    "software": "Falcon Design Space",
    "business": false,
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "max_height_mm": 148,
    "safety_class": "Class 1 under manual conditions",
    "sources": [
     "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
     "https://3dprinting.com/reviews/hands-on-review-creality-falcon-a1c-enclosed-laser-engraver/",
-    "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver"
+    "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
+    "https://www.crealityfalcon.com/pages/falcon-a1-series"
    ],
    "source_life": "not stated"
   },
@@ -1198,12 +1205,12 @@
    "cut_note": "10 mm basswood max (maker)",
    "price": 1290,
    "regular_price": 1790,
-   "price_note": "Rotary Pack; Basic Pack $1,090 showed 0 remaining",
+   "price_note": "Rotary Pack; the $1,090 Basic Pack showed 0 left on 2026-12-23",
    "warranty_months": 12,
    "url": "https://wecreat.com/products/wecreat-vision",
    "software": "WeCreat MakeIt!, LightBurn",
    "business": true,
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "max_height_mm": 140,
    "safety_class": "Class 1 (FDA, maker)",
    "sources": [
@@ -1262,7 +1269,7 @@
    "url": "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-5w",
    "software": null,
    "business": false,
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "sources": [
     "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-5w"
    ]

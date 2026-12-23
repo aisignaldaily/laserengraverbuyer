@@ -21,7 +21,7 @@ For most people the A1 mini, the Centauri Carbon 2 or the Anycubic Kobra X, depe
 |---|---|---|---|---|---|---|
 | [Creality Ender 3 V3 SE](https://store.creality.com/products/ender-3-v3-se-3d-printer) | $169 (reg. $199), Dec 17 | 235 mm bed; height not stated | No | 1 | Not stated | Up to 12 months |
 | [Bambu Lab A1 mini](https://us.store.bambulab.com/products/a1-mini) | $199, Dec 14 | 180 x 180 x 180 mm | No | 1 (AMS lite sold in a Combo) | Under 48 dB, Silent Mode | Not on the page |
-| [Anycubic Kobra X](/go/anycubic-kobra-x) | $299 (reg. $399), copy undated | 260 x 260 x 260 mm | Page doesn't say | 4, expandable to 19 | 48 dB or less at 1 m | 1 year |
+| [Anycubic Kobra X](/go/anycubic-kobra-x) | $299 (reg. $399), re-checked Dec 23 | 260 x 260 x 260 mm | Page doesn't say | 4, expandable to 19 | 48 dB or less at 1 m | 1 year |
 | [Elegoo Centauri Carbon 2](https://us.elegoo.com/products/centauri-carbon) | $329 (reg. $359), Dec 17 | 256 x 256 x 256 mm | Yes | 1 | Under 45 dB, Silent Mode | 12 months |
 | [Bambu Lab A1 mini Combo](https://us.store.bambulab.com/products/a1-mini) | $359, copy undated | 180 x 180 x 180 mm | No | 4 (AMS lite) | Under 48 dB, Silent Mode | Not on the page |
 | Bambu Lab A1 Combo | $359 (reg. $399), Dec 14 at [Best Buy](https://www.bestbuy.com/product/bambu-lab-a1-combo-3d-printer-silver/CZW2ZH33WC) | 256 x 256 x 256 mm ([MatterHackers](https://www.matterhackers.com/store/l/bambu-lab-a1-combo-3d-printer/)) | No | 4 (AMS lite) | Not re-checked | Not re-checked |
@@ -74,7 +74,7 @@ The Ender 3 V3 SE at $169 is the cheapest way in, but it has no stated enclosure
 ## What we couldn't verify
 
 - Bambu's A1 and P2S store pages wouldn't load, so those prices are from Dec 14 and warranty terms aren't shown.
-- The Anycubic Kobra X and Bambu A1 mini Combo prices came from stored page copies with no date.
+- The Bambu A1 mini Combo price came from a stored page copy with no date. We re-checked the Kobra X on December 23: still $299, and Anycubic's page said it ships in 24 hours.
 - Enclosure status for the Kobra X (the page doesn't say) and the Ender 3 V3 SE build height.
 - Failure rates. Nobody publishes them, and forum threads over-represent problems.
 

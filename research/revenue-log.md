@@ -93,3 +93,37 @@ Awin dashboard 18 Dec: 8 joined, 20 pending, 1 rejected. Pending for this site: 
 ## 2026-12-23
 - Published lightburn-vs-lasergrbl (both-engine phrase). Its machine table sends diode buyers to commissionable makers (Creality, Ortur, AtomStack, SCULPFUN, xTool), and it links the finder, beginner picks and cost guide. Added Ortur LM3 to products.json (Ortur has an affiliate program; check terms at the next review).
 - Fixed a factual error in lightburn-vs-xtool-studio (LightBurn no longer supports Linux after 1.7). Why: accuracy is what keeps AI answer engines citing us.
+
+## 2026-12-23: weekly revenue review
+Found:
+- Autocomplete: Google and Bing suggest URLs refused again (proxy 403, WebFetch blocked). The bank's last live pulls are Dec 21 and 22, so no STALE BANK line. Details and the new priority list are in topic-log.md.
+- Prices and stock, fetched today (several pages came back as copies saved Dec 22 or 23):
+  - Creality Falcon A1C: Basic (no camera, can't be added later per the FAQ) $242, reg. $269, "Full in stock now is the US region" (https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver). With AI camera $269 for 5W, reg. $299 (https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera) and $339 for 10W (https://www.crealityfalcon.com/pages/falcon-a1-series). So both flagged numbers were right: $242 is the Basic and $269 is the 5W camera version.
+  - Creality: Falcon A1 $439 (reg. $599), A1 Pro $835 (reg. $1,099), Falcon2 22W $549, Falcon2 40W $639, Falcon2 Pro from $849, CR 5W $99, T1 from $1,999 (https://www.crealityfalcon.com/collections/laser-engravers). The A1 page shows Add to cart and no pre-order label.
+  - xTool lineup page: X1 from $3,499, P3 from $6,599, P2S from $2,999, M2 from $499, F2 from $1,299, F1 Ultra from $2,999, F2 Ultra from $4,299 (https://www.xtool.com/pages/xtool-laser). The F2 was $1,149 in our Dec 11 beginner guide.
+  - xTool M2 stock: the M2 page shows $499 (reg. $599) under "Christmas Sale" with a Shop now button and no stock text, so the Dec 17 "out of stock" note could be neither confirmed nor cleared (https://www.xtool.com/pages/xtool-m2-color-craft-laser-cutter-engraver). xTool's C1 vs M2 post lists 20W at $899 and 40W at $1,299, above the $849 and $1,149 retailer prices in our wood guide (https://www.xtool.com/blogs/buyer-guide/xtool-c1-vs-m2, copy of Dec 19).
+  - xTool X1 stock: the product page labels every configuration "Out of Stock" and also says "Order today, ships in 5-7 business days"; dollar amounts didn't render (https://www.xtool.com/products/xtool-x1-laser-cutter-and-engraver, copy of Dec 22).
+  - Glowforge Aura fell from $999 to $799 (reg. $1,199) and is sold out; Spark $899, sold out; Craft filter $399, sold out, cartridge $129 (https://shop.glowforge.com/products/glowforge-aura, /glowforge-spark, /glowforge-craft-filter).
+  - Unchanged: AtomStack A24 Pro $459 (reg. $799, 12-month warranty stated), SCULPFUN E1 Pro $799 (reg. $949), WeCreat Vision Rotary Pack $1,290 (Basic $1,090 shows 0 left), OMTech Polar Lite $1,899.99 (ships in 1 business day), P2S $2,999 at Woodcraft, Bambu R1 $2,499 at Ultimate 3D Printing Store, Anycubic Kobra X $299 (reg. $399, "Ships in 24 hours", https://store.anycubic.com/products/kobra-x).
+- News: Creality Falcon T1C (15W diode + 5.5W IR, 120 x 120 mm, $1,199 pre-order, $1,699 list, no ship date) per https://makers101.com/creality-falcon-t1c/. AtomStack recalled the P1 in the EU only, over a bypassable lid interlock and bottom plate (https://atomstack.com/pages/recall-atomstack-p1-european-union); we don't list the P1. No US CPSC recall of a desktop laser engraver turned up. xTool's C1 is a blade cutter with no laser, out of scope.
+- Program terms read (nothing applied for):
+  - WeCreat: up to 8%, 90-day cookie, paid 45 days after the order, Impact or Awin (https://wecreat.com/pages/affiliate-program). Awin profile 64056 says basic 5%, up to 10%, and gives both 60 and 90 days (https://ui.awin.com/merchant-profile/64056, copy of Oct 14).
+  - Creality Falcon (laser store): Awin 69964, 30-day cookie, rate not shown (https://ui.awin.com/merchant-profile/69964); own page says up to 10% and names ShareASale merchant 150021 (https://www.crealityfalcon.com/pages/affiliate-collaboration-for-partners). The Awin "Creality" application pending since Dec 18 may be the 3D printer program (97013), not this one.
+- Competitors: AtomStack's "start a laser engraving business in 2026" post has break-even formulas and a 10-product table; it lacks fee amounts, licence detail and cross-brand prices. We have no guide for that phrase yet. Exploding Topics lists "laser engraver" at 110K searches, +36%, status "peaked" (https://explodingtopics.com/topic/laser-engraver).
+
+Changed:
+- best-laser-engraver-for-beginners.md: full price and stock refresh to Dec 23 (it was the oldest money page, Dec 11, and Jan-Mar is beginner season). Title cut from 95 to 55 characters. Added the $242 Falcon A1C Basic as a twelfth row and a pick; Aura $999 to $799 and both Glowforges marked sold out; F2 $1,149 to $1,299; year-one Aura total $1,548 to $1,348; A24 Pro regular price and warranty filled in; row links now go to product pages instead of collection pages; price chart redrawn; "What changed" line added.
+- best-enclosed-laser-engraver.md: refresh to Dec 23. A1C row now shows Basic $242 and camera $269/$339 with both links; Price check line and a new "cheapest enclosed laser engraver" FAQ; Aura $799; R1 row links a US seller at $2,499 instead of a September write-up; M2 stock sentence rewritten to what the page shows now; S1 price labelled Dec 16 because xTool's S1 page failed again.
+- xtool-x1-vs-p3.md (our top Search Console query): dated stock and price line under the intro. `updated` left at Dec 13 because the other prices in it weren't re-checked.
+- best-3d-printer-for-beginners.md: Kobra X cell (our one tracked link, /go/anycubic-kobra-x) changed from "copy undated" to "re-checked Dec 23". `updated` left at Dec 17.
+- data/products.json: 22 entries re-dated to Dec 23 with the prices above; Aura 999 to 799; stock notes for Aura, Spark, M2, X1, Falcon A1. The finder shows these. Tested the finder and both refreshed guides in Chromium at 390 px: no console errors, no sideways scroll.
+- CLAUDE.md: WeCreat and Creality Falcon terms added. topic-log.md: new priority list led by "how to start a laser engraving business".
+
+Needs Raheel:
+- Awin: request to join WeCreat (64056) and Creality Falcon (69964), and check whether the pending "Creality" request is 97013 or 69964. The Falcon A1 is our beginner pick and the Vision is our tall-object pick, and neither link earns anything today.
+
+Watch next week:
+- Bambu's Christmas prices end Jan 5, 2027: refresh the two 3D printer guides after that.
+- xTool's Christmas Sale labels have no end date; re-check M2, F2, P2S, X1 and P3 once the sale banner changes, and the X1 stock labels.
+- how-much-does-a-laser-engraver-cost.md still carries the Aura at $999 and Dec 13 stock notes; it's next in the refresh queue.
+- Suggest URLs: the 3D printer pull turns 7 days old on Dec 24.

@@ -13,6 +13,8 @@ If you're cutting signs, boxes or anything from full 24 x 36 in sheets, the P3 s
 
 Researched from specs, prices and owner feedback; we haven't tested either machine. Prices checked December 13, 2026.
 
+*Stock and price check, December 23: [xTool's lineup page](https://www.xtool.com/pages/xtool-laser) still shows the X1 from $3,499 and the P3 from $6,599. The [X1 product page](https://www.xtool.com/products/xtool-x1-laser-cutter-and-engraver) labelled its configurations "Out of Stock" while also saying orders ship in 5 to 7 business days, so confirm in the cart before you count on a date. We didn't re-check the other prices in this guide.*
+
 ## What's the difference between the xTool X1 and P3?
 
 Bed size, tube power and upgrade path. Both are enclosed Class 1 CO2 machines that run only on xTool Studio. Here's what xTool says about each, from its own pages and support FAQs.
