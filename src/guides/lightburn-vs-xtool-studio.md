@@ -4,7 +4,7 @@ description: Stick with free xTool Studio if you only own one xTool laser; buy L
 hub: setup-safety
 type: Comparison
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 minutes: 9
 ---
 **If you own one xTool laser, keep using xTool Studio. It's free, and it's the only software that runs every xTool feature.** LightBurn starts paying off when you own a second machine from another brand, or a diode or CO2 laser that isn't an xTool. Then $99 (Core) or $199 (Pro), paid once, runs everything from one file.
@@ -12,6 +12,8 @@ minutes: 9
 Two xTool machines decide it for you. The P3 and X1 don't work with LightBurn at all yet, and on the P2S, LightBurn loses the camera and autofocus that you paid for.
 
 Researched from specs, prices and owner feedback; we haven't run either program on our own machines. Prices checked December 21, 2026.
+
+*What changed (December 23, 2026): corrected the systems row. LightBurn 2.x runs on Windows and macOS only; Linux support ended after version 1.7. Added a link to our [LightBurn vs LaserGRBL](/guides/lightburn-vs-lasergrbl/) comparison for diode owners.*
 
 ## What's the difference between LightBurn and xTool Studio?
 
@@ -23,7 +25,7 @@ LightBurn is a paid program that drives hundreds of lasers from different brands
 | Updates | 1 year included, then $40 a year (optional) | Free |
 | Lasers it runs | GCode lasers on Core; adds Ruida, TopWisdom, Trocen, EZCad2/3 and BSL on Pro ([LightBurn docs](https://docs.lightburnsoftware.com/2.1/Explainers/LaserTypes/)) | xTool only |
 | Computers | 3 seats per licence ([LightBurn FAQ](https://docs.lightburnsoftware.com/legacy/LicenseFAQ)) | Any computer with an xTool account |
-| Systems | Windows, macOS, Linux | Windows, macOS, plus phone apps |
+| Systems | Windows 10/11, macOS 12+ (Linux only on the old 1.7, per [LightBurn](https://docs.lightburnsoftware.com/2.1/GetStarted/InstallLightBurn/)) | Windows, macOS, plus phone apps |
 | Paid extras | None | AI design tools use Atomm credits |
 | Camera, autofocus on xTool | Partial or missing (see below) | Full |
 
@@ -92,13 +94,13 @@ Because "LightBurn compatible" is on the box, and the limits show up after you'v
 
 Glowforge has its own version. The software runs in a browser, so a [Make: reviewer](https://makezine.com/article/maker-news/review-glowforge-pro-laser-cutter) couldn't use the machine during an internet outage. And when Glowforge priced Premium, its own community pushed back in a [long thread](https://community.glowforge.com/t/new-discussion-thread-stay-tuned/73532).
 
-The fix is boring: decide on software before you pick the laser. If you want LightBurn, choose from the "Yes" rows above. Our [laser engraver finder](/laser-engraver-finder/) shows the software each machine runs.
+The fix is boring: decide on software before you pick the laser. If you want LightBurn, choose from the "Yes" rows above. Our [laser engraver finder](/laser-engraver-finder/) shows the software each machine runs, and if you're weighing LightBurn against the free option on a diode, see [LightBurn vs LaserGRBL](/guides/lightburn-vs-lasergrbl/).
 
 ## Who should skip LightBurn?
 
 Skip it if you own one xTool, one Glowforge or a Bambu R1. It either can't run the machine or runs it worse than the free app. Skip it too if you only engrave photos and templates a few times a month; Falcon Design Space or xTool Studio handle that fine.
 
-Skip xTool Studio as your main program if you run two brands, sell work in volume and need repeatable layer settings across machines, or use Linux. LightBurn's three seats and one file format earn the $99 there.
+Skip xTool Studio as your main program if you run two brands, sell work in volume and or need repeatable layer settings across machines. LightBurn's three seats and one file format earn the $99 there.
 
 ## Does the software change laser safety?
 

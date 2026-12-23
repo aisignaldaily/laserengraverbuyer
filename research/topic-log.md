@@ -226,3 +226,18 @@ Autocomplete: reused the Dec 21 Google pull (1 day old) and pulled Bing today. B
 - "best laser engraver for leather and wood" (Bing; could be a section refresh rather than a new guide), "laser engraving leather settings" (Google; only if we can find maker settings tables), "can you laser engrave pu leather" (Bing; answered in this guide's FAQ, skip as a separate page).
 - "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "UV laser vs fiber laser", "best plywood for laser cutting".
 - 3D printer quota: 2 of 18.
+
+## 2026-12-23 daily run (1 guide; site had 18 live guides)
+Autocomplete: Google and Bing suggest URLs blocked again today (WebFetch permission timeouts, shell proxy 403). Reused the Dec 21 pull (2 days old, within the 7-day window): "lightburn vs lasergrbl" was the top suggestion for "lightburn vs" on BOTH Google and Bing.
+
+### "LightBurn vs LaserGRBL" (slug lightburn-vs-lasergrbl, hub setup-safety, Comparison)
+- Why: top "lightburn vs" phrase on both engines; queued as the #1 runner-up on Dec 21 and Dec 22; Wednesday comparison slot; Jan-Mar beginner season (first-time diode owners pick software). Table rows are commissionable diode makers (Creality, Ortur, AtomStack, SCULPFUN, xTool). Not a 3D printer guide (2 of 19).
+- Top results read: All3DP (modified Mar 2025, LightBurn prices from the old $60/$120/$150 tiers), CNCSourced (Jan 2024, $60 price, no machine list), Thunder Laser blog (Oct 2026, self-contradicting on Linux, vendor-biased), Monport and TwoTrees brand blogs, Carbide 3D thread.
+- What they lack: current prices (All3DP and CNCSourced still say $60), any machine-by-machine compatibility table with today's prices, the xTool trap (LaserGRBL lists xTool but xTool isn't GRBL), the Linux end of LightBurn after 1.7, the Mac reality (maker apps beat LaserGRBL-in-Parallels), 5-year cost math, and the settings-don't-carry-over complaint pattern with the $30 / S-Value Max fix. Added all, plus "What we couldn't verify".
+- Pain gaps used: 3 (software lock-in), new 19 (settings don't transfer between programs).
+- Also fixed: lightburn-vs-xtool-studio said LightBurn runs on Linux; corrected (Linux ends at 1.7) with a "What changed" note.
+
+### Runner-ups for next runs
+- "lightburn core vs pro" (both engines as "lightburn vs lightburn pro"; could be a section, already covered in two guides: probably skip).
+- "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "UV laser vs fiber laser", "best plywood for laser cutting", "xTool vs Glowforge" (topic list; check autocomplete when the suggest URLs work), "can a diode laser cut acrylic" (topic list).
+- 3D printer quota: 2 of 19 (one is allowed next).

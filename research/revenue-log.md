@@ -89,3 +89,7 @@ Awin dashboard 18 Dec: 8 joined, 20 pending, 1 rejected. Pending for this site: 
 - Database: added Falcon CR 5W, ComMarker Omni XE and xTool F2 Ultra UV (the UV category had one machine); re-checked 16; new source_life field.
 - Falcon A1C now has a Basic version without the AI camera at $242; the AI camera version quoted in the enclosed guide is still $269. Falcon A1 ($439) was on pre-order.
 - Live guides: 15.
+
+## 2026-12-23
+- Published lightburn-vs-lasergrbl (both-engine phrase). Its machine table sends diode buyers to commissionable makers (Creality, Ortur, AtomStack, SCULPFUN, xTool), and it links the finder, beginner picks and cost guide. Added Ortur LM3 to products.json (Ortur has an affiliate program; check terms at the next review).
+- Fixed a factual error in lightburn-vs-xtool-studio (LightBurn no longer supports Linux after 1.7). Why: accuracy is what keeps AI answer engines citing us.
