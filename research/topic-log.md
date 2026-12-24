@@ -257,3 +257,17 @@ PRIORITY (replaces the Dec 16 list; season turns on Jan 1 to business, beginner 
 4. "Creality Falcon T1C vs xTool F2" or a T1C explainer (new launch, $1,199 pre-order vs F2 $1,299). Only when Creality's own T1C page loads and shows a ship date; label every figure as the maker's.
 5. 3D printers (quota 2 of 19, so one is allowed): "3d printer cost per print" (the calculator still has no guide feeding it) ahead of "best 3d printer for small business". Bambu's Christmas list ends Jan 5, 2027: refresh "3D printer vs laser engraver" and "best 3D printer for beginners" after that date.
 Refresh queue (prices found stale today but not edited): how-much-does-a-laser-engraver-cost.md still shows the Glowforge Aura at $999 (now $799, sold out) and its Dec 13 M2/X1 stock notes; types-of-laser-engravers.md says the Falcon A1 was on pre-order (no pre-order label on Dec 23).
+
+## 2026-12-24 daily run (1 guide; site had 19 live guides)
+Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission timeouts). Bank is not stale: last live pulls Dec 21 (Google) and Dec 22 (Bing), under 7 days. "start a laser engraving business" phrasing NOT verified on either engine; choice follows the Dec 23 weekly review PRIORITY #1 and the SERP.
+
+### "how to start a laser engraving business" (slug how-to-start-a-laser-engraving-business, hub laser-business, How-to)
+- Why: PRIORITY #1 from the Dec 23 review; Jan-Mar business season starts in 8 days; no page for the phrase; links into the profit calculator, small-business and what-to-sell guides. Not a 3D printer guide (2 of 20).
+- Top results read (WebSearch Dec 24): xTool blog (updated June 29, 2026: no dollar figures, no fees, no licence or tax), Thunder Laser (modified June 30, 2026: no costs, no fees, "follow local regulations" only), Epilog/Trotec guidebooks (brand lead magnets), ClickUp and dev.to AI pages.
+- What they lack: any dated machine prices, Etsy fee amounts (incl. Offsite Ads 15%/12%), year-one cost by setup, break-even sales count, tube/source warranty, licence/sales tax/zoning steps with a source, owner-complaint pattern. Added all, plus "What we couldn't verify" (state fees, Etsy US setup fee, R1 warranty, xTool prices not shown on store pages).
+- Pain gaps used: 12 (selling harder than making), 7 (tube/source warranty column), 1 (fumes, apartments).
+- Note: best-laser-engraver-for-small-business has an H2 "How much does it cost to start a laser engraving business?"; linked it to the new guide. If Search Console shows both pages splitting that query, rename that H2.
+
+### Runner-ups for next runs
+- "best laser engraver under $500" (PRIORITY #3; check autocomplete), "Creality Falcon T1C vs xTool F2" (only once Creality's T1C page shows a ship date), "3d printer cost per print" (3D quota allows one), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "laser engraving pricing guide" (gap 12), "can you sell laser cut items on Etsy".
+- 3D printer bank (Dec 17 pull) is now 7 days old: re-pull "best 3d printer for" before the next 3D topic.

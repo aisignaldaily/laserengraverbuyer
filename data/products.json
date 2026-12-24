@@ -322,7 +322,7 @@
    "url": "https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
    "software": "RDWorks included; LightBurn compatible (free license in $2,199.99 bundle with rotary)",
    "business": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "sources": [
     "https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
@@ -358,7 +358,7 @@
    "url": "https://omtech.com/products/40w-usb-032r-us",
    "software": "LaserGRBL included; LightBurn sold as add-on",
    "business": false,
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "sources": [
     "https://omtech.com/products/40w-usb-032r-us",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
@@ -385,7 +385,7 @@
    "url": "https://omtech.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60",
    "software": "RDWorks (Ruida); LightBurn Pro needed ($199); LightBurn bundle $1,499.99 seen Dec 19",
    "business": true,
-   "checked": "2026-12-22",
+   "checked": "2026-12-24",
    "sources": [
     "https://omtech.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
@@ -417,7 +417,7 @@
    "url": "https://omtech.com/products/omtech-polar-2-50w-desktop-rf-co2-laser-engraver-and-cutter",
    "software": "LightBurn compatible",
    "business": true,
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "sources": [
     "https://omtech.com/products/omtech-polar-2-50w-desktop-rf-co2-laser-engraver-and-cutter",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
@@ -443,16 +443,17 @@
    "url": "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
    "software": "Falcon Design Space (free), LightBurn (Core), LaserGRBL (Windows)",
    "business": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "sources": [
     "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
     "https://www.adorama.com/CR1005010222.html",
     "https://forum.creality.com/t/falcon-a1-10w-feeling-a-bit-ripped-off/45537",
     "https://uk.crealityfalcon.com/blogs/crealityfalcon-tutorial/creality-falcon-laser-series-material-settings",
-    "https://www.crealityfalcon.com/pages/faqs"
+    "https://www.crealityfalcon.com/pages/faqs",
+    "https://www.crealityfalcon.com/collections/bundle-falcon-a1-10w"
    ],
    "included": "Air assist set, exhaust pipe, built-in extraction fan; All in One Kit $699 adds rotary and purifier",
-   "price_note": "reg. $599; Add to cart, no pre-order label on 2026-12-23",
+   "price_note": "A1 10W $439 (reg $599); Basic Kit $499 (reg $698); All In One Kit $799 (reg $1,265.99) on Creality store 2026-12-24; Adorama $466, backordered",
    "safety_class": "Class 1 (FDA, maker)",
    "height_note": "not published; owners report about 5 mm on honeycomb before removing bottom panel",
    "wood_cut_settings": "basswood 3 mm 350 mm/min, 5 mm 150 mm/min, one pass (maker)",
@@ -875,7 +876,7 @@
    ],
    "software": "LightBurn compatible",
    "business": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-24"
   },
   {
    "id": "monport-gm20",
@@ -901,7 +902,7 @@
    "software": "BslAppSimple included (Windows); LightBurn Pro ($199) not included, 'Machine + LightBurn Pro' package option",
    "business": true,
    "rotary": "Machine + Rotary Axis package (price not shown)",
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "commarker-b6-20w",

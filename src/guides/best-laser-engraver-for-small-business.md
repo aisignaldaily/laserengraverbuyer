@@ -81,6 +81,8 @@ Now a worked payback example. It's an illustration with our assumptions, not a p
 
 Change any number in our [engraving business profit calculator](/engraving-business-profit-calculator/). Selling price and how many you actually sell are the two that matter most, and nobody can promise either. For ten products with today's blank prices and how long you can spend on each, see [what you can make with a laser engraver to sell](/guides/what-can-you-make-with-a-laser-engraver-to-sell/).
 
+Starting from zero? Our [how to start a laser engraving business](/guides/how-to-start-a-laser-engraving-business/) guide runs the break-even count with Etsy's fees and the licence and sales tax steps.
+
 ## Which type of laser should a small business buy for metal?
 
 A fiber laser, if you'll mark bare stainless, aluminum or brass. Diode and CO2 lasers mostly mark coated metal (powder-coated tumblers, anodized aluminum) and need a marking spray for bare steel.

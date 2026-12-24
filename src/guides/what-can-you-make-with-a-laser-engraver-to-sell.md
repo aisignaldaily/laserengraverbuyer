@@ -99,6 +99,8 @@ If you're thinking of engraving live at the booth, check with the venue first, s
 
 An enclosed 10W diode is enough for slate, wood, leatherette and anodized tags. The [xTool M2](https://xtool.com/pages/xtool-m2-color-craft-laser-cutter-engraver) was $499 today with its exhaust fan and hose built in. Add about $40 for a window insert and duct (our estimate) and you're at $539, which is 33 slate sets at $16.58 each. Tumblers need a rotary on top, plus a machine with the headroom for one.
 
+For the whole launch, from picking the laser to registering the business and how many sales pay the setup back, see [how to start a laser engraving business](/guides/how-to-start-a-laser-engraving-business/).
+
 **Price check (December 16, 2026):** the cheapest slate blanks we found were $1.15 each at BulkLaser, against $2.50 each in MakerFlo's 12-pack, which is sold out until about mid-February. No brand has given us a discount code.
 
 Move up to CO2 when you're cutting every week or want clear acrylic. Our [small business guide](/guides/best-laser-engraver-for-small-business/) covers that step, and the [enclosed laser guide](/guides/best-enclosed-laser-engraver/) shows what fits under each lid.
