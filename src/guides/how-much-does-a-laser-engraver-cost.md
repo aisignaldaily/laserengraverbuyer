@@ -15,7 +15,7 @@ Researched from specs, prices and owner feedback; we haven't tested these machin
 
 ## How much does a laser engraver cost by type?
 
-Diode lasers start under $500, desktop CO2 lasers start around $1,300, and fiber lasers for metal start around $1,300 too. Here's what we found on the makers' own stores today, with what's in the box and what isn't.
+Diode lasers start under $500, desktop CO2 lasers start around $1,300, and fiber lasers for metal start around $1,300 too. Here's what we found on the makers' own stores today, with what's in the box and what isn't. (Capped at $500? Our [best laser engraver under $500](/guides/best-laser-engraver-under-500/) guide prices 10 machines ready to run.)
 
 | Machine | Type | Price (Dec 13) | Included | You still need | Software |
 |---|---|---|---|---|---|

@@ -25,6 +25,8 @@ For a first machine, pick on four things: enclosure, what you want to make, soft
 - Cheapest enclosed machine: [Creality Falcon A1C Basic](https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver), $242 (regular $269). The catch is the 150 x 150 mm bed, about a fifth of the Falcon A1's area. This version has no camera, and Creality's FAQ says one can't be added later; the camera version is $269 for 5W and $339 for 10W.
 - Cheapest for a garage: the open-frame [AtomStack A24 Pro](https://atomstack.com/products/atomstack-a24-pro) at $459 or the [Creality Falcon2 22W](https://www.crealityfalcon.com/collections/laser-engravers) at $549. Open frames are cheap and have big beds, but you must add eye protection, venting and fire precautions yourself.
 
+Hard budget of $500? See [best laser engraver under $500](/guides/best-laser-engraver-under-500/), where we add air assist and glasses to each sticker price.
+
 Not sure which laser type fits what you want to make? Our [laser engraver finder](/laser-engraver-finder/) matches materials, budget and space to models. The [material chooser](/what-can-a-laser-engrave/) shows what each laser type can cut or engrave.
 
 ## Beginner laser engravers compared (prices checked December 23, 2026)

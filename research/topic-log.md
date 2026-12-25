@@ -271,3 +271,19 @@ Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission ti
 ### Runner-ups for next runs
 - "best laser engraver under $500" (PRIORITY #3; check autocomplete), "Creality Falcon T1C vs xTool F2" (only once Creality's T1C page shows a ship date), "3d printer cost per print" (3D quota allows one), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb), "laser engraving pricing guide" (gap 12), "can you sell laser cut items on Etsy".
 - 3D printer bank (Dec 17 pull) is now 7 days old: re-pull "best 3d printer for" before the next 3D topic.
+
+## 2026-12-25 daily run (1 guide; site had 20 live guides)
+Autocomplete: Google worked today; Bing's suggest URL returned binary/unreadable both tries. Google "best laser engraver under": under $500, under $200, under $1000, under $300, under $400, under $150, under $600, easiest laser engraver to use, laser engraver vs laser cutter, what is the cheapest laser engraver. Google "cheap laser engraver": for metal, for guns (skip: weapons rule), for wood, enclosure, cheapest laser engraver, affordable laser engraver, cheap laser engraving machine, cheap laser cutter, best cheap laser engraver. Bing phrasing NOT verified.
+
+### "best laser engraver under $500" (slug best-laser-engraver-under-500, hub diode-lasers, Buying guide)
+- Why: top Google suggestion for "best laser engraver under"; buying intent; PRIORITY #3 from the Dec 23 review (#1 done Dec 24; #4 T1C still has no ship date); Jan-Mar beginner/budget season starts in 7 days; all rows commissionable (Creality Falcon on Awin, xTool, AtomStack, Ortur). Not a 3D printer guide (2 of 21).
+- Top results read (WebSearch Dec 25): xTool affordable-engravers buyer guide (updated July 3, 2026; xTool M2 listed at $599, only 5 machines, no power labels, add-on prices only for TwoTrees, no warranty), All3DP budget list (2023/2024; Jinsoku LC-40, Neje 3, OMTech 40W at old prices), pwice.com and ~10 similar AI/Amazon pages (no prices at all, "Check price on Amazon", December-dated titles).
+- What they lack: dated maker-store prices; a ready-to-run price (air assist + OD-rated glasses where missing); bed area per dollar; which listings label optical vs input power; enclosure/Class 1 column; the "machine dropped out of budget" note (SCULPFUN E1 now $949). Added all, plus worked example, owner-complaint pattern and "What we couldn't verify".
+- Pain gaps used: 4 (hidden costs: the whole angle), 2 (power claims), 14 (glasses), 11 (enclosed headroom), 1 (venting).
+- Also: data/products.json updated (CR 5W, A1C, A1, A24 Pro, M2, LM3, Falcon2 22W, K40+, SCULPFUN E1 now $949) and added Falcon CR 10W ($184) and Ortur LM3 LE ($99.99). Linked from best-laser-engraver-for-beginners and how-much-does-a-laser-engraver-cost.
+
+### Runner-ups for next runs
+- "best laser engraver under $300" / "under $200" (Google; probably answered by this guide's FAQ and table: refresh, don't duplicate), "easiest laser engraver to use" (Google, new; beginner season), "laser engraver vs laser cutter" (Google; explainer), "what is the cheapest laser engraver" (FAQ here).
+- "cheap laser engraver for metal" (Google; diode + IR modules like the $227 A1C IR module vs a $1,299 fiber), "cheap laser engraver enclosure" (Google; Ortur Enclosure 2.0 $139.99, Creality covers $49-$59; pairs with pain gap 1).
+- Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull 3D bank first; Dec 17 pull is stale), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
+- 3D printer quota: 2 of 21.

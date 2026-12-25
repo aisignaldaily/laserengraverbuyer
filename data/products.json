@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-25",
  "notes": "Prices and specs from each maker's own store page on the date checked; 'from price' means the lowest configuration. Power figures are as the maker states them (optical where the maker says so). Cutting figures are the maker's claims. null = not stated on the page.",
  "products": [
   {
@@ -124,7 +124,7 @@
    "url": "https://www.xtool.com/pages/xtool-m2-color-craft-laser-cutter-engraver",
    "software": "xTool Studio only (no LightBurn per FAQ; no LaserGRBL, not GRBL firmware)",
    "business": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "sources": [
     "https://www.xtool.com/pages/xtool-m2-color-craft-laser-cutter-engraver",
     "https://www.xtool.com/blogs/buyer-guide/laser-engraver-comparison",
@@ -134,7 +134,7 @@
    ],
    "max_height_mm": 100,
    "rotary": "RA3 Lite (M2 only) sold separately; optional 3W IR module",
-   "price_note": "Christmas Sale; no stock label shown, check the cart",
+   "price_note": "Christmas Sale 2026-12-25, no end date; built-in air assist pump and exhaust fan",
    "safety_class": "Class 1 (TUV SUD, per MatterHackers)",
    "height_note": "100 mm on sales page; 26 mm with baseplate in FAQ 3324",
    "wood_cut_settings": "basswood ply 3 mm 4 mm/s, 6 mm 2 mm/s one pass; 8 mm 3 mm/s two passes (maker FAQ)",
@@ -355,17 +355,19 @@
    "regular_price": 1079.99,
    "warranty_months": 24,
    "warranty_note": "2 years, 6 months for parts",
-   "url": "https://omtech.com/products/40w-usb-032r-us",
+   "url": "https://omtech.com/products/40w-co2-laser-engraver-cutter-usb-032b-us",
    "software": "LaserGRBL included; LightBurn sold as add-on",
    "business": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "sources": [
     "https://omtech.com/products/40w-usb-032r-us",
     "https://omtech.com/collections/desktop-co2-laser-engravers",
-    "https://themakerschest.com/products/omtech-k40-45w-desktop-co2-laser-engraver"
+    "https://themakerschest.com/products/omtech-k40-45w-desktop-co2-laser-engraver",
+    "https://omtech.com/products/40w-co2-laser-engraver-cutter-usb-032b-us"
    ],
    "included": "Water pump, exhaust pipe; no air assist",
-   "source_life": "3,500 h (The Maker's Chest)"
+   "source_life": "3,500 h (The Maker's Chest)",
+   "price_note": "machine only; water pump included, chiller and exhaust in bundles; 2-year warranty, 6 months on parts"
   },
   {
    "id": "omtech-k60",
@@ -443,7 +445,7 @@
    "url": "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
    "software": "Falcon Design Space (free), LightBurn (Core), LaserGRBL (Windows)",
    "business": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "sources": [
     "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
     "https://www.adorama.com/CR1005010222.html",
@@ -452,8 +454,8 @@
     "https://www.crealityfalcon.com/pages/faqs",
     "https://www.crealityfalcon.com/collections/bundle-falcon-a1-10w"
    ],
-   "included": "Air assist set, exhaust pipe, built-in extraction fan; All in One Kit $699 adds rotary and purifier",
-   "price_note": "A1 10W $439 (reg $599); Basic Kit $499 (reg $698); All In One Kit $799 (reg $1,265.99) on Creality store 2026-12-24; Adorama $466, backordered",
+   "included": "Air assist set in the box; Class 1 (FDA)",
+   "price_note": "A1 10W $439 (reg $599); Basic Kit $499; All in One Kit $799 on Creality store 2026-12-25",
    "safety_class": "Class 1 (FDA, maker)",
    "height_note": "not published; owners report about 5 mm on honeycomb before removing bottom panel",
    "wood_cut_settings": "basswood 3 mm 350 mm/min, 5 mm 150 mm/min, one pass (maker)",
@@ -532,7 +534,7 @@
    "url": "https://www.crealityfalcon.com/collections/laser-engravers",
    "software": "Falcon Design Space (free), LightBurn, LaserGRBL",
    "business": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "sources": [
     "https://www.crealityfalcon.com/collections/laser-engravers",
     "https://uk.crealityfalcon.com/blogs/crealityfalcon-tutorial/creality-falcon-laser-series-material-settings"
@@ -557,14 +559,16 @@
    "url": "https://atomstack.com/products/atomstack-a24-pro",
    "software": "AtomStack Studio (free; Windows, macOS, phone), LaserGRBL (Windows), LightBurn Core",
    "business": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "sources": [
     "https://atomstack.com/products/atomstack-a24-pro",
     "https://atomstack.com/collections/air-assist",
-    "https://atomstack.com/pages/software-guide"
+    "https://atomstack.com/pages/software-guide",
+    "https://atomstack.com/products/atomstack-f80-air-assist-set-for-laser-engraving-and-cutting-machine"
    ],
    "rotary": "R6 roller $149 / R8 chuck $189",
-   "included": "Machine only; F80 air assist set $99 separately"
+   "included": "Machine only; F80 air assist set $99 (reg $149) separately",
+   "price_note": "Machine only; US stock; Christmas Sale 2026-12-25"
   },
   {
    "id": "atomstack-x70-max",
@@ -619,23 +623,24 @@
    "model": "E1 Enclosed Dual Laser",
    "category": "diode",
    "laser_type": "Diode (enclosed, dual laser)",
-   "power_w": null,
-   "power_note": null,
-   "work_area": null,
+   "power_w": 12,
+   "power_note": "12W diode (single) or 12W diode + 3W IR (dual)",
+   "work_area": "400 x 320 mm",
    "enclosed": true,
-   "bare_metal": null,
+   "bare_metal": false,
    "cut_note": null,
-   "price": 499,
-   "regular_price": null,
-   "price_note": "from price",
-   "warranty_months": null,
-   "url": "https://www.sculpfun.com/collections/laser-engraver",
-   "software": null,
+   "price": 949,
+   "regular_price": 1049,
+   "price_note": "one price shown for single and dual on 2026-12-25 (was \"from $499\" on the collection page 2026-12-11)",
+   "warranty_months": 12,
+   "url": "https://www.sculpfun.com/products/sculpfun-e1-enclosed-dual-laser-engraving-machine",
+   "software": "Sculpfun Space (free), LightBurn, LaserGRBL (Windows)",
    "business": false,
-   "checked": "2026-12-11",
+   "checked": "2026-12-25",
    "sources": [
-    "https://www.sculpfun.com/collections/laser-engraver"
-   ]
+    "https://www.sculpfun.com/products/sculpfun-e1-enclosed-dual-laser-engraving-machine"
+   ],
+   "safety_class": "Class 1 (maker)"
   },
   {
    "id": "sculpfun-g20",
@@ -1149,12 +1154,12 @@
    "cut_note": null,
    "price": 242,
    "regular_price": 269,
-   "price_note": "Basic, no AI camera, can't add one later; with camera $269 (5W) or $339 (10W)",
+   "price_note": "Basic from $242 (one price shown for 5W/10W); AI camera version from $269 (reg $299) on 2026-12-25",
    "warranty_months": 12,
    "url": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
    "software": "Falcon Design Space",
    "business": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "max_height_mm": 148,
    "safety_class": "Class 1 under manual conditions",
    "sources": [
@@ -1258,7 +1263,7 @@
    "category": "diode",
    "laser_type": "Diode (open, folding cover)",
    "power_w": 5,
-   "power_note": "5W diode, 455 nm",
+   "power_note": "5W optical (maker)",
    "work_area": "400 x 415 mm",
    "enclosed": false,
    "bare_metal": false,
@@ -1267,13 +1272,15 @@
    "regular_price": 299,
    "warranty_months": 12,
    "safety_class": "Class 4 (FDA) per page",
-   "url": "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-5w",
+   "url": "https://www.crealityfalcon.com/products/5w-cr-laser-falcon-engraver",
    "software": null,
    "business": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "sources": [
-    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-5w"
-   ]
+    "https://www.crealityfalcon.com/products/5w-cr-laser-falcon-engraver",
+    "https://www.crealityfalcon.com/products/cr-laser-falcon-air-assist"
+   ],
+   "included": "UV-filtering folding cover; no air assist (Creality kit $63.20); goggles sold separately"
   },
   {
    "id": "commarker-omni-xe-6w",
@@ -1472,7 +1479,7 @@
    "enclosed": false,
    "bare_metal": false,
    "cut_note": null,
-   "price": 299.99,
+   "price": 269.99,
    "regular_price": null,
    "warranty_months": null,
    "url": "https://ortur.net/products/ortur-laser-master-3-engraver-cutter-machine",
@@ -1481,8 +1488,57 @@
    ],
    "software": "Ortur app, LightBurn (Core), LaserGRBL (Windows)",
    "business": false,
-   "checked": "2026-12-23",
-   "notes": "10W Basic Set $299.99; 20W $639.99; 40W $1,059.99 on Dec 23, 2026. Warranty not stated on product page."
+   "checked": "2026-12-25",
+   "notes": "Basic Set 10W $269.99, 20W $579.99 (incl. OAP1.0 pump), 40W $999.99 on 2026-12-25. Air pump OAP1.0 $89.99; Enclosure 2.0 $139.99. Warranty not stated on product page."
+  },
+  {
+   "id": "creality-falcon-cr-10w",
+   "brand": "Creality",
+   "model": "Falcon CR 10W",
+   "category": "diode",
+   "laser_type": "Diode (open frame)",
+   "power_w": 10,
+   "power_note": "10W optical (maker)",
+   "work_area": "400 x 415 mm",
+   "enclosed": false,
+   "bare_metal": false,
+   "cut_note": null,
+   "price": 184,
+   "regular_price": 379,
+   "warranty_months": 12,
+   "url": "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+   "sources": [
+    "https://www.crealityfalcon.com/products/low-wattage-laser-engraver-cutter-cr-falcon-10w-machine",
+    "https://www.crealityfalcon.com/products/cr-laser-falcon-air-assist"
+   ],
+   "software": "Falcon Design Space, LightBurn, LaserGRBL",
+   "business": false,
+   "checked": "2026-12-25",
+   "included": "Base unit: no air assist ($63.20 kit) and no cover; All in One Kit $399"
+  },
+  {
+   "id": "ortur-lm3-le",
+   "brand": "Ortur",
+   "model": "Laser Master 3 LE 5W",
+   "category": "diode",
+   "laser_type": "Diode (open frame)",
+   "power_w": 5,
+   "power_note": "LU3-5 module; spec table says 5.0-6.5W, unlabelled",
+   "work_area": "400 x 400 mm",
+   "enclosed": false,
+   "bare_metal": false,
+   "cut_note": null,
+   "price": 99.99,
+   "regular_price": 259.99,
+   "warranty_months": null,
+   "url": "https://ortur.net/products/ortur-laser-master-3-lite",
+   "sources": [
+    "https://ortur.net/products/ortur-laser-master-3-lite"
+   ],
+   "software": "Ortur app, LightBurn, LaserGRBL",
+   "business": false,
+   "checked": "2026-12-25",
+   "included": "No air assist (OAP1.0 $89.99) or enclosure (Enclosure 2.0 $139.99)"
   }
  ],
  "printers_3d": [
