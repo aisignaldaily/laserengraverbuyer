@@ -127,3 +127,6 @@ Watch next week:
 - xTool's Christmas Sale labels have no end date; re-check M2, F2, P2S, X1 and P3 once the sale banner changes, and the X1 stock labels.
 - how-much-does-a-laser-engraver-cost.md still carries the Aura at $999 and Dec 13 stock notes; it's next in the refresh queue.
 - Suggest URLs: the 3D printer pull turns 7 days old on Dec 24.
+
+## 2026-12-25 Awin check (scheduled)
+Gmail: Xlaserlab (aid 118933) join request rejected by Awin on Dec 25 (reason in mail cut off at "URL is..."; likely the site URL). Do not reapply on Awin; use xTool, OMTech and WeCreat instead. Chrome is signed out of Awin (redirects to id.awin.com), so the dashboard Joined and Pending tabs were not read. Mail status for the other 16 Dec requests: approved and already wired = EcoFlow, BLUETTI US, Plunge Chill; no mail yet for Sunlighten, Sweat Kingdom, JNH Lifestyles, Ice Barrel, Aquavoss, Segway Navimow.
