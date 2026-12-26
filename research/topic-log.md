@@ -287,3 +287,20 @@ Autocomplete: Google worked today; Bing's suggest URL returned binary/unreadable
 - "cheap laser engraver for metal" (Google; diode + IR modules like the $227 A1C IR module vs a $1,299 fiber), "cheap laser engraver enclosure" (Google; Ortur Enclosure 2.0 $139.99, Creality covers $49-$59; pairs with pain gap 1).
 - Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull 3D bank first; Dec 17 pull is stale), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
 - 3D printer quota: 2 of 21.
+
+## 2026-12-26 daily run (1 guide; site had 21 live guides)
+Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission timeouts, shell proxy 403). Bank not stale: Google pull Dec 25 (1 day), Bing Dec 22 (4 days). "xtool vs glowforge" phrasing NOT verified on either engine today; it's on the standing topic list, and the SERP is crowded with exact-match titles (xTool, CNCSourced, the-gadgeteer, Pineapple Paper, Cutting for Business, dupple, tyvok), which shows the phrase is searched.
+
+### "xTool vs Glowforge" (slug xtool-vs-glowforge, hub co2-lasers, Comparison)
+- Why: brand-vs-brand buying intent; on the topic list; Jan-Mar beginner season; xTool is commissionable (4-6%) and Glowforge pays per sale; bank alternatives ("easiest laser engraver to use", "cheap laser engraver for metal") overlap the beginner and metal guides too much. Not a 3D printer guide (2 of 22).
+- Top results read (Dec 26): xTool's own post (updated Nov 18, 2026: vendor piece, no running costs, no subscription mention), dupple.com (updated Dec 23: six machines with prices, but nothing on Glowforge's company status, stock or rebuilt-warranty conflict beyond one line), CNCSourced/the-gadgeteer/happinessishomemade (2023-2025, P2 vs Glowforge Pro at old prices).
+- What they lack: Glowforge's late-2025 ABC restructuring and ~20-person team (GeekWire); that the Mulberry warranty doesn't cover a cloud shutdown; stock status (4 of 7 Glowforge models sold out); rebuilt 3-month vs 12-month conflict; Premium price and export to .xcs/.lbrn; offline USB vs cloud-only; 3-year cost at the $2,999 tier; Woodcraft P3 at $5,999. Added all, plus "What we couldn't verify".
+- Pain gaps used: 3 (software lock-in: Glowforge cloud-only, xTool LightBurn partial), 7 (tube/source warranty, rebuilt guarantee), 1 (venting, filter sold out).
+- data/products.json: added 4 Glowforge Certified Rebuilt machines; updated Aura, Pro HD, Plus HD, P2S, P3 ($5,999 at Woodcraft), M2, F2.
+- Linked from best-enclosed-laser-engraver and xtool-x1-vs-p3.
+
+### Runner-ups for next runs
+- "easiest laser engraver to use" (Google Dec 25; beginner season; must differ from the beginner guide: setup steps and software as the angle), "laser engraver vs laser cutter" (Google), "cheap laser engraver for metal", "cheap laser engraver enclosure".
+- "is Glowforge worth it" / "Glowforge alternatives" (unverified; could be FAQ/section here instead of a new page).
+- Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull the 3D bank first), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
+- 3D printer quota: 2 of 22.

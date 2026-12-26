@@ -97,6 +97,8 @@ Skip both if you're mainly cutting and want LightBurn, or if your budget is unde
 | [xTool F2 Ultra](https://www.xtool.com/pages/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver) | From $4,299 | 60W MOPA + 40W diode galvo | 220 x 220 mm | Yes | Preliminary (F2 series) |
 | [Monport GA Mini 20W](https://monportlaser.com/products/ga-mini-20w-30w-50w-integrated-fiber-laser-engraver-marking-machine) | $1,299 | 20W fiber, 1064 nm | 110 x 110 mm | Yes | Pro license optional |
 
+Weighing the P3 against a Glowforge Pro HD? Our [xTool vs Glowforge comparison](/guides/xtool-vs-glowforge/) lines up prices, stock and warranties for both brands as of December 26.
+
 Our take: the OMTech K60 is the value pick for a big CO2 bed. Its 600 x 400 mm bed is bigger than the X1's, for about $2,200 less, though you give up the cameras, the enclosed polish and the built-in chiller (it ships with a water pump, not a chiller). For bare metal alone, the Monport GA Mini 20W does it for $1,299. Our [cost guide](/guides/how-much-does-a-laser-engraver-cost/) adds up the extras for each, and the [laser engraver finder](/laser-engraver-finder/) matches machines to the materials you'll use.
 
 ## What safety steps do the X1 and P3 need?
