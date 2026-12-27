@@ -128,7 +128,7 @@ Cutting times are our arithmetic from published settings, not a test. OMTech doe
 
 **Is a CO2 laser better than a diode laser?** For cutting, clear acrylic and glass, yes. For engraving wood on a small budget or in a cold garage, the diode makes more sense.
 
-**Can a diode laser cut clear acrylic?** No. Clear acrylic lets blue light pass through, so you need CO2. Diodes can cut black and some dark, opaque acrylic.
+**Can a diode laser cut clear acrylic?** No. Clear acrylic lets blue light pass through, so you need CO2. Diodes can cut black and some dark, opaque acrylic; [this guide](/guides/can-a-diode-laser-cut-acrylic/) has the colors and each maker's thickness claim.
 
 **Which is better for beginners, diode or CO2?** Diode, for most people. An enclosed 10W machine costs under $500, needs no water and teaches you the same design and settings skills.
 

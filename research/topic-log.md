@@ -304,3 +304,20 @@ Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission ti
 - "is Glowforge worth it" / "Glowforge alternatives" (unverified; could be FAQ/section here instead of a new page).
 - Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull the 3D bank first), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
 - 3D printer quota: 2 of 22.
+
+## 2026-12-27 daily run (1 guide; site had 22 live guides)
+Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission timeouts). Bank not stale: Google pull Dec 25 (2 days), Bing Dec 22 (5 days). "can a diode laser cut acrylic" is on the standing topic list; phrasing NOT verified on either engine today. The SERP shows it's searched: xTool, Creality (two posts), TwoTrees, Snapmaker and several LightBurn threads all target the exact question.
+
+### "can a diode laser cut acrylic" (slug can-a-diode-laser-cut-acrylic, hub diode-lasers, How-to)
+- Why: topic-list phrase with no page on the site (only FAQ lines in the beginner and diode vs CO2 guides); year-round with a Jan-Mar beginner lift (acrylic earrings and keychains are a top first product); rows are commissionable diode makers (Creality Falcon on Awin, xTool, AtomStack, SCULPFUN) plus CO2 upgrades (OMTech, xTool, Bambu). Bank alternatives ("easiest laser engraver to use", "laser engraver vs laser cutter") overlap existing guides more. Not a 3D printer guide (2 of 23).
+- Top results read (Dec 27): xTool "cut clear acrylic with a diode" (updated Aug 11, 2026: says no, no thicknesses, no machine list), Creality clear-acrylic guide (Jan 16, 2026: paint trick, 1-2 mm, no per-model figures), Creality "cutting laser acrylic" (Mar 1, 2026: general, Creality-only), xTool "best laser engraver for plastic" (Nov 8, 2026: xTool-only claims), LightBurn threads.
+- What they lack: a cross-brand table of each maker's one-pass acrylic claim with today's prices and stock; the sales-page vs settings-table gap (Falcon2 Pro 40W 30 mm vs Creality's Falcon2 40W table 4.6 mm / 7.6 mm in 2 passes); color-by-color pass counts in one place; why blue sheets fail; cut-time math by color; what a clear-acrylic CO2 upgrade costs; the owner pattern across brands. Added all, plus "What we couldn't verify".
+- Pain gaps used: 2 and 2b (claims vs settings), 15 (acrylic fires), 1 (fumes); new 20 (acrylic colors a diode won't cut).
+- Linked from best-laser-engraver-for-beginners, diode-vs-co2-laser-engraver and best-laser-engraver-under-500.
+- Price notes: xTool hid M2 prices and showed all standalone M2s out of stock on Dec 27 (check again before the next M2 mention). Creality's "new in" collection page returned a stored copy with very different Falcon2 prices ($739/$1,319); not used.
+
+### Runner-ups for next runs
+- "easiest laser engraver to use" (Google Dec 25), "laser engraver vs laser cutter" (Google), "cheap laser engraver for metal", "cheap laser engraver enclosure".
+- "best acrylic for laser cutting" / "cast vs extruded acrylic laser" (unverified; narrow follow-up to this guide), "can a diode laser cut plywood" (gap 13).
+- Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull 3D bank first), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
+- 3D printer quota: 2 of 23.

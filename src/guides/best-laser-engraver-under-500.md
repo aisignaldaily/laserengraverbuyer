@@ -75,7 +75,7 @@ Owners have caught the gap before. One measured a "24W" diode at about 14.5W of 
 
 Mostly speed, cutting thickness and headroom. A 10W diode engraves wood, leather, paper and dark acrylic well, but it cuts slowly and needs several passes on thicker ply.
 
-- No clear acrylic or glass cutting. Blue diode light passes through clear acrylic. You need CO2 for that; the cheapest we found, the [OMTech K40+](https://omtech.com/products/40w-co2-laser-engraver-cutter-usb-032b-us), is $649.99 machine only, plus a vent fan.
+- No clear acrylic or glass cutting. Blue diode light passes through clear acrylic. You need CO2 for that; the cheapest we found, the [OMTech K40+](https://omtech.com/products/40w-co2-laser-engraver-cutter-usb-032b-us), is $649.99 machine only, plus a vent fan. More in [can a diode laser cut acrylic](/guides/can-a-diode-laser-cut-acrylic/).
 - No bare metal. Blue diodes mark coated metal. Bare steel needs an IR module or a fiber laser; see [best laser engraver for metal](/guides/best-laser-engraver-for-metal/).
 - Little height inside small enclosures. Owners of the Falcon A1 report removing the bottom panel to fit items thicker than about 5 mm on the honeycomb, which lets smoke escape ([Creality forum](https://forum.creality.com/t/falcon-a1-10w-feeling-a-bit-ripped-off/45537)), and one reviewer jammed the A1C's head on a bowl rim ([3DPrinting.com](https://3dprinting.com/reviews/hands-on-review-creality-falcon-a1c-enclosed-laser-engraver/)). If you'll engrave thick boards or cups, measure first.
 - Short warranties. Every machine in the table with a stated warranty gives 12 months. Ortur's pages didn't state one.

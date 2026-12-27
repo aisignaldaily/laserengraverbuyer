@@ -58,7 +58,7 @@ Every row links the maker's own store, where each price and spec was checked. "N
 
 Most beginners should start with a diode laser. Diodes are cheaper (from $242 here), smaller and simpler, with no glass tube or water cooling. They cut and engrave wood, leather, paper, cardboard and dark or opaque acrylic. Buy CO2 if you know you'll need either of these:
 
-- **Clear acrylic or glass.** Blue diode light passes through clear acrylic. xTool's own M2 material sheet says clear acrylic doesn't suit diode cutting. A CO2 laser cuts clear acrylic and frost-engraves glass ([xTool: types of laser engravers](https://www.xtool.com/blogs/xtool-academy/types-of-laser-engravers-explained)).
+- **Clear acrylic or glass.** Blue diode light passes through clear acrylic. xTool's own M2 material sheet says clear acrylic doesn't suit diode cutting. Our guide to [whether a diode laser can cut acrylic](/guides/can-a-diode-laser-cut-acrylic/) lists which colors and thicknesses do work. A CO2 laser cuts clear acrylic and frost-engraves glass ([xTool: types of laser engravers](https://www.xtool.com/blogs/xtool-academy/types-of-laser-engravers-explained)).
 - Thick sheets cut quickly, for example when you sell in volume. High-power diodes such as the Falcon2 Pro 60W claim cuts of up to 22 mm wood, but they cut more slowly than a CO2 tube.
 
 Neither a blue diode nor a CO2 laser engraves bare stainless steel well. For that you need an IR module or a fiber laser (see the FAQ below).
