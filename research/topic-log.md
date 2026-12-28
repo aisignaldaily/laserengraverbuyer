@@ -321,3 +321,19 @@ Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission ti
 - "best acrylic for laser cutting" / "cast vs extruded acrylic laser" (unverified; narrow follow-up to this guide), "can a diode laser cut plywood" (gap 13).
 - Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull 3D bank first), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (season to Feb).
 - 3D printer quota: 2 of 23.
+
+## 2026-12-28 daily run (1 guide; site had 23 live guides)
+Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission timeouts). Bank not stale: Google pull Dec 25 (3 days), Bing Dec 22 (6 days; goes stale Dec 29, so the next run with a working browser should re-pull Bing seeds). "cheap laser engraver enclosure" is from the Dec 25 Google pull (seed "cheap laser engraver"); Bing phrasing NOT verified.
+
+### "cheap laser engraver enclosure" (slug cheap-laser-engraver-enclosure, hub setup-safety, Buying guide)
+- Why: Google suggestion with buying intent ("cheap"), long-tail and winnable; pain gap 1 (fumes) and the hidden-cost gap 4; Jan-Mar beginner/budget season; no page on the site (best-enclosed-laser-engraver covers enclosed machines, not add-on tents). Commissionable rows: Creality Falcon (Awin), AtomStack, xTool, Ortur. Not a 3D printer guide (2 of 24).
+- Top results read (Dec 28): ofzenandcomputing "12 Best Laser Engraver Enclosures" (July 2026, titled December; Amazon "check price" only, no dated prices, no fan CFM, no window OD, no Class 1 discussion, conflicting FB2 sizes), plus ~15 near-identical AI listicles (findingdulcinea, mayfairfarms, modelrec, sentinelmission...) and Tom's Hardware best laser cutters (machines, not enclosures).
+- What they lack: dated maker-store prices and stock; a fit check against a real frame size (xTool's 610 mm depth vs Falcon CR's 632 mm); whether a fan is actually in the box; that no maker rates a tent Class 1 or gives window OD (and the FindLight vs Ortur conflict); the cross-brand weak-fan owner pattern; cost math vs an enclosed Class 1 machine. Added all, plus "What we couldn't verify".
+- Pain gaps used: 1 (fumes), 4 (hidden costs), new 21 (soft enclosure stock fans weak, leaks).
+- data/products.json: new "enclosures" list (8 entries) and "accessories" (AC Infinity Cloudline S4); Falcon A1 ($439) and Falcon CR 10W ($184) rechecked.
+- Linked from best-enclosed-laser-engraver, do-laser-engravers-need-ventilation and best-laser-engraver-under-500.
+
+### Runner-ups for next runs
+- "easiest laser engraver to use" (Google Dec 25), "laser engraver vs laser cutter" (Google), "cheap laser engraver for metal" (Google), "laser fume extractor vs window vent" (gap 1; overlaps the ventilation guide, so maybe a section there instead).
+- Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull the 3D bank first), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (gap 9; season to Feb).
+- 3D printer quota: 2 of 24.

@@ -94,6 +94,8 @@ When you work on big or awkward things, like a tabletop, a long sign or a guitar
 
 You pay in safety work. Everyone in the room needs glasses matched to the beam (about 455 nm for blue diodes), the smoke goes everywhere, and children and pets have to stay out. For a spare bedroom or a shared garage, stay with a box.
 
+Already own an open frame? An add-on tent from $49 contains the smoke and stray light, though none is rated Class 1. Our [cheap laser engraver enclosure guide](/guides/cheap-laser-engraver-enclosure/) checks which ones fit and what the fan upgrade costs.
+
 Not sure which camp you're in? The [laser engraver finder](/laser-engraver-finder/) filters to enclosed models, and our [beginner guide](/guides/best-laser-engraver-for-beginners/) covers software and learning curve.
 
 ## What safety rules still apply with the lid closed?

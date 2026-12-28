@@ -55,7 +55,7 @@ Plan on $0 to $125 on top of the sticker, depending on what's in the box. Here's
 
 - Air assist blows smoke off the cut, so edges char less and the lens stays cleaner. Creality's kit for the CR and Falcon2 machines is [$63.20](https://www.crealityfalcon.com/products/cr-laser-falcon-air-assist), Ortur's OAP1.0 pump is $89.99, and AtomStack's [F80 set is $99](https://atomstack.com/products/atomstack-f80-air-assist-set-for-laser-engraving-and-cutting-machine). The Falcon A1 and xTool M2 already have one.
 - Glasses for any open frame: $25 for an OD 5+ pair that lists the 445-455 nm range blue diodes use. Our [laser safety guide](/guides/laser-engraver-safety/) explains why the pair in the box often isn't enough.
-- An enclosure if an open frame lives indoors: Ortur's Enclosure 2.0 is $139.99. That pushes the LM3 10W to $524.97, past the cap.
+- An enclosure if an open frame lives indoors: Ortur's Enclosure 2.0 is $139.99. That pushes the LM3 10W to $524.97, past the cap. Cheaper tents start at $49; see our [enclosure guide](/guides/cheap-laser-engraver-enclosure/).
 - Venting. Every machine here makes smoke. Enclosed ones push it out a hose, so you need a window or a filter. Creality's AP1 mini purifier is $254 if you have no window to vent through.
 - Software is free on all ten. LightBurn Core is [$99](https://lightburnsoftware.com/collections/licenses) if you want it, and it works with the Creality and Ortur machines; the xTool M2 doesn't run it.
 

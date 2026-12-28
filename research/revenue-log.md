@@ -130,3 +130,6 @@ Watch next week:
 
 ## 2026-12-25 Awin check (scheduled)
 Gmail: Xlaserlab (aid 118933) join request rejected by Awin on Dec 25 (reason in mail cut off at "URL is..."; likely the site URL). Do not reapply on Awin; use xTool, OMTech and WeCreat instead. Chrome is signed out of Awin (redirects to id.awin.com), so the dashboard Joined and Pending tabs were not read. Mail status for the other 16 Dec requests: approved and already wired = EcoFlow, BLUETTI US, Plunge Chill; no mail yet for Sunlighten, Sweat Kingdom, JNH Lifestyles, Ice Barrel, Aquavoss, Segway Navimow.
+
+## 2026-12-28 (daily run)
+- Published "Cheap laser engraver enclosure" (setup-safety): accessory buyers are a cheap add-on sale for Creality (Awin), AtomStack, xTool and Ortur, and the guide routes "no laser yet" readers to the enclosed Falcon A1 ($439), a higher-ticket commission. Added an "enclosures" list to data/products.json so a future finder filter or accessory table can reuse it.
