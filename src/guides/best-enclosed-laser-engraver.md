@@ -104,6 +104,8 @@ Never leave it running alone, even with flame detection, because wood and acryli
 
 And no PVC, vinyl or ABS. PVC releases chlorine gas ([xTool safety guide](https://support.xtool.com/article/354)), and a sealed box doesn't make that safe.
 
+Want the least fiddly machine rather than the most capable? We scored ten on setup, autofocus and camera in [easiest laser engraver to use](/guides/easiest-laser-engraver-to-use/).
+
 ## What we couldn't verify
 
 Creality doesn't publish a maximum object height for the Falcon A1 or A1 Pro, and Bambu's store page wouldn't load, so the R1 price is from Ultimate 3D Printing Store and its laser class and exhaust details are from makers101's write-up. WeCreat's $1,090 Basic pack showed 0 left, so we listed the Rotary pack. The xTool S1 price is a US retailer's from December 16; xTool's own S1 page didn't load on either date, so we couldn't re-check it. Creality's Basic A1C page shows one price for 5W and 10W without saying which it applies to. No maker in the table gave us a noise figure in decibels for the laser itself.

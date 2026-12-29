@@ -133,3 +133,6 @@ Gmail: Xlaserlab (aid 118933) join request rejected by Awin on Dec 25 (reason in
 
 ## 2026-12-28 (daily run)
 - Published "Cheap laser engraver enclosure" (setup-safety): accessory buyers are a cheap add-on sale for Creality (Awin), AtomStack, xTool and Ortur, and the guide routes "no laser yet" readers to the enclosed Falcon A1 ($439), a higher-ticket commission. Added an "enclosures" list to data/products.json so a future finder filter or accessory table can reuse it.
+
+## 2026-12-29
+- Published "easiest laser engraver to use" (beginner season starts Jan 1). Two 5-of-5 picks are on Awin-hosted or commissionable programs: WeCreat (Awin mid 64056) and TOOCAA (program not checked yet: check whether TOOCAA runs an affiliate program at the next weekly review, since the Nova is now a top pick).

@@ -337,3 +337,19 @@ Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission ti
 - "easiest laser engraver to use" (Google Dec 25), "laser engraver vs laser cutter" (Google), "cheap laser engraver for metal" (Google), "laser fume extractor vs window vent" (gap 1; overlaps the ventilation guide, so maybe a section there instead).
 - Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull the 3D bank first), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (gap 9; season to Feb).
 - 3D printer quota: 2 of 24.
+
+## 2026-12-29 daily run (1 guide; site had 24 live guides)
+Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission timeouts). Google pull Dec 25 (4 days). Bing pull Dec 22 is now 7 days old, at the limit: the next run with working fetch or Chrome must re-pull Bing seeds, and if it still can't, write STALE BANK. "easiest laser engraver to use" is from the Dec 25 Google pull (seed "best laser engraver under"); Bing phrasing NOT verified.
+
+### "easiest laser engraver to use" (slug easiest-laser-engraver-to-use, hub diode-lasers, Buying guide)
+- Why: Google suggestion in the bank, runner-up for four runs; Jan-Mar beginner season starts in 3 days; distinct from the beginner guide (that one ranks on price and power; this one scores setup features); commissionable rows (Creality Falcon on Awin, WeCreat on Awin, xTool, SCULPFUN). Not a 3D printer guide (2 of 25).
+- Top results read (Dec 29): Creative Bloq on TOOCAA Nova (Mar 27, 2026: one machine, no competitor prices), SlashGear (Oct 25, 2026: 4 machines, no setup times, autofocus or subscription), xTool beginner guide (Nov 9, 2026: vendor piece, assembly time for one machine only, many "not stated" cells), Tom's Hardware/TechRadar general best lists.
+- What they lack: a cross-brand ease checklist that only counts maker-stated features; the makers' setup-time claims side by side (and Creality's self-contradiction); the camera-misalignment owner pattern; first-year cost with filter vs window; Glowforge stock and Premium price; "What we couldn't verify". Added all.
+- Pain gaps used: 3 (software lock-in: Glowforge browser-only), 1 (venting not in setup claims), new 22 (camera overlay doesn't match the burn).
+- data/products.json: added TOOCAA Nova 10W and AlgoLaser Pixi 8W; updated Falcon A1C (AI camera $269), WeCreat Vision ($1,440 Rotary Pack), SCULPFUN E1 Pro dual note, xTool F2, Bambu R1, Glowforge Aura.
+- Linked from best-laser-engraver-for-beginners and best-enclosed-laser-engraver.
+
+### Runner-ups for next runs
+- "laser engraver vs laser cutter" (Google), "cheap laser engraver for metal" (Google), "best laser engraver for home use" (topic list; overlaps this guide, consider a refresh instead), "TOOCAA Nova vs xTool M2" (unverified; only once M2 is back in stock).
+- Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull the 3D bank first), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (gap 9; season to Feb).
+- 3D printer quota: 2 of 25.
