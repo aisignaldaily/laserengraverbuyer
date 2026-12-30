@@ -38,7 +38,7 @@ Warranty sources: OMTech's [help center](https://help.omtechlaser.com/hc/en-us/a
 
 ## Why does the Polar Lite beat cheaper CO2 lasers for a new shop?
 
-Because the K60's lower price leaves out things you'll have to buy and set up. The K60 at $1,299.99 has a bigger 600 x 400 mm bed, but it ships with a water pump, not a chiller, and no LightBurn license. The Polar Lite has a built-in chiller, air assist pump and exhaust fans, so it's closer to plug-in-and-vent.
+Because the K60's lower price leaves out things you'll have to buy and set up. The K60 at $1,299.99 has a bigger 600 x 400 mm bed, but it ships with a water pump, not a chiller, and no LightBurn license. The Polar Lite has a built-in chiller, air assist pump and exhaust fans, so it's closer to plug-in-and-vent. Either one needs [antifreeze or a heated room](/guides/co2-laser-antifreeze-cold-garage/) if your workshop freezes.
 
 That was an easy call at $600 apart. At $900 it's closer. Neither price includes LightBurn (the K60 bundle with it is $1,499.99), so the gap stays near $900 either way, and that buys a lot of water tank and tubing. If setting up a reservoir doesn't put you off, the K60 is now the better deal on paper. OMTech's page also labels each K60 option "Presale, ships within 30 days", while the Polar Lite says it ships in 1 business day.
 

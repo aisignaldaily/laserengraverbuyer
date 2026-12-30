@@ -367,3 +367,21 @@ Autocomplete: Google and Bing suggest URLs refused again (proxy 403 for suggestq
 6. 3D printer slot (2 of 25 guides, so one is allowed): "3d printer cost per print" after Bambu's Christmas prices end Jan 5; re-pull the 3D bank first.
 Hold: "Creality Falcon T1C vs xTool F2" (T1C still pre-order, no ship date on Dec 30); CES 2027 (Jan 6-9) models until a maker page shows specs and a price. xTool's CES page lists only its booth, no products.
 Refresh queue (oldest money pages first): best-laser-engraver-for-tumblers (Dec 12), do-laser-engravers-need-ventilation (Dec 12), xtool-x1-vs-p3 (Dec 13, top Search Console query), 3d-printer-vs-laser-engraver (Dec 14), best-laser-engraver-for-metal (Dec 15; GM20 now $1,360), diode-vs-co2 (Dec 15).
+
+## 2026-12-30 daily run (1 guide; site had 25 live guides)
+Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission requests timed out). Google pull Dec 25 (5 days). Bing pull Dec 22 is now 8 days old.
+STALE BANK 2026-12-30 (Bing autocomplete last pulled Dec 22; Google Dec 25. The next run with Chrome or working fetch should re-pull Bing seeds: "laser engraver vs", "co2 laser", "best laser engraver for", "start a laser engraving business", "best 3d printer for".)
+
+### "CO2 laser antifreeze: running a laser in a cold garage" (slug co2-laser-antifreeze-cold-garage, hub co2-lasers, How-to)
+- Why: queued since Dec 15 as "CO2 laser in a cold garage" (pain gap 9); season is now to Feb and ends soon, so it can't wait; bank alternatives ("laser engraver vs laser cutter", "cheap laser engraver for metal") are already answered by types-of-laser-engravers (FAQ) and best-laser-engraver-for-metal. Phrasing NOT verified on either engine; the SERP shows the topic is searched: xTool, Thunder (four pages), OMTech, OneLaser, Aeon, EMP, Monport and several LightBurn threads target "antifreeze for CO2 laser" and winter use. Commissionable: OMTech (FlexOffers 4%), Monport coolant, xTool. Not a 3D printer guide (2 of 26). Also PRIORITY 2026-12-30 #5 from the weekly review ("write it by mid-January"); done now since today's priorities #1-#2 need wording checks we can't run without autocomplete.
+- Top results read (Dec 30): xTool winter maintenance (Nov 5, 2026: no ratios or temps), Thunder freeze mitigation and approved antifreeze (Thunder-only), OneLaser approved antifreeze (OneLaser-only), Aeon winterizing (Aeon-only), LightBurn threads.
+- What they lack: every maker's rule side by side (they disagree: RV undiluted vs 50/50 vs diluted table; keep all year vs flush above 32F; change every 2-3 months vs yearly; blanket yes vs no); Thunder approving an RV product whose label lists ethanol while Thunder says avoid ethanol; cost of a winter of protection vs a dated tube price; the power-cut owner pattern; chillers don't heat; Glowforge has no antifreeze option. Added all, plus "What we couldn't verify".
+- Pain gaps used: 9 (frozen coolant, whole angle), 7 (tube cost/warranty), 1 (venting in winter). Gap 9 evidence extended (4 owners).
+- data/products.json: accessories added (Monport and OMTech coolant, four CW-5200/5202 chillers, four OMTech tubes).
+- Linked from diode-vs-co2-laser-engraver and best-laser-engraver-for-small-business; on the co2-lasers hub.
+
+### Runner-ups for next runs
+- "laser engraver vs laser cutter" (Google Dec 25; maybe a refresh of types-of-laser-engravers instead), "cheap laser engraver for metal" (Google; overlaps the metal guide), "best laser engraver for home use" (topic list; overlaps easiest/beginner guides).
+- From today's research: "co2 laser chiller vs water pump" (K60 ships with a pump; chiller prices now in products.json), "best laser coolant" (thin; FAQ here instead).
+- Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull the 3D bank first), "Bambu Lab R1 vs xTool P2S".
+- 3D printer quota: 2 of 26.

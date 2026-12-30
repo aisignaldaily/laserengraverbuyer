@@ -59,6 +59,7 @@ Method: owner complaints that recur across several brands, from maker forums (Li
 ## 9. Frozen coolant cracking CO2 tubes in unheated garages (added 2026-12-15)
 - Evidence: two tubes lost in a UK garage (https://forum.lightburnsoftware.com/t/laser-coolant-freezing-and-breaking-tube/126161); 60W tube cracked at mirror end (https://forum.lightburnsoftware.com/t/tube-cracked-in-freezing-uk-temps/85052?page=2); tube lost when space heater failed (https://forum.lightburnsoftware.com/t/running-a-co2-laser-in-the-winter-freezing-temperatures/157136). 3 owners; brands mostly not named. OMTech K60 operating range 5-35 C.
 - What we do: H2 in diode-vs-co2-laser-engraver; "What cools it" table column. Seasonal guide idea (now to Feb): "CO2 laser in a cold garage".
+- Update 2026-12-30: 4th owner (first tube froze, fixed with coolant rated to -30: https://forum.lightburnsoftware.com/t/running-a-co2-laser-in-the-winter-freezing-temperatures/157136?page=2). Recurring sub-pattern: heater setups fail in power cuts (3 posters across 2 threads). Makers disagree on RV antifreeze dilution (Thunder 100%, Aeon 50/50, OneLaser table). Guide published: co2-laser-antifreeze-cold-garage.
 
 ## 10. Non-comparable metal depth claims (added 2026-12-15, adds to gap 2)
 - OMTech 30W 0.08 mm, Monport 0.08-0.10 mm per pass, vs SCULPFUN G20 1.5 mm / G60 3 mm and xTool F2 Ultra 1-2 mm relief. Hackster reviewer could not cut 1.5 mm stainless on F2 Ultra (claimed 2 mm). Used in best-laser-engraver-for-metal (chart).

@@ -98,7 +98,7 @@ Not through a freezing winter, unless you protect the water. Ice expands inside 
 
 We found three owners on the LightBurn forum who lost tubes this way. One in the UK [lost two](https://forum.lightburnsoftware.com/t/laser-coolant-freezing-and-breaking-tube/126161) in an unheated garage. A second had a 60W tube [crack at the mirror end](https://forum.lightburnsoftware.com/t/tube-cracked-in-freezing-uk-temps/85052?page=2). A third kept his safe for years with a space heater, until [the heater failed](https://forum.lightburnsoftware.com/t/running-a-co2-laser-in-the-winter-freezing-temperatures/157136) during a cold snap.
 
-OMTech rates the K60 for 41 to 95°F. If your garage drops below that, drain the tube, keep the space heated, or use a coolant your laser's maker approves. Forum regulars warn against automotive antifreeze, because its additives can conduct the tube's high voltage.
+OMTech rates the K60 for 41 to 95°F. If your garage drops below that, drain the tube, keep the space heated, or use a coolant your laser's maker approves. Forum regulars warn against automotive antifreeze, because its additives can conduct the tube's high voltage. Our [CO2 laser antifreeze guide](/guides/co2-laser-antifreeze-cold-garage/) lays out what each maker approves and what a winter of protection costs.
 
 Diodes are air cooled, so none of this applies. If you're in Minnesota with a detached garage, that might decide it.
 

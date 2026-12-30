@@ -2203,6 +2203,98 @@
    "noise_dba": 26,
    "url": "https://acinfinity.com/hvac-home-ventilation/inline-duct-fan-systems/cloudline-s4-quiet-inline-duct-fan-system-with-speed-controller-4-inch/",
    "checked": "2026-12-28"
+  },
+  {
+   "id": "monport-laser-coolant",
+   "brand": "Monport",
+   "model": "CO2 antifreeze laser coolant 4 L",
+   "price": 39.99,
+   "regular_price": 59.99,
+   "freeze_point": "-31F (-35C)",
+   "note": "prediluted; 10 uS/cm (maker)",
+   "url": "https://monportlaser.com/products/monport-laser-coolant",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "omtech-laser-coolant",
+   "brand": "OMTech",
+   "model": "CO2 antifreeze laser coolant (non-conductive)",
+   "price": 99.99,
+   "note": "volume not stated on collection page",
+   "url": "https://omtech.com/collections/water-chiller",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "omtech-lcw-5200",
+   "brand": "OMTech",
+   "model": "6L CW-5200 single water chiller",
+   "price": 529.99,
+   "regular_price": 549.99,
+   "url": "https://omtech.com/collections/water-chiller",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "omtech-cw-5202",
+   "brand": "OMTech",
+   "model": "6L CW-5202 dual water chiller",
+   "price": 499.0,
+   "regular_price": 569.99,
+   "url": "https://omtech.com/collections/water-chiller",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "onelaser-cw-5200",
+   "brand": "OneLaser",
+   "model": "CW-5200 water chiller",
+   "price": 559.0,
+   "stock": "sold out 2026-12-30",
+   "url": "https://www.1laser.com/products/cw-5200-industrial-water-chiller",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "bosslaser-cw-5200",
+   "brand": "Boss Laser",
+   "model": "CW-5200 water chiller 110V",
+   "price": 747.0,
+   "stock": "sold out 2026-12-30",
+   "note": "chills to about 41F (maker)",
+   "url": "https://shop.bosslaser.com/products/cw-5200-active-cooling-water-chiller-110v",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "omtech-tube-60w",
+   "brand": "OMTech",
+   "model": "60W CO2 laser tube",
+   "price": 219.99,
+   "regular_price": 329.99,
+   "url": "https://omtech.com/collections/co2-laser-tubes",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "omtech-tube-40w-boro",
+   "brand": "OMTech",
+   "model": "40W borosilicate CO2 laser tube",
+   "price": 179.99,
+   "regular_price": 199.99,
+   "url": "https://omtech.com/collections/co2-laser-tubes",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "omtech-tube-100w-efr",
+   "brand": "OMTech",
+   "model": "100W EFR CO2 laser tube",
+   "price": 529.99,
+   "regular_price": 629.99,
+   "url": "https://omtech.com/collections/co2-laser-tubes",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "omtech-tube-55w-polar-lite",
+   "brand": "OMTech",
+   "model": "55W tube (Polar Lite)",
+   "price": 319.99,
+   "url": "https://omtech.com/collections/co2-laser-tubes",
+   "checked": "2026-12-30"
   }
  ]
 }
