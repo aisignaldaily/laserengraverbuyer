@@ -13,7 +13,7 @@ Clearance is what catches people out. Several enclosed lasers fit nothing thicke
 
 Researched from specs, prices and owner feedback; we haven't tested these machines. Prices checked December 23, 2026 unless the table says otherwise.
 
-*What changed on December 23: Creality now sells a $242 Falcon A1C Basic without the camera, the Glowforge Aura dropped from $999 to $799 (still sold out), and the Bambu R1 price now comes from a US retailer.*
+*What changed on December 23: Creality now sells a $242 Falcon A1C Basic without the camera, the Glowforge Aura dropped from $999 to $799 (still sold out), and the Bambu R1 price now comes from a US retailer. On December 30 the OMTech Polar Lite went from $1,899.99 to $2,199; no other price here was re-checked that day.*
 
 ## Which enclosed laser engraver fits the tallest objects?
 
@@ -32,7 +32,7 @@ The Creality Falcon A1C at 148 mm and the WeCreat Vision at 140 mm. The Glowforg
 | [Glowforge Aura](https://shop.glowforge.com/products/glowforge-aura) | 6W diode | $799 (reg. $1,199), sold out | 12 x 12 in | 19 mm, tray out ([specs](https://glowforge.com/b/tech-specs/craft)) | Class 1 | Vent within 8 ft or $399 filter |
 | [WeCreat Vision](https://wecreat.com/products/wecreat-vision) | 20W diode | $1,290 with rotary | 420 x 290 mm | 140 mm | Class 1 | [1.5 m hose included](https://www.tomshardware.com/maker-stem/wecreat-vision-20-watt-review) |
 | [xTool S1](https://ultimate3dprintingstore.com/products/xtool-s1-laser-cutter) | 40W diode | $1,699 on Dec 16 (list $2,199) | 498 x 319 mm | 42 mm ([ToolsToday](https://toolstoday.com/xtool-s1-enclosed-diode-laser-cutter-20w.html), 20W listing) | Class 1 | Fan and hose included |
-| [OMTech Polar Lite](https://omtech.com/collections/co2-desktop-laser-engravers) | 55W CO2 | $1,899.99 (reg. $2,699.99) | 510 x 300 mm | 51 mm, bed out ([Penn Tool](https://www.penntoolco.com/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter-usb-5053-u1/)) | Class 1 | Fans and pipe included |
+| [OMTech Polar Lite](https://omtech.com/collections/co2-desktop-laser-engravers) | 55W CO2 | $2,199 on Dec 30 (reg. $2,699.99) | 510 x 300 mm | 51 mm, bed out ([Penn Tool](https://www.penntoolco.com/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter-usb-5053-u1/)) | Class 1 | Fans and pipe included |
 | [Bambu Lab R1](https://ultimate3dprintingstore.com/products/bambu-lab-r1-55w-co2-laser-cutter-and-engraver) | 55W CO2 | $2,499 | 600 x 300 mm | Not published | Class 1, as reported | Fan and hose included |
 | [xTool P2S](https://www.woodcraft.com/products/xtool-p2s-desktop-co2-laser-cutter-55w) | 55W CO2 | $2,999 | 600 x 308 mm | 71 mm, tray out | Sold as Class 4; see below | Fan and pipe included |
 
@@ -84,7 +84,7 @@ A filter is the pricier route. WeCreat's extractor is [$599](https://wecreat.com
 
 ## Which enclosed laser is best for cutting?
 
-The OMTech Polar Lite at $1,899.99, if you cut often or want clear acrylic. It's a 55W CO2 laser with built-in exhaust fans and a 24-month machine warranty. It's also the cheapest CO2 machine on this list. The R1 at $2,499 gets you a larger bed, but Tom's Hardware called it the [loudest laser it had reviewed](https://makers101.com/bambu-lab-r1/), and we couldn't find its warranty terms.
+The OMTech Polar Lite at $2,199 (December 30), if you cut often or want clear acrylic. It's a 55W CO2 laser with built-in exhaust fans and a 24-month machine warranty. It's also the cheapest CO2 machine on this list. The R1 at $2,499 is now only $300 more and gets you a larger bed, but Tom's Hardware called it the [loudest laser it had reviewed](https://makers101.com/bambu-lab-r1/), and we couldn't find its warranty terms.
 
 We'd skip the Aura for cutting. It's a 6W machine with 19 mm of headroom, and even at $799 it costs $300 more than the M2. It was sold out on Glowforge's store when we checked. It makes sense if you want Glowforge's very simple app and only do thin sheets. Our [xTool vs Glowforge comparison](/guides/xtool-vs-glowforge/) covers the cloud-only printing and which rebuilt Glowforges are still for sale. See [diode vs CO2](/guides/diode-vs-co2-laser-engraver/) for cut times side by side, or [best laser engraver for wood](/guides/best-laser-engraver-for-wood/) for how thick each one really goes.
 

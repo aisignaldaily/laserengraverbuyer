@@ -59,13 +59,13 @@ Diodes run $439 to about $1,350 here; CO2 starts at $1,299.99. The last column i
 | [Creality Falcon A1 Pro](https://www.crealityfalcon.com/products/falcon-a1-pro-20w-dual-laser-engraver) | 20W diode | Yes, Class 1 | 268 x 358 mm | 10 mm basswood | $835 | Air |
 | [Creality Falcon2 Pro S](https://www.crealityfalcon.com/products/falcon2-pro-s-40w-enclosed-diode-laser-engraver) | 40W diode | Yes, Class 1 | 355 x 390 mm | Not stated | $1,349 | Air |
 | [OMTech K60](https://omtech.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60) | 65W CO2 | Yes | 600 x 400 mm | Not stated | $1,299.99 | Water: pump included, you supply the tank |
-| [OMTech Polar Lite](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) | 55W CO2 | Yes | 510 x 300 mm | Not stated | $1,899.99 | Water: built-in chiller |
+| [OMTech Polar Lite](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) | 55W CO2 | Yes | 510 x 300 mm | Not stated | $2,199 (Dec 30) | Water: built-in chiller |
 | [Bambu Lab R1](https://blog.bambulab.com/big-job-light-work-bambu-lab-launches-r1/) | 55W CO2 | Yes | 600 x 300 mm | 18 mm walnut ply (15 mm with the included lens) | $2,499 | Water: antifreeze in the box, you add distilled water |
 | [xTool P2S](https://www.woodcraft.com/products/xtool-p2s-desktop-co2-laser-cutter-55w) | 55W CO2 | Yes | 600 x 305 mm | 18 mm walnut | $2,999 | Water |
 
 **Price check (December 15, 2026):** the lowest diode price was the Falcon A1 at $439 on Creality's store, and the lowest CO2 price was the K60 at $1,299.99 on OMTech's. No brand has given us a discount code.
 
-Our picks: the Falcon A1 for a first laser, and the OMTech Polar Lite if you already know you'll be cutting. The K60 is $600 cheaper than the Polar Lite, but you'll need to set up a water tank and buy LightBurn separately (the bundle is $1,499.99).
+Our picks: the Falcon A1 for a first laser, and the OMTech Polar Lite if you already know you'll be cutting. The K60 is $900 cheaper than the Polar Lite (which rose to $2,199 on [OMTech's store](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) by December 30), but you'll need to set up a water tank and buy LightBurn separately (the bundle is $1,499.99).
 
 One caution on the Bambu R1. It's new this fall, no LightBurn support has been announced, and the lens, cooling and software details come from [Makers101](https://makers101.com/bambu-lab-r1/), because Bambu's store page wouldn't load for us.
 

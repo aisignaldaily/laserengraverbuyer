@@ -136,3 +136,39 @@ Gmail: Xlaserlab (aid 118933) join request rejected by Awin on Dec 25 (reason in
 
 ## 2026-12-29
 - Published "easiest laser engraver to use" (beginner season starts Jan 1). Two 5-of-5 picks are on Awin-hosted or commissionable programs: WeCreat (Awin mid 64056) and TOOCAA (program not checked yet: check whether TOOCAA runs an affiliate program at the next weekly review, since the Nova is now a top pick).
+
+## 2026-12-30 (weekly revenue review)
+Found:
+- Autocomplete: Google and Bing suggest URLs refused again (proxy 403; WebFetch declined). Bing's last pull is Dec 22, 8 days old, so topic-log.md now carries STALE BANK 2026-12-30. WebFetch only opened pages that a web search had returned first, so every page below was reached that way.
+- Biggest change: OMTech Polar Lite 55W went from $1,899.99 to $2,199.00 machine only and from $2,199.99 to $2,499.00 for the All-in-One Bundle (reg. $2,699.99 / $2,999.99), "Year-End Sale" countdown with no date, "ships in 1 business day" (https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter; same price on https://omtech.com/collections/polar-series-co2-laser-engraver-and-cutter). It was our CO2 pick at the old price in eight guides.
+- Other prices fetched today (several pages were copies saved Dec 29 or 30):
+  - OMTech: K60 $1,299.99 (reg. $1,999.99), with LightBurn $1,499.99, with LightBurn and rotary $1,659.99; page says "In Stock, Delivery Within 5 Business Days" and also labels each option "Presale - ships within 30 days" (https://omtech.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60). K40+ $649.99, Polar S $2,599.99, Polar 2 $3,399.99, all unchanged (https://omtech.com/collections/df-series-co2-laser-engravers).
+  - Creality: Falcon A1 $439 (reg. $599), Basic Kit $499, All in One Kit $799 (was $699 on Dec 13) (https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter). A1C Basic $242, A1C camera from $269, A1 Pro $835, Falcon2 Pro from $849, Falcon2 22W $549, 40W $639, CR 10W $184, CR 5W $99, T1 from $1,999; banner changed from Christmas to "Happy New Year", no end date; T1C still "Pre Order" (https://www.crealityfalcon.com/collections/laser-engravers).
+  - xTool lineup page "from" prices: X1 $3,499 (X1 page shows reg. $3,699), P3 $6,599, P2S $2,999, M2 $499, F2 $1,299, F2 Ultra $4,299, F1 Ultra $2,399 (was $2,999 on Dec 23), F2 Ultra UV $3,699 (was $3,599 on Dec 20); banner now "Boxing Day, save up to $3,498", no end date (https://www.xtool.com/pages/xtool-laser). Product pages for the M2 and P3 hid dollar amounts; the M2 page labels 10W, 20W and 40W "Out of Stock" (https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver); P3 ships in 3-5 business days.
+  - Glowforge: Aura $799 (reg. $1,199) sold out; Pro HD $7,999 sold out; Craft Filter $399 marked sold out (https://shop.glowforge.com/products/glowforge-aura, /glowforge-pro-hd, /glowforge-craft-filter).
+  - Monport: GM20 final price $1,360 (was $1,325.40), "In stock", 3-7 business days (https://monportlaser.com/products/gm20-fiber-laser-machine). GA Mini 20W $1,299 (reg. $2,299), a $1,249 "pre-sale price" also shown, "Est. ship late Jan.", 30W and 50W sold out (https://monportlaser.com/products/ga-mini-20w-30w-50w-integrated-fiber-laser-engraver-marking-machine).
+  - Unchanged: AtomStack A24 Pro $459, US stock, ships in 1 day (https://atomstack.com/products/atomstack-a24-pro); F80 air assist $99 (https://atomstack.com/collections/air-assist); AC Infinity S4 $89.99; LightBurn Core $99, Pro $199, renewal $40; Bambu R1 $2,499 at Ultimate 3D Printing Store.
+- News: CES 2027 is Jan 6-9. xTool's CES page lists only booth 54139, no products or prices (https://www.xtool.com/pages/ces-2027). Nothing to write about yet. No new recall found (not searched in depth this week).
+- Programs: TOOCAA (the Nova is a top pick in the easiest-to-use guide): no affiliate page turned up on toocaa.com or in a web search, so status is still unknown. No new program terms read this week.
+- Competitor: OMTech's "best laser engraver under $2000" post (updated Sep 8, 2025) names one machine, the Polar Lite at $1,799, with no table, cost math or tool (https://omtech.com/blogs/buying-guide/best-laser-engraver-under-2000). Its answer is now over its own budget.
+
+Changed:
+- how-much-does-a-laser-engraver-cost.md: full refresh to Dec 30 (it was the oldest money page in the queue, Dec 13). Polar Lite $2,199 / bundle $2,499, year-one total $2,340 to $2,639; Aura $999 to $799; Falcon A1 kit $699 to $799; M2 and GA Mini stock notes; year-one chart redrawn; "What changed" line; "couldn't verify" rewritten to what the pages showed today.
+- best-laser-engraver-for-small-business.md: full price refresh to Dec 30 (Jan-Mar business season; was Dec 14). Pick kept but the K60 trade-off is now spelled out at $900 apart; year one $2,328 to $2,627, break-even 234 to 264 ornaments; GM20 $1,360; Falcon A1, F2, P2S and F2 Ultra rows now link the makers' own stores instead of Adorama, B&H, Best Buy and Woodcraft (commissionable sellers, and the prices we could fetch). Warranty chart and terms left as read Dec 14 and labelled so.
+- how-to-start-a-laser-engraving-business.md: all eight machine prices re-checked; CO2 year one $2,339 to $2,638, break-even 142 to 160 sets (183 to 206 with Offsite Ads); fiber 100 to 102; chart redrawn; `updated` Dec 30. Etsy fees left as read Dec 24.
+- Polar Lite price corrected with a dated note in best-laser-engraver-for-beginners (text, table, year-one row, chart redrawn), best-enclosed-laser-engraver, diode-vs-co2-laser-engraver, best-laser-engraver-for-leather and xtool-x1-vs-p3. Their `updated` dates were left alone because nothing else in them was re-checked.
+- data/products.json: 27 entries re-dated to Dec 30; Polar Lite 1899.99 to 2199, GM20 1325.4 to 1360, F1 Ultra 2999 to 2399, F2 Ultra UV 3599 to 3699, X1 regular price, stock notes for M2, K60, GA Mini, Aura, Pro HD. The finder reads this file.
+- topic-log.md: STALE BANK line and PRIORITY 2026-12-30 (led by "best laser engraver under $1000"). CLAUDE.md: one price-watch line.
+
+Not re-checked: SCULPFUN, WeCreat, CO2 tube and warranty pages, Glowforge Premium and xTool Atomm subscription prices, Etsy fees, 3D printer prices, Woodcraft basswood. best-laser-engraver-under-500 and xtool-vs-glowforge were not edited (their Falcon A1, A1C, A24 Pro, Aura and Pro HD prices match today's).
+
+Needs Raheel:
+- Still open from Dec 23: Awin join requests for WeCreat (64056) and Creality Falcon (69964). OMTech (FlexOffers, 4%, 30-day) is now the row with the most clicks to offer: Polar Lite or K60 is the CO2 pick in eight guides and none of those links earn.
+
+Watch next week:
+- Polar Lite: does $2,199 hold after OMTech's Year-End Sale ends? If it drops back, undo the notes in the five partly updated guides.
+- K60 "Presale, ships within 30 days" label; M2 stock; Monport GA Mini ship date.
+- Bambu's Christmas prices end Jan 5: refresh the two 3D printer guides after that.
+- CES Jan 6-9: xTool, Creality, WeCreat launches only once a maker page has specs and a price.
+- Re-pull Google and Bing autocomplete with Chrome (bank is stale).
+- TOOCAA affiliate program: check its site footer with a browser.

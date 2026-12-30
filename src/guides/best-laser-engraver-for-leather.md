@@ -35,7 +35,7 @@ The Falcon A1 to start, the K60 for volume, and the xTool P2S if you want a CO2 
 | [WeCreat Vision 20W](https://wecreat.com/products/wecreat-vision) | 20W diode | $1,290 with rotary | Yes | 25 | Cuts up to 4 mm |
 | [xTool F2](https://www.xtool.com/pages/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver) | 15W diode + 5W IR | $1,299 | No | 2 | No leather claim on the page |
 | [OMTech K60](https://omtech.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60) | 65W CO2 | $1,299.99 (reg. $1,999.99) | Yes | 55 | Leather not on its materials list |
-| [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) | 55W CO2 | $1,899.99 (reg. $2,699.99) | Yes, camera | 30 | Cuts and engraves leather |
+| [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) | 55W CO2 | $2,199 on Dec 30 (reg. $2,699.99) | Yes, camera | 30 | Cuts and engraves leather |
 | [Bambu Lab R1](https://shop3duniverse.com/collections/laser-cutters/products/bambu-lab-r1) | 55W CO2 | $2,499 | Yes | 35 | Cuts and engraves leather |
 | [xTool P2S](https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter) | 55W CO2 | $2,999 (reg. $4,499) | Yes, camera | 35 | Genuine, synthetic and faux; no thickness |
 

@@ -91,7 +91,7 @@ Skip both if you're mainly cutting and want LightBurn, or if your budget is unde
 |---|---|---|---|---|---|
 | [xTool X1](https://www.xtool.com/pages/xtool-x1-laser-cutter-and-engraver) | From $3,499 | 55W CO2 + optional galvo | 615 x 320 mm | With fiber or MOPA add-on | No |
 | [xTool P3](https://www.xtool.com/pages/xtool-p3-the-flagship-80w-co2-laser-cutter) | From $6,599 | 80W CO2 | 915 x 458 mm | No (5W IR add-on only) | No |
-| [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) | $1,899.99; $2,199.99 with rotary and LightBurn | 55W CO2 | 510 x 300 mm | No | Yes, in bundle |
+| [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) | $2,199; $2,499 with rotary and LightBurn (Dec 30) | 55W CO2 | 510 x 300 mm | No | Yes, in bundle |
 | [OMTech K60](https://omtech.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60) | $1,299.99; $1,499.99 with LightBurn | 65W CO2 glass tube | 600 x 400 mm | No | Yes, in bundle |
 | [Glowforge Pro HD](https://shop.glowforge.com/products/glowforge-pro-hd) | $7,999 (sold out) | 45W CO2 | 20 x 12 in, passthrough | No | No (browser app) |
 | [xTool F2 Ultra](https://www.xtool.com/pages/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver) | From $4,299 | 60W MOPA + 40W diode galvo | 220 x 220 mm | Yes | Preliminary (F2 series) |

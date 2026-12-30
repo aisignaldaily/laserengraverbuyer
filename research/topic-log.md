@@ -353,3 +353,17 @@ Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission ti
 - "laser engraver vs laser cutter" (Google), "cheap laser engraver for metal" (Google), "best laser engraver for home use" (topic list; overlaps this guide, consider a refresh instead), "TOOCAA Nova vs xTool M2" (unverified; only once M2 is back in stock).
 - Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull the 3D bank first), "Bambu Lab R1 vs xTool P2S", "CO2 laser in a cold garage" (gap 9; season to Feb).
 - 3D printer quota: 2 of 25.
+
+## 2026-12-30 weekly revenue review (no new guide)
+STALE BANK 2026-12-30
+Autocomplete: Google and Bing suggest URLs refused again (proxy 403 for suggestqueries.google.com and api.bing.com; WebFetch declined both). Last live pulls: Google Dec 25 (5 days), Bing Dec 22 (8 days, past the 7-day limit). Publish from the bank until a run with Chrome re-pulls these seeds first: "laser engraver for", "best laser engraver under", "start a laser engraving business", "co2 laser", "3d printer cost".
+
+### PRIORITY 2026-12-30 (replaces the Dec 23 order; Jan-Mar is beginner, budget and business season)
+1. "best laser engraver under $1000" (Google, Dec 25 pull; Bing not verified). Budget season, no page on the site between the under-$500 guide and the CO2 guides, and every row is commissionable (Creality Falcon and WeCreat on Awin, xTool, AtomStack, SCULPFUN, OMTech K40+ at $649.99). "under $2000" is NOT in the bank (unverified): the only top result read, OMTech's own post (updated Sep 8, 2025), names one machine, the Polar Lite at $1,799, with no table or cost math; the Polar Lite is $2,199 today, so that page's answer no longer fits its own title. Verify the wording before writing it.
+2. "OMTech K60 vs Polar Lite" (unverified on both engines; verify before writing). $900 gap, presale shipping vs 1-day shipping, pump vs chiller. Both rows are OMTech (FlexOffers 4%, not joined yet).
+3. "laser engraver vs laser cutter" (Google Dec 25).
+4. "cheap laser engraver for metal" (Google Dec 25).
+5. "CO2 laser in a cold garage" (gap 9; season ends Feb, so write it by mid-January or drop it).
+6. 3D printer slot (2 of 25 guides, so one is allowed): "3d printer cost per print" after Bambu's Christmas prices end Jan 5; re-pull the 3D bank first.
+Hold: "Creality Falcon T1C vs xTool F2" (T1C still pre-order, no ship date on Dec 30); CES 2027 (Jan 6-9) models until a maker page shows specs and a price. xTool's CES page lists only its booth, no products.
+Refresh queue (oldest money pages first): best-laser-engraver-for-tumblers (Dec 12), do-laser-engravers-need-ventilation (Dec 12), xtool-x1-vs-p3 (Dec 13, top Search Console query), 3d-printer-vs-laser-engraver (Dec 14), best-laser-engraver-for-metal (Dec 15; GM20 now $1,360), diode-vs-co2 (Dec 15).

@@ -7,11 +7,11 @@ date: 2026-12-11
 updated: 2026-12-23
 minutes: 12
 ---
-**The best laser engraver for most beginners is an enclosed 10W to 20W diode machine that costs under $900, such as the Creality Falcon A1 10W ($439) or the xTool M2 10W ($499).** An enclosure keeps the beam and most of the smoke inside a lid, so it suits a home. Diode power handles wood, leather, paper and colored acrylic. Free beginner software is included. Step up to a CO2 laser such as the OMTech Polar Lite 55W ($1,899.99) only if you need to cut clear acrylic or thick sheets quickly.
+**The best laser engraver for most beginners is an enclosed 10W to 20W diode machine that costs under $900, such as the Creality Falcon A1 10W ($439) or the xTool M2 10W ($499).** An enclosure keeps the beam and most of the smoke inside a lid, so it suits a home. Diode power handles wood, leather, paper and colored acrylic. Free beginner software is included. Step up to a CO2 laser such as the OMTech Polar Lite 55W ($2,199) only if you need to cut clear acrylic or thick sheets quickly.
 
 This guide is researched from specs, prices and owner feedback. We have not tested these machines ourselves. Every price below was re-checked on each maker's own store on December 23, 2026, and power and cutting figures are as the maker states them.
 
-*What changed on December 23: the Glowforge Aura dropped from $999 to $799 and both Glowforge machines are sold out, the xTool F2 went from $1,149 to $1,299, and we added the $242 Creality Falcon A1C Basic.*
+*What changed on December 23: the Glowforge Aura dropped from $999 to $799 and both Glowforge machines are sold out, the xTool F2 went from $1,149 to $1,299, and we added the $242 Creality Falcon A1C Basic. On December 30 the OMTech Polar Lite went from $1,899.99 to $2,199; that's the only price here re-checked that day.*
 
 ## Which laser engraver is best for a beginner?
 
@@ -21,7 +21,7 @@ For a first machine, pick on four things: enclosure, what you want to make, soft
 - Best for crafters who want print-then-cut: [xTool M2 10W](https://www.xtool.com/pages/xtool-m2-color-craft-laser-cutter-engraver), $499 (regular $599). It pairs a 10W optical diode with an inkjet printer. xTool claims single-pass cuts of up to 8 mm basswood or 3 mm black acrylic at 10W, describes Class 1 safety features, and gives a 12-month warranty.
 - Easiest, most hands-off software: [Glowforge Spark](https://shop.glowforge.com/products/glowforge-spark), $899, or [Glowforge Aura](https://shop.glowforge.com/products/glowforge-aura), $799 (regular $1,199). Both are enclosed 6W diodes with a 12 x 12 in bed, and Glowforge's specs say they cut up to 1/4 in. They run only through Glowforge's browser app, with an optional paid Premium subscription. Both were sold out on Glowforge's store on December 23, so you may have to wait. If setup is your main worry, our [easiest laser engraver to use](/guides/easiest-laser-engraver-to-use/) guide scores 10 machines on assembly, autofocus, camera and Class 1.
 - Best beginner pick for metal: [Creality Falcon A1 Pro 20W](https://www.crealityfalcon.com/products/falcon-a1-pro-20w-dual-laser-engraver), $835 (regular $1,099). It's enclosed and adds a 2W infrared (IR) module, which Creality says is needed for bare and precious metals.
-- Best first CO2 laser: [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter), $1,899.99 (regular $2,699.99). It's enclosed, has a 510 x 300 mm bed, works with LightBurn, and has the longest warranty here: 24 months.
+- Best first CO2 laser: [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter), $2,199 on December 30 (regular $2,699.99). It's enclosed, has a 510 x 300 mm bed, works with LightBurn, and has the longest warranty here: 24 months.
 - Cheapest enclosed machine: [Creality Falcon A1C Basic](https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver), $242 (regular $269). The catch is the 150 x 150 mm bed, about a fifth of the Falcon A1's area. This version has no camera, and Creality's FAQ says one can't be added later; the camera version is $269 for 5W and $339 for 10W.
 - Cheapest for a garage: the open-frame [AtomStack A24 Pro](https://atomstack.com/products/atomstack-a24-pro) at $459 or the [Creality Falcon2 22W](https://www.crealityfalcon.com/collections/laser-engravers) at $549. Open frames are cheap and have big beds, but you must add eye protection, venting and fire precautions yourself.
 
@@ -45,12 +45,12 @@ Every row links the maker's own store, where each price and spec was checked. "N
 | [Glowforge Spark](https://shop.glowforge.com/products/glowforge-spark) | Diode, 6W | 12 x 12 in | Yes | Glowforge browser app; Premium optional | $899, sold out | 12 months |
 | [Glowforge Aura](https://shop.glowforge.com/products/glowforge-aura) | Diode, 6W | 12 x 12 in, passthrough slot | Yes | Glowforge browser app; Premium optional | $799 (reg. $1,199), sold out | 12 months |
 | [xTool F2](https://www.xtool.com/pages/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver) | 15W diode + 5W IR (galvo, portable) | Not stated | Not stated | xTool Studio | from $1,299 | 12 months |
-| [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) | CO2 glass tube, 55W | 510 x 300 mm | Yes | LightBurn compatible | $1,899.99 (reg. $2,699.99) | 24 months |
+| [OMTech Polar Lite 55W](https://omtech.com/products/omtech-polar-lite-55w-desktop-co2-laser-engraver-and-cutter) | CO2 glass tube, 55W | 510 x 300 mm | Yes | LightBurn compatible | $2,199 on Dec 30 (reg. $2,699.99) | 24 months |
 | [xTool P2S 55W](https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter) | CO2, 55W | 600 x 305 mm | Yes | xTool Studio (free); LightBurn compatible | from $2,999 | 12 months |
 
-**Price check (December 23, 2026):** the cheapest enclosed machine we found was the Creality Falcon A1C Basic at $242 on Creality's own store, and the cheapest with a full-size bed was the Falcon A1 10W at $439, also there. xTool's pages showed the M2, F2 and P2S prices under a "Christmas Sale" label with no end date. The cheapest CO2 laser in this list was the OMTech Polar Lite 55W at $1,899.99 on OMTech's store. Prices change often, so check the maker's page before you buy. We list no discount codes because no brand has given us one.
+**Price check (December 23, 2026):** the cheapest enclosed machine we found was the Creality Falcon A1C Basic at $242 on Creality's own store, and the cheapest with a full-size bed was the Falcon A1 10W at $439, also there. xTool's pages showed the M2, F2 and P2S prices under a "Christmas Sale" label with no end date. The cheapest CO2 laser in this list was the OMTech Polar Lite 55W on OMTech's store: $1,899.99 that day, $2,199 when we looked again on December 30. Prices change often, so check the maker's page before you buy. We list no discount codes because no brand has given us one.
 
-![Bar chart of beginner laser engraver prices checked December 23, 2026: Creality Falcon A1C Basic $242, Falcon A1 10W $439, AtomStack A24 Pro $459, xTool M2 $499, Creality Falcon2 22W $549, Glowforge Aura $799, Falcon A1 Pro $835, Falcon2 Pro $849, Glowforge Spark $899, xTool F2 $1,299, OMTech Polar Lite 55W $1,900, xTool P2S $2,999](/img/best-laser-engraver-for-beginners-prices.png)
+![Bar chart of beginner laser engraver prices checked December 23, 2026, with the Polar Lite re-checked December 30: Creality Falcon A1C Basic $242, Falcon A1 10W $439, AtomStack A24 Pro $459, xTool M2 $499, Creality Falcon2 22W $549, Glowforge Aura $799, Falcon A1 Pro $835, Falcon2 Pro $849, Glowforge Spark $899, xTool F2 $1,299, OMTech Polar Lite 55W $2,199, xTool P2S $2,999](/img/best-laser-engraver-for-beginners-prices.png)
 
 *Lowest listed price per model, colored by machine type. Source: each maker's store, checked December 23, 2026.*
 
@@ -79,7 +79,7 @@ Example first-year costs. These are our assumptions, not quotes:
 |---|---|---|---|---|---|
 | Creality Falcon A1 10W, vented out a window | $439 | $150 (low end of OMTech's extractor range) | $0 (free Falcon Design Space) | $150 | **about $739** |
 | Glowforge Aura, no window nearby | $799 | $399 (Glowforge Craft filter) | $0 (Premium optional) | $150 | **about $1,348** |
-| OMTech Polar Lite 55W in a garage | $1,899.99 | $150-$500 (OMTech's range) | $60-$80 (LightBurn) | $150 | **about $2,260 to $2,630** |
+| OMTech Polar Lite 55W in a garage | $2,199 (Dec 30) | $150-$500 (OMTech's range) | $60-$80 (LightBurn) | $150 | **about $2,560 to $2,930** |
 
 Assumptions: $150 a year of practice wood, leather and acrylic; air assist already fitted or skipped; no extended warranty; no shipping or tax; laser-safety glasses cost extra for open-frame machines. Thinking of selling what you make? Run your own numbers in the [engraving business profit calculator](/engraving-business-profit-calculator/). It's an example only, not a promise of income.
 
@@ -121,7 +121,7 @@ Not sure a diode is the right type at all? Our guide to the [types of laser engr
 
 **What is the easiest laser engraver for beginners to use?** Glowforge's Spark ($899) and Aura ($799) need the least setup, though both were sold out on December 23. They're enclosed and run from a browser app, but they work only with that app and need an internet connection. The Creality Falcon A1 ($439) and xTool M2 ($499) are also enclosed and come with free beginner software, and the Falcon also works with LightBurn.
 
-**How much should a beginner spend on a laser engraver?** Most beginners can start with $450 to $900 for the machine, plus about $150 to $600 in the first year for fume handling, safety glasses and materials. Enclosed diode machines start at $242 for the small Falcon A1C Basic and $439 for the full-size Falcon A1 (checked December 23, 2026). The cheapest CO2 machine in our list was $1,899.99.
+**How much should a beginner spend on a laser engraver?** Most beginners can start with $450 to $900 for the machine, plus about $150 to $600 in the first year for fume handling, safety glasses and materials. Enclosed diode machines start at $242 for the small Falcon A1C Basic and $439 for the full-size Falcon A1 (checked December 23, 2026). The cheapest CO2 machine in our list was $2,199 on December 30.
 
 **Is a diode or CO2 laser better for beginners?** A diode laser is better for most beginners because it's cheaper, smaller and simpler. Choose CO2 if you need to cut clear acrylic, engrave glass well, or cut thick sheets quickly for a business.
 
