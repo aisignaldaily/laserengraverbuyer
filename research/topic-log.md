@@ -385,3 +385,21 @@ STALE BANK 2026-12-30 (Bing autocomplete last pulled Dec 22; Google Dec 25. The 
 - From today's research: "co2 laser chiller vs water pump" (K60 ships with a pump; chiller prices now in products.json), "best laser coolant" (thin; FAQ here instead).
 - Still queued: "Creality Falcon T1C vs xTool F2" (needs a ship date), "3d printer cost per print" (re-pull the 3D bank first), "Bambu Lab R1 vs xTool P2S".
 - 3D printer quota: 2 of 26.
+
+## 2026-12-31 daily run (1 guide; site had 26 live guides)
+Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission requests timed out). Google pull Dec 25 (6 days). Bing last pulled Dec 22 (9 days).
+STALE BANK 2026-12-31 (Bing autocomplete last pulled Dec 22; Google Dec 25. Next run with Chrome or working fetch: re-pull "best laser engraver under", "laser engraver vs", "co2 laser", "start a laser engraving business", "best 3d printer for".)
+
+### "Best laser engraver under $1000" (slug best-laser-engraver-under-1000, hub diode-lasers, Buying guide)
+- Why: PRIORITY 2026-12-30 #1; on the Dec 25 Google pull (seed "best laser engraver under"); Bing phrasing NOT verified. Jan-Mar budget season; fills the gap between the under-$500 guide and the CO2 guides; every row commissionable (Creality Falcon on Awin, AtomStack, SCULPFUN, OMTech via FlexOffers, xTool).
+- Top results read (Dec 31): Creality "laser engravers under 1000" (May 28, 2026; own brand-heavy picks, cost categories without dollar amounts, no optical vs input labels, no warranty), narcosis-the-game.com (no prices at all, Amazon links, mixed mW/W labels, no CO2), All3DP budget list (Aug 2023, old prices), xTool affordable guide (Jul 3, 2026; under-$600 machines, setup math only for TwoTrees), OMTech under-$2000 post (one machine).
+- What they lack (added): ready-to-run price per machine with the $1,000 line; where the budget breaks (IR kit $1,009, E1 Pro Dual $1,149, K40+ full package $1,099.99); 3-year software subscription cost (Glowforge Premium $1,800, Atomm Max $536); power-label column (output/optical/unlabelled); owner-complaint pattern (headroom in enclosed diodes, CO2 tube parts warranty); "What we couldn't verify".
+- Pain gaps used: 2 (power labels), 3 (software subscriptions), 4 (hidden costs), 7 (K40+ 6-month parts cover), 11 (headroom).
+- Could not re-check today: xTool M2 20W price (hidden, out of stock), SCULPFUN E1 Pro single price, TOOCAA Nova (store not reachable). Labelled with their earlier dates in the guide.
+- data/products.json: added AtomStack A20 Pro V2 and Creality Falcon2 Pro S 22W; updated Falcon A1 Pro, Falcon2 40W, K40+, Aura, E1 Pro, M2 20W, LaserPecker glasses, Cloudline S4, LightBurn.
+- Linked from best-laser-engraver-under-500, best-laser-engraver-for-beginners and how-much-does-a-laser-engraver-cost; on the diode-lasers hub.
+- Spotted for the next refresh: how-much-does-a-laser-engraver-cost says "desktop CO2 lasers start around $1,300", but the K40+ is $649.99 today.
+
+### Runner-ups for next runs
+- "OMTech K60 vs Polar Lite" (verify wording), "laser engraver vs laser cutter" (Google Dec 25), "cheap laser engraver for metal" (Google), "3d printer cost per print" after Jan 5 (re-pull the 3D bank first), "co2 laser chiller vs water pump".
+- 3D printer quota: 2 of 27.

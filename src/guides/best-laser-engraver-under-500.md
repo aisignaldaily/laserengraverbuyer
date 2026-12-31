@@ -86,6 +86,8 @@ Skip this budget if you plan to sell cut acrylic, need clear or mirrored acrylic
 
 Also skip the open frames if the laser will sit in a living space with kids or pets around. The beam is open, and the smoke goes wherever the room air goes. Spend the extra on the enclosed Falcon A1 or the A1C.
 
+Can stretch to $1,000? Our [best laser engraver under $1000](/guides/best-laser-engraver-under-1000/) guide shows what the extra money buys: 20W enclosed diodes, a 40W open frame and the $650 OMTech K40+.
+
 ## How do you use a cheap laser engraver safely?
 
 Treat a $99 laser with the same care as a $4,000 one: the beam and fire risk don't scale with price.
