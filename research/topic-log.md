@@ -403,3 +403,20 @@ STALE BANK 2026-12-31 (Bing autocomplete last pulled Dec 22; Google Dec 25. Next
 ### Runner-ups for next runs
 - "OMTech K60 vs Polar Lite" (verify wording), "laser engraver vs laser cutter" (Google Dec 25), "cheap laser engraver for metal" (Google), "3d printer cost per print" after Jan 5 (re-pull the 3D bank first), "co2 laser chiller vs water pump".
 - 3D printer quota: 2 of 27.
+
+## 2027-01-01 daily run (1 guide; site had 27 live guides)
+Autocomplete: Google and Bing suggest URLs refused again (WebFetch permission requests timed out). Google pull Dec 25 (7 days). Bing last pulled Dec 22 (10 days).
+STALE BANK 2027-01-01 (Bing autocomplete last pulled Dec 22; Google Dec 25, now at the 7-day limit. Next run with Chrome or working fetch: re-pull "laser engraver vs", "best laser engraver for", "co2 laser", "start a laser engraving business", "best 3d printer for".)
+
+### "Laser engraver vs laser cutter: what actually differs" (slug laser-engraver-vs-laser-cutter, hub setup-safety, Comparison)
+- Why: on the Dec 25 Google pull (seed "best laser engraver under" and "cheap laser engraver"); runner-up on every run since Dec 25; PRIORITY 2026-12-30 #3 (#1 done Dec 31; #2 "OMTech K60 vs Polar Lite" still unverified on both engines and its WebSearch shows only OMTech's own pages). Jan-Mar beginner season: it's a first-purchase question. No page for the phrase (only a FAQ line in types-of-laser-engravers). Bing phrasing NOT verified. Not a 3D printer guide (2 of 28).
+- Top results read (Jan 1): Trotec FAQ (same machine, name follows use; no numbers, no date), Thunder Laser wiki (Apr 2026; engraver vs cutter vs marker; $3,000-$50,000 industrial prices, no thickness figures, nothing under $3,000), MimoWork (Mar 2022; CO2 only, "engravers under 100W", no prices or thicknesses). Xometry/maketime are industrial sheet pages.
+- What they lack (added): desktop machines with dated prices; an engrave-only vs cuts column that includes galvo fiber/UV markers; sales-page cut claim vs the same maker's settings library (what each brand says); cut-time math for 3 mm and 5 mm from maker speeds (chart); cutting-setup cost table; owner pattern (diodes cut less than claimed; fires mid-cut); "What we couldn't verify".
+- Pain gaps used: 2 and 2b (claims vs settings, whole angle), 16 (wrong laser type: fiber on wood, diode on clear acrylic), 15 (fires when stepping away), 1 (fumes).
+- data/products.json: re-checked Falcon A1 ($466), A1 Pro ($989), Falcon2 40W, K40+, K60, Bambu R1, F1 Ultra (Woodcraft), Monport 6W UV; settings_note added to three Creality rows.
+- Linked from types-of-laser-engravers (FAQ) and diode-vs-co2-laser-engraver; on the setup-safety hub.
+- Could not re-check today: xTool P2S and F1 Ultra on xTool's store (prices hidden), Monport GM20 (stored copy only), K60 product page.
+
+### Runner-ups for next runs
+- "OMTech K60 vs Polar Lite" (verify wording), "cheap laser engraver for metal" (Google Dec 25), "3d printer cost per print" after Jan 5 (re-pull the 3D bank first), "co2 laser chiller vs water pump", "best laser engraver for home use" (topic list; overlaps beginner/easiest).
+- 3D printer quota: 2 of 28.

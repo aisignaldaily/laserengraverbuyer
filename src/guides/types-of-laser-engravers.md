@@ -161,7 +161,7 @@ Class isn't printed on most OMTech and Monport pages, so treat those open fiber 
 
 **What type of laser is best for engraving?** A blue diode for most homes, because it covers wood, leather and coated metal for the least money. Pick fiber if most of your work is bare metal.
 
-**What is the difference between a laser engraver and a laser cutter?** Mostly power and speed, since the same machine usually does both. Diode and CO2 machines cut and engrave; desktop fiber lasers mainly engrave.
+**What is the difference between a laser engraver and a laser cutter?** Mostly power and speed, since the same machine usually does both. Diode and CO2 machines cut and engrave; desktop fiber lasers mainly engrave. Our [laser engraver vs laser cutter](/guides/laser-engraver-vs-laser-cutter/) guide compares sales-page cut claims with each maker's own settings.
 
 **Which laser can engrave everything?** None does it all well. UV marks the most materials, but it's slow for cutting and starts around $3,099.
 

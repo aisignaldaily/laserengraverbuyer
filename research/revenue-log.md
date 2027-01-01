@@ -172,3 +172,7 @@ Watch next week:
 - CES Jan 6-9: xTool, Creality, WeCreat launches only once a maker page has specs and a price.
 - Re-pull Google and Bing autocomplete with Chrome (bank is stale).
 - TOOCAA affiliate program: check its site footer with a browser.
+
+## 2027-01-01 (daily run)
+- Creality's New Year prices moved overnight: Falcon A1 Pro 20W $835 (Dec 31) -> $989 today (reg $1,099); Falcon A1 10W $439 -> $466. The A1 Pro is the headline pick in best-laser-engraver-under-1000 (and appears in beginner, enclosed, wood and small-business guides). Added a dated "Price update" line to the under-$1000 guide today; the next refresh slot should re-price every A1 / A1 Pro mention (under-1000 chart and ready-to-run table, under-500, beginners, easiest-to-use) and re-check whether the pick still beats the Falcon2 Pro S 22W ($849 on Dec 31).
+- New guide laser-engraver-vs-laser-cutter routes beginners to the K40+ (OMTech, FlexOffers 4%, not joined) and Creality Falcon (Awin) rows.

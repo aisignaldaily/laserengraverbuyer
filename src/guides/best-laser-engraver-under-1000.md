@@ -9,6 +9,8 @@ minutes: 11
 ---
 **The best laser engraver under $1000 for most people is the Creality Falcon A1 Pro 20W at $835.** It's enclosed, Creality rates it Class 1, the power is labelled as 20W optical, and air assist is built in, so $835 is what you pay before your first job. Get the open-frame Creality Falcon2 40W ($639, about $664 with proper glasses) if you work in a garage and want the most cutting power per dollar. And if you need to cut clear acrylic, the only real option at this price is a CO2 laser: the OMTech K40+ at $649.99, about $740 once you add a vent fan.
 
+**Price update (January 1, 2027):** Creality's store now shows the Falcon A1 Pro at $989 (regular $1,099) and the Falcon A1 10W at $466, up from $835 and $439 on December 31. The pick still fits under $1,000, but the gap to the $639 Falcon2 40W is now $350. We'll re-check every row at the next refresh.
+
 This guide is researched from specs, prices and owner feedback. We haven't tested these machines. Prices come from each maker's own store, checked December 30-31, 2026, and power figures are as each maker states them.
 
 ## Which laser engraver under $1000 should you buy?
